@@ -1,0 +1,41 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #444444;
+  --seg-red: #d20505;
+  --seg-blue: #0066cc;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-roboto);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-roboto), Arial, Helvetica, sans-serif;
+}
+
+.wp-content .elementor-section,
+.wp-content .elementor-container {
+  max-width: 100% !important;
+}
+
+.wp-content img {
+  max-width: 100%;
+  height: auto;
+}
+
+.wp-content .elementor-widget-container {
+  margin-bottom: 1rem;
+}
+
+.line-clamp-3 {
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
