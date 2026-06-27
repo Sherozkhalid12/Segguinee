@@ -1,6 +1,6 @@
 # SEG Guinée — Next.js Site
 
-A **Next.js 16** rebuild of [segguinee.com](https://segguinee.com/), converted from WordPress to React/Next.js.
+A **Next.js 15** rebuild of [segguinee.com](https://segguinee.com/), converted from WordPress to React/Next.js.
 
 ## Features
 
@@ -64,3 +64,4 @@ npm start
 - Images are loaded from the WordPress CDN (`segguinee.com/wp-content/uploads/`)
 - Elementor page HTML is rendered via `WordPressContent` component
 - For a fully static site, run `npm run extract` and switch the data layer to read from `content/` JSON files
+# Segguinee
