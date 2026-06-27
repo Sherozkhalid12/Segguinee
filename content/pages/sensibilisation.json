@@ -1,0 +1,395 @@
+{
+  "id": 7306,
+  "date": "2021-03-11T18:03:16",
+  "date_gmt": "2021-03-11T18:03:16",
+  "guid": {
+    "rendered": "https://dev.segguinee.com/?page_id=7306"
+  },
+  "modified": "2023-04-08T20:58:42",
+  "modified_gmt": "2023-04-08T20:58:42",
+  "slug": "sensibilisation",
+  "status": "publish",
+  "type": "page",
+  "link": "https://segguinee.com/sensibilisation/",
+  "title": {
+    "rendered": "Sensibilisation"
+  },
+  "content": {
+    "rendered": "\t\t<div data-elementor-type=\"wp-page\" data-elementor-id=\"7306\" class=\"elementor elementor-7306\" data-elementor-post-type=\"page\">\n\t\t\t\t\t\t<section class=\"has_eae_slider elementor-section elementor-top-section elementor-element elementor-element-8fad452 elementor-section-full_width elementor-section-height-default elementor-section-height-default\" data-eae-slider=\"19196\" data-id=\"8fad452\" data-element_type=\"section\" data-e-type=\"section\" data-settings=\"{&quot;background_background&quot;:&quot;classic&quot;}\">\n\t\t\t\t\t\t<div class=\"elementor-container elementor-column-gap-default\">\n\t\t\t\t\t<div class=\"has_eae_slider elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-df0aab6\" data-eae-slider=\"18285\" data-id=\"df0aab6\" data-element_type=\"column\" data-e-type=\"column\">\n\t\t\t<div class=\"elementor-widget-wrap elementor-element-populated\">\n\t\t\t\t\t\t<div class=\"elementor-element elementor-element-a8469df elementor-widget elementor-widget-heading\" data-id=\"a8469df\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"heading.default\">\n\t\t\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<h2 class=\"elementor-heading-title elementor-size-default\">Sensibilisation</h2>\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t\t</div>\n\t\t</div>\n\t\t\t\t\t</div>\n\t\t</section>\n\t\t\t\t<section class=\"has_eae_slider elementor-section elementor-top-section elementor-element elementor-element-d78f55a elementor-section-boxed elementor-section-height-default elementor-section-height-default\" data-eae-slider=\"39010\" data-id=\"d78f55a\" data-element_type=\"section\" data-e-type=\"section\">\n\t\t\t\t\t\t<div class=\"elementor-container elementor-column-gap-default\">\n\t\t\t\t\t<div class=\"has_eae_slider elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-a8b2456\" data-eae-slider=\"13872\" data-id=\"a8b2456\" data-element_type=\"column\" data-e-type=\"column\">\n\t\t\t<div class=\"elementor-widget-wrap elementor-element-populated\">\n\t\t\t\t\t\t<div class=\"elementor-element elementor-element-d1d6fe9 elementor-widget elementor-widget-spacer\" data-id=\"d1d6fe9\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"spacer.default\">\n\t\t\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t<div class=\"elementor-spacer\">\n\t\t\t<div class=\"elementor-spacer-inner\"></div>\n\t\t</div>\n\t\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t\t</div>\n\t\t</div>\n\t\t\t\t\t</div>\n\t\t</section>\n\t\t\t\t<section class=\"has_eae_slider elementor-section elementor-top-section elementor-element elementor-element-d87b5c3 elementor-section-boxed elementor-section-height-default elementor-section-height-default\" data-eae-slider=\"85880\" data-id=\"d87b5c3\" data-element_type=\"section\" data-e-type=\"section\" data-settings=\"{&quot;background_background&quot;:&quot;classic&quot;}\">\n\t\t\t\t\t\t<div class=\"elementor-container elementor-column-gap-default\">\n\t\t\t\t\t<div class=\"has_eae_slider elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-834c61d\" data-eae-slider=\"45975\" data-id=\"834c61d\" data-element_type=\"column\" data-e-type=\"column\">\n\t\t\t<div class=\"elementor-widget-wrap elementor-element-populated\">\n\t\t\t\t\t\t<section class=\"has_eae_slider elementor-section elementor-inner-section elementor-element elementor-element-9265e74 elementor-section-boxed elementor-section-height-default elementor-section-height-default\" data-eae-slider=\"72034\" data-id=\"9265e74\" data-element_type=\"section\" data-e-type=\"section\" data-settings=\"{&quot;background_background&quot;:&quot;classic&quot;}\">\n\t\t\t\t\t\t<div class=\"elementor-container elementor-column-gap-default\">\n\t\t\t\t\t<div class=\"has_eae_slider elementor-column elementor-col-50 elementor-inner-column elementor-element elementor-element-b55bbc6\" data-eae-slider=\"39809\" data-id=\"b55bbc6\" data-element_type=\"column\" data-e-type=\"column\">\n\t\t\t<div class=\"elementor-widget-wrap elementor-element-populated\">\n\t\t\t\t\t\t<div class=\"elementor-element elementor-element-b47b2cf elementor-widget elementor-widget-heading\" data-id=\"b47b2cf\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"heading.default\">\n\t\t\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<h2 class=\"elementor-heading-title elementor-size-default\"><a href=\"https://dev.segguinee.com/index.php/geste-a-eviter/\">Des gestes à éviter</a></h2>\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t<div class=\"elementor-element elementor-element-088034d elementor-widget-divider--view-line elementor-widget elementor-widget-divider\" data-id=\"088034d\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"divider.default\">\n\t\t\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t<div class=\"elementor-divider\">\n\t\t\t<span class=\"elementor-divider-separator\">\n\t\t\t\t\t\t</span>\n\t\t</div>\n\t\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t<div class=\"elementor-element elementor-element-ca9f7cb elementor-widget elementor-widget-text-editor\" data-id=\"ca9f7cb\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"text-editor.default\">\n\t\t\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t<p>Le gaspillage d&rsquo;eau aux points de lavage crée des pertes de revenus énormes à la SEG.</p>\t\t\t\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t\t</div>\n\t\t</div>\n\t\t\t\t<div class=\"has_eae_slider elementor-column elementor-col-50 elementor-inner-column elementor-element elementor-element-e9ee080\" data-eae-slider=\"86851\" data-id=\"e9ee080\" data-element_type=\"column\" data-e-type=\"column\">\n\t\t\t<div class=\"elementor-widget-wrap elementor-element-populated\">\n\t\t\t\t\t\t<div class=\"elementor-element elementor-element-72055e1 elementor-widget elementor-widget-image\" data-id=\"72055e1\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"image.default\">\n\t\t\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<img loading=\"lazy\" decoding=\"async\" width=\"300\" height=\"241\" src=\"https://segguinee.com/wp-content/uploads/2021/04/sensibilisation_03.jpg\" class=\"attachment-large size-large wp-image-7809\" alt=\"\" />\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t\t</div>\n\t\t</div>\n\t\t\t\t\t</div>\n\t\t</section>\n\t\t\t\t\t</div>\n\t\t</div>\n\t\t\t\t\t</div>\n\t\t</section>\n\t\t\t\t<section class=\"has_eae_slider elementor-section elementor-top-section elementor-element elementor-element-e447376 elementor-section-boxed elementor-section-height-default elementor-section-height-default\" data-eae-slider=\"33277\" data-id=\"e447376\" data-element_type=\"section\" data-e-type=\"section\" data-settings=\"{&quot;background_background&quot;:&quot;classic&quot;}\">\n\t\t\t\t\t\t<div class=\"elementor-container elementor-column-gap-default\">\n\t\t\t\t\t<div class=\"has_eae_slider elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-6e8714c\" data-eae-slider=\"2509\" data-id=\"6e8714c\" data-element_type=\"column\" data-e-type=\"column\">\n\t\t\t<div class=\"elementor-widget-wrap elementor-element-populated\">\n\t\t\t\t\t\t<section class=\"has_eae_slider elementor-section elementor-inner-section elementor-element elementor-element-e35ec78 elementor-section-boxed elementor-section-height-default elementor-section-height-default\" data-eae-slider=\"9056\" data-id=\"e35ec78\" data-element_type=\"section\" data-e-type=\"section\" data-settings=\"{&quot;background_background&quot;:&quot;classic&quot;}\">\n\t\t\t\t\t\t<div class=\"elementor-container elementor-column-gap-default\">\n\t\t\t\t\t<div class=\"has_eae_slider elementor-column elementor-col-50 elementor-inner-column elementor-element elementor-element-9dd966c\" data-eae-slider=\"2588\" data-id=\"9dd966c\" data-element_type=\"column\" data-e-type=\"column\">\n\t\t\t<div class=\"elementor-widget-wrap elementor-element-populated\">\n\t\t\t\t\t\t<div class=\"elementor-element elementor-element-d0f74c9 elementor-widget elementor-widget-image\" data-id=\"d0f74c9\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"image.default\">\n\t\t\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<img loading=\"lazy\" decoding=\"async\" width=\"300\" height=\"244\" src=\"https://segguinee.com/wp-content/uploads/2021/04/sensibilisation_07.jpg\" class=\"attachment-large size-large wp-image-7807\" alt=\"\" />\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t\t</div>\n\t\t</div>\n\t\t\t\t<div class=\"has_eae_slider elementor-column elementor-col-50 elementor-inner-column elementor-element elementor-element-7ba1fd5\" data-eae-slider=\"55506\" data-id=\"7ba1fd5\" data-element_type=\"column\" data-e-type=\"column\">\n\t\t\t<div class=\"elementor-widget-wrap elementor-element-populated\">\n\t\t\t\t\t\t<div class=\"elementor-element elementor-element-d45ad75 elementor-widget elementor-widget-heading\" data-id=\"d45ad75\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"heading.default\">\n\t\t\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<h2 class=\"elementor-heading-title elementor-size-default\"><a href=\"https://dev.segguinee.com/index.php/geste-a-eviter/\">Mesure de lutte</a></h2>\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t<div class=\"elementor-element elementor-element-313a8ef elementor-widget-divider--view-line elementor-widget elementor-widget-divider\" data-id=\"313a8ef\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"divider.default\">\n\t\t\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t<div class=\"elementor-divider\">\n\t\t\t<span class=\"elementor-divider-separator\">\n\t\t\t\t\t\t</span>\n\t\t</div>\n\t\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t<div class=\"elementor-element elementor-element-e3ce2e0 elementor-widget elementor-widget-text-editor\" data-id=\"e3ce2e0\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"text-editor.default\">\n\t\t\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t<p>Quand je puise, je surveille pour ne pas gaspiller de l&rsquo;eau. Je participe ainsi à la gestion de l&rsquo;eau potable.</p>\t\t\t\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t\t</div>\n\t\t</div>\n\t\t\t\t\t</div>\n\t\t</section>\n\t\t\t\t\t</div>\n\t\t</div>\n\t\t\t\t\t</div>\n\t\t</section>\n\t\t\t\t<section class=\"has_eae_slider elementor-section elementor-top-section elementor-element elementor-element-444e801 elementor-section-boxed elementor-section-height-default elementor-section-height-default\" data-eae-slider=\"80345\" data-id=\"444e801\" data-element_type=\"section\" data-e-type=\"section\" data-settings=\"{&quot;background_background&quot;:&quot;classic&quot;}\">\n\t\t\t\t\t\t<div class=\"elementor-container elementor-column-gap-default\">\n\t\t\t\t\t<div class=\"has_eae_slider elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-0bc8a62\" data-eae-slider=\"67273\" data-id=\"0bc8a62\" data-element_type=\"column\" data-e-type=\"column\">\n\t\t\t<div class=\"elementor-widget-wrap elementor-element-populated\">\n\t\t\t\t\t\t<section class=\"has_eae_slider elementor-section elementor-inner-section elementor-element elementor-element-bd3bcde elementor-section-boxed elementor-section-height-default elementor-section-height-default\" data-eae-slider=\"21754\" data-id=\"bd3bcde\" data-element_type=\"section\" data-e-type=\"section\" data-settings=\"{&quot;background_background&quot;:&quot;classic&quot;}\">\n\t\t\t\t\t\t<div class=\"elementor-container elementor-column-gap-default\">\n\t\t\t\t\t<div class=\"has_eae_slider elementor-column elementor-col-50 elementor-inner-column elementor-element elementor-element-9b63445\" data-eae-slider=\"89871\" data-id=\"9b63445\" data-element_type=\"column\" data-e-type=\"column\">\n\t\t\t<div class=\"elementor-widget-wrap elementor-element-populated\">\n\t\t\t\t\t\t<div class=\"elementor-element elementor-element-506a9e4 elementor-widget elementor-widget-heading\" data-id=\"506a9e4\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"heading.default\">\n\t\t\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<h2 class=\"elementor-heading-title elementor-size-default\"><a href=\"https://dev.segguinee.com/index.php/repression\">Répression</a></h2>\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t<div class=\"elementor-element elementor-element-aed38db elementor-widget-divider--view-line elementor-widget elementor-widget-divider\" data-id=\"aed38db\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"divider.default\">\n\t\t\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t<div class=\"elementor-divider\">\n\t\t\t<span class=\"elementor-divider-separator\">\n\t\t\t\t\t\t</span>\n\t\t</div>\n\t\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t<div class=\"elementor-element elementor-element-7f116f6 elementor-widget elementor-widget-text-editor\" data-id=\"7f116f6\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"text-editor.default\">\n\t\t\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t<p>Tout cas de fraude constaté sur les branchements de la SEG est sanctionné par une convocation.</p>\t\t\t\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t\t</div>\n\t\t</div>\n\t\t\t\t<div class=\"has_eae_slider elementor-column elementor-col-50 elementor-inner-column elementor-element elementor-element-2175495\" data-eae-slider=\"38895\" data-id=\"2175495\" data-element_type=\"column\" data-e-type=\"column\">\n\t\t\t<div class=\"elementor-widget-wrap elementor-element-populated\">\n\t\t\t\t\t\t<div class=\"elementor-element elementor-element-a6bc78c elementor-widget elementor-widget-image\" data-id=\"a6bc78c\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"image.default\">\n\t\t\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<img loading=\"lazy\" decoding=\"async\" width=\"206\" height=\"300\" src=\"https://segguinee.com/wp-content/uploads/2021/04/repression1.jpg\" class=\"attachment-large size-large wp-image-7806\" alt=\"\" />\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t\t</div>\n\t\t</div>\n\t\t\t\t\t</div>\n\t\t</section>\n\t\t\t\t\t</div>\n\t\t</div>\n\t\t\t\t\t</div>\n\t\t</section>\n\t\t\t\t<section class=\"has_eae_slider elementor-section elementor-top-section elementor-element elementor-element-2379037 elementor-section-boxed elementor-section-height-default elementor-section-height-default\" data-eae-slider=\"49207\" data-id=\"2379037\" data-element_type=\"section\" data-e-type=\"section\" data-settings=\"{&quot;background_background&quot;:&quot;classic&quot;}\">\n\t\t\t\t\t\t<div class=\"elementor-container elementor-column-gap-default\">\n\t\t\t\t\t<div class=\"has_eae_slider elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-8accc23\" data-eae-slider=\"86525\" data-id=\"8accc23\" data-element_type=\"column\" data-e-type=\"column\">\n\t\t\t<div class=\"elementor-widget-wrap elementor-element-populated\">\n\t\t\t\t\t\t<section class=\"has_eae_slider elementor-section elementor-inner-section elementor-element elementor-element-4031bfd elementor-section-boxed elementor-section-height-default elementor-section-height-default\" data-eae-slider=\"97209\" data-id=\"4031bfd\" data-element_type=\"section\" data-e-type=\"section\" data-settings=\"{&quot;background_background&quot;:&quot;classic&quot;}\">\n\t\t\t\t\t\t<div class=\"elementor-container elementor-column-gap-default\">\n\t\t\t\t\t<div class=\"has_eae_slider elementor-column elementor-col-50 elementor-inner-column elementor-element elementor-element-c32b6a1\" data-eae-slider=\"30677\" data-id=\"c32b6a1\" data-element_type=\"column\" data-e-type=\"column\">\n\t\t\t<div class=\"elementor-widget-wrap elementor-element-populated\">\n\t\t\t\t\t\t<div class=\"elementor-element elementor-element-973dace elementor-widget elementor-widget-image\" data-id=\"973dace\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"image.default\">\n\t\t\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<img loading=\"lazy\" decoding=\"async\" width=\"300\" height=\"262\" src=\"https://segguinee.com/wp-content/uploads/2021/04/corruption3.jpg\" class=\"attachment-large size-large wp-image-7805\" alt=\"\" />\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t\t</div>\n\t\t</div>\n\t\t\t\t<div class=\"has_eae_slider elementor-column elementor-col-50 elementor-inner-column elementor-element elementor-element-1657b02\" data-eae-slider=\"82430\" data-id=\"1657b02\" data-element_type=\"column\" data-e-type=\"column\">\n\t\t\t<div class=\"elementor-widget-wrap elementor-element-populated\">\n\t\t\t\t\t\t<div class=\"elementor-element elementor-element-2b04665 elementor-widget elementor-widget-heading\" data-id=\"2b04665\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"heading.default\">\n\t\t\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<h2 class=\"elementor-heading-title elementor-size-default\"><a href=\"https://dev.segguinee.com/index.php/arreter-la-corruption\">Arrêter la corruption</a></h2>\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t<div class=\"elementor-element elementor-element-3d7577e elementor-widget-divider--view-line elementor-widget elementor-widget-divider\" data-id=\"3d7577e\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"divider.default\">\n\t\t\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t<div class=\"elementor-divider\">\n\t\t\t<span class=\"elementor-divider-separator\">\n\t\t\t\t\t\t</span>\n\t\t</div>\n\t\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t<div class=\"elementor-element elementor-element-1ec5850 elementor-widget elementor-widget-text-editor\" data-id=\"1ec5850\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"text-editor.default\">\n\t\t\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t<p>Ensemble, luttons contre la Corruption. Elle réduit la capacité de la SEG à investir.</p>\t\t\t\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t\t</div>\n\t\t</div>\n\t\t\t\t\t</div>\n\t\t</section>\n\t\t\t\t\t</div>\n\t\t</div>\n\t\t\t\t\t</div>\n\t\t</section>\n\t\t\t\t<section class=\"has_eae_slider elementor-section elementor-top-section elementor-element elementor-element-97eaad3 elementor-section-boxed elementor-section-height-default elementor-section-height-default\" data-eae-slider=\"15499\" data-id=\"97eaad3\" data-element_type=\"section\" data-e-type=\"section\">\n\t\t\t\t\t\t<div class=\"elementor-container elementor-column-gap-default\">\n\t\t\t\t\t<div class=\"has_eae_slider elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-a9e8651\" data-eae-slider=\"91880\" data-id=\"a9e8651\" data-element_type=\"column\" data-e-type=\"column\">\n\t\t\t<div class=\"elementor-widget-wrap elementor-element-populated\">\n\t\t\t\t\t\t<div class=\"elementor-element elementor-element-f05e39b elementor-widget elementor-widget-spacer\" data-id=\"f05e39b\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"spacer.default\">\n\t\t\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t<div class=\"elementor-spacer\">\n\t\t\t<div class=\"elementor-spacer-inner\"></div>\n\t\t</div>\n\t\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t\t</div>\n\t\t</div>\n\t\t\t\t\t</div>\n\t\t</section>\n\t\t\t\t</div>\n\t\t",
+    "protected": false
+  },
+  "excerpt": {
+    "rendered": "<p>Sensibilisation Des gestes à éviter Le gaspillage d&rsquo;eau aux points de lavage crée des pertes de revenus énormes à la&#8230;</p>\n",
+    "protected": false
+  },
+  "author": 1,
+  "featured_media": 0,
+  "parent": 0,
+  "menu_order": 0,
+  "comment_status": "closed",
+  "ping_status": "closed",
+  "template": "",
+  "meta": {
+    "om_disable_all_campaigns": false,
+    "_monsterinsights_skip_tracking": false,
+    "_monsterinsights_sitenote_active": false,
+    "_monsterinsights_sitenote_note": "",
+    "_monsterinsights_sitenote_category": 0,
+    "footnotes": ""
+  },
+  "class_list": [
+    "post-7306",
+    "page",
+    "type-page",
+    "status-publish",
+    "hentry"
+  ],
+  "aioseo_notices": [],
+  "aioseo_head": "\n\t\t<!-- All in One SEO 4.9.8 - aioseo.com -->\n\t<meta name=\"description\" content=\"Sensibilisation Des gestes à éviter Le gaspillage d’eau aux points de lavage crée des pertes de revenus énormes à la SEG. Mesure de lutte Quand je puise, je surveille pour ne pas gaspiller de l’eau. Je participe ainsi à la gestion de l’eau potable. Répression Tout cas de fraude constaté sur les branchements de la\" />\n\t<meta name=\"robots\" content=\"max-image-preview:large\" />\n\t<link rel=\"canonical\" href=\"https://segguinee.com/sensibilisation/\" />\n\t<meta name=\"generator\" content=\"All in One SEO (AIOSEO) 4.9.8\" />\n\t\t<meta property=\"og:locale\" content=\"fr_CA\" />\n\t\t<meta property=\"og:site_name\" content=\"SEG GUINÉE - L&#039;Eau c&#039;est la VIE !\" />\n\t\t<meta property=\"og:type\" content=\"article\" />\n\t\t<meta property=\"og:title\" content=\"Sensibilisation - SEG GUINÉE\" />\n\t\t<meta property=\"og:description\" content=\"Sensibilisation Des gestes à éviter Le gaspillage d’eau aux points de lavage crée des pertes de revenus énormes à la SEG. Mesure de lutte Quand je puise, je surveille pour ne pas gaspiller de l’eau. Je participe ainsi à la gestion de l’eau potable. Répression Tout cas de fraude constaté sur les branchements de la\" />\n\t\t<meta property=\"og:url\" content=\"https://segguinee.com/sensibilisation/\" />\n\t\t<meta property=\"og:image\" content=\"https://segguinee.com/wp-content/uploads/2025/08/cropped-logo-seg-guinee-nimba.png\" />\n\t\t<meta property=\"og:image:secure_url\" content=\"https://segguinee.com/wp-content/uploads/2025/08/cropped-logo-seg-guinee-nimba.png\" />\n\t\t<meta property=\"article:published_time\" content=\"2021-03-11T18:03:16+00:00\" />\n\t\t<meta property=\"article:modified_time\" content=\"2023-04-08T20:58:42+00:00\" />\n\t\t<meta name=\"twitter:card\" content=\"summary_large_image\" />\n\t\t<meta name=\"twitter:title\" content=\"Sensibilisation - SEG GUINÉE\" />\n\t\t<meta name=\"twitter:description\" content=\"Sensibilisation Des gestes à éviter Le gaspillage d’eau aux points de lavage crée des pertes de revenus énormes à la SEG. Mesure de lutte Quand je puise, je surveille pour ne pas gaspiller de l’eau. Je participe ainsi à la gestion de l’eau potable. Répression Tout cas de fraude constaté sur les branchements de la\" />\n\t\t<meta name=\"twitter:image\" content=\"https://segguinee.com/wp-content/uploads/2025/08/cropped-logo-seg-guinee-nimba.png\" />\n\t\t<script type=\"application/ld+json\" class=\"aioseo-schema\">\n\t\t\t{\"@context\":\"https:\\/\\/schema.org\",\"@graph\":[{\"@type\":\"BlogPosting\",\"@id\":\"https:\\/\\/segguinee.com\\/sensibilisation\\/#blogposting\",\"name\":\"Sensibilisation - SEG GUIN\\u00c9E\",\"headline\":\"Sensibilisation\",\"author\":{\"@id\":\"https:\\/\\/segguinee.com\\/author\\/admin_devseg\\/#author\"},\"publisher\":{\"@id\":\"https:\\/\\/segguinee.com\\/#organization\"},\"image\":{\"@type\":\"ImageObject\",\"url\":\"https:\\/\\/segguinee.com\\/wp-content\\/uploads\\/2021\\/04\\/sensibilisation_03.jpg\",\"@id\":\"https:\\/\\/segguinee.com\\/sensibilisation\\/#articleImage\",\"width\":300,\"height\":241,\"caption\":\"Le puisage d'eau avec des r\\u00e9cipients inappropri\\u00e9s peut-\\u00eatre une source de maladies diarrh\\u00e9iques.\"},\"datePublished\":\"2021-03-11T18:03:16+00:00\",\"dateModified\":\"2023-04-08T20:58:42+00:00\",\"inLanguage\":\"fr-CA\",\"mainEntityOfPage\":{\"@id\":\"https:\\/\\/segguinee.com\\/sensibilisation\\/#webpage\"},\"isPartOf\":{\"@id\":\"https:\\/\\/segguinee.com\\/sensibilisation\\/#webpage\"}},{\"@type\":\"BreadcrumbList\",\"@id\":\"https:\\/\\/segguinee.com\\/sensibilisation\\/#breadcrumblist\",\"itemListElement\":[{\"@type\":\"ListItem\",\"@id\":\"https:\\/\\/segguinee.com#listItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https:\\/\\/segguinee.com\",\"nextItem\":{\"@type\":\"ListItem\",\"@id\":\"https:\\/\\/segguinee.com\\/sensibilisation\\/#listItem\",\"name\":\"Sensibilisation\"}},{\"@type\":\"ListItem\",\"@id\":\"https:\\/\\/segguinee.com\\/sensibilisation\\/#listItem\",\"position\":2,\"name\":\"Sensibilisation\",\"previousItem\":{\"@type\":\"ListItem\",\"@id\":\"https:\\/\\/segguinee.com#listItem\",\"name\":\"Home\"}}]},{\"@type\":\"Organization\",\"@id\":\"https:\\/\\/segguinee.com\\/#organization\",\"name\":\"SEG GUIN\\u00c9E\",\"description\":\"L'Eau c'est la VIE !\",\"url\":\"https:\\/\\/segguinee.com\\/\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https:\\/\\/segguinee.com\\/wp-content\\/uploads\\/2025\\/08\\/cropped-logo-seg-guinee-nimba.png\",\"@id\":\"https:\\/\\/segguinee.com\\/sensibilisation\\/#organizationLogo\",\"width\":1012,\"height\":999},\"image\":{\"@id\":\"https:\\/\\/segguinee.com\\/sensibilisation\\/#organizationLogo\"}},{\"@type\":\"Person\",\"@id\":\"https:\\/\\/segguinee.com\\/author\\/admin_devseg\\/#author\",\"url\":\"https:\\/\\/segguinee.com\\/author\\/admin_devseg\\/\",\"name\":\"admin\",\"image\":{\"@type\":\"ImageObject\",\"@id\":\"https:\\/\\/segguinee.com\\/sensibilisation\\/#authorImage\",\"url\":\"https:\\/\\/secure.gravatar.com\\/avatar\\/16cc71b2ae20c7a127068e26782c83f62886b72b570b91f870394b796b5460c4?s=96&d=mm&r=g\",\"width\":96,\"height\":96,\"caption\":\"admin\"}},{\"@type\":\"WebPage\",\"@id\":\"https:\\/\\/segguinee.com\\/sensibilisation\\/#webpage\",\"url\":\"https:\\/\\/segguinee.com\\/sensibilisation\\/\",\"name\":\"Sensibilisation - SEG GUIN\\u00c9E\",\"description\":\"Sensibilisation Des gestes \\u00e0 \\u00e9viter Le gaspillage d\\u2019eau aux points de lavage cr\\u00e9e des pertes de revenus \\u00e9normes \\u00e0 la SEG. Mesure de lutte Quand je puise, je surveille pour ne pas gaspiller de l\\u2019eau. Je participe ainsi \\u00e0 la gestion de l\\u2019eau potable. R\\u00e9pression Tout cas de fraude constat\\u00e9 sur les branchements de la\",\"inLanguage\":\"fr-CA\",\"isPartOf\":{\"@id\":\"https:\\/\\/segguinee.com\\/#website\"},\"breadcrumb\":{\"@id\":\"https:\\/\\/segguinee.com\\/sensibilisation\\/#breadcrumblist\"},\"datePublished\":\"2021-03-11T18:03:16+00:00\",\"dateModified\":\"2023-04-08T20:58:42+00:00\"},{\"@type\":\"WebSite\",\"@id\":\"https:\\/\\/segguinee.com\\/#website\",\"url\":\"https:\\/\\/segguinee.com\\/\",\"name\":\"SEG GUIN\\u00c9E\",\"description\":\"L'Eau c'est la VIE !\",\"inLanguage\":\"fr-CA\",\"publisher\":{\"@id\":\"https:\\/\\/segguinee.com\\/#organization\"}}]}\n\t\t</script>\n\t\t<!-- All in One SEO -->\n\n",
+  "aioseo_head_json": {
+    "title": "Sensibilisation - SEG GUINÉE",
+    "description": "Sensibilisation Des gestes à éviter Le gaspillage d’eau aux points de lavage crée des pertes de revenus énormes à la SEG. Mesure de lutte Quand je puise, je surveille pour ne pas gaspiller de l’eau. Je participe ainsi à la gestion de l’eau potable. Répression Tout cas de fraude constaté sur les branchements de la",
+    "canonical_url": "https://segguinee.com/sensibilisation/",
+    "robots": "max-image-preview:large",
+    "keywords": "",
+    "webmasterTools": {
+      "miscellaneous": ""
+    },
+    "schema": {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "BlogPosting",
+          "@id": "https://segguinee.com/sensibilisation/#blogposting",
+          "name": "Sensibilisation - SEG GUINÉE",
+          "headline": "Sensibilisation",
+          "author": {
+            "@id": "https://segguinee.com/author/admin_devseg/#author"
+          },
+          "publisher": {
+            "@id": "https://segguinee.com/#organization"
+          },
+          "image": {
+            "@type": "ImageObject",
+            "url": "https://segguinee.com/wp-content/uploads/2021/04/sensibilisation_03.jpg",
+            "@id": "https://segguinee.com/sensibilisation/#articleImage",
+            "width": 300,
+            "height": 241,
+            "caption": "Le puisage d'eau avec des récipients inappropriés peut-être une source de maladies diarrhéiques."
+          },
+          "datePublished": "2021-03-11T18:03:16+00:00",
+          "dateModified": "2023-04-08T20:58:42+00:00",
+          "inLanguage": "fr-CA",
+          "mainEntityOfPage": {
+            "@id": "https://segguinee.com/sensibilisation/#webpage"
+          },
+          "isPartOf": {
+            "@id": "https://segguinee.com/sensibilisation/#webpage"
+          }
+        },
+        {
+          "@type": "BreadcrumbList",
+          "@id": "https://segguinee.com/sensibilisation/#breadcrumblist",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "@id": "https://segguinee.com#listItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://segguinee.com",
+              "nextItem": {
+                "@type": "ListItem",
+                "@id": "https://segguinee.com/sensibilisation/#listItem",
+                "name": "Sensibilisation"
+              }
+            },
+            {
+              "@type": "ListItem",
+              "@id": "https://segguinee.com/sensibilisation/#listItem",
+              "position": 2,
+              "name": "Sensibilisation",
+              "previousItem": {
+                "@type": "ListItem",
+                "@id": "https://segguinee.com#listItem",
+                "name": "Home"
+              }
+            }
+          ]
+        },
+        {
+          "@type": "Organization",
+          "@id": "https://segguinee.com/#organization",
+          "name": "SEG GUINÉE",
+          "description": "L'Eau c'est la VIE !",
+          "url": "https://segguinee.com/",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://segguinee.com/wp-content/uploads/2025/08/cropped-logo-seg-guinee-nimba.png",
+            "@id": "https://segguinee.com/sensibilisation/#organizationLogo",
+            "width": 1012,
+            "height": 999
+          },
+          "image": {
+            "@id": "https://segguinee.com/sensibilisation/#organizationLogo"
+          }
+        },
+        {
+          "@type": "Person",
+          "@id": "https://segguinee.com/author/admin_devseg/#author",
+          "url": "https://segguinee.com/author/admin_devseg/",
+          "name": "admin",
+          "image": {
+            "@type": "ImageObject",
+            "@id": "https://segguinee.com/sensibilisation/#authorImage",
+            "url": "https://secure.gravatar.com/avatar/16cc71b2ae20c7a127068e26782c83f62886b72b570b91f870394b796b5460c4?s=96&d=mm&r=g",
+            "width": 96,
+            "height": 96,
+            "caption": "admin"
+          }
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://segguinee.com/sensibilisation/#webpage",
+          "url": "https://segguinee.com/sensibilisation/",
+          "name": "Sensibilisation - SEG GUINÉE",
+          "description": "Sensibilisation Des gestes à éviter Le gaspillage d’eau aux points de lavage crée des pertes de revenus énormes à la SEG. Mesure de lutte Quand je puise, je surveille pour ne pas gaspiller de l’eau. Je participe ainsi à la gestion de l’eau potable. Répression Tout cas de fraude constaté sur les branchements de la",
+          "inLanguage": "fr-CA",
+          "isPartOf": {
+            "@id": "https://segguinee.com/#website"
+          },
+          "breadcrumb": {
+            "@id": "https://segguinee.com/sensibilisation/#breadcrumblist"
+          },
+          "datePublished": "2021-03-11T18:03:16+00:00",
+          "dateModified": "2023-04-08T20:58:42+00:00"
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://segguinee.com/#website",
+          "url": "https://segguinee.com/",
+          "name": "SEG GUINÉE",
+          "description": "L'Eau c'est la VIE !",
+          "inLanguage": "fr-CA",
+          "publisher": {
+            "@id": "https://segguinee.com/#organization"
+          }
+        }
+      ]
+    },
+    "og:locale": "fr_CA",
+    "og:site_name": "SEG GUINÉE - L'Eau c'est la VIE !",
+    "og:type": "article",
+    "og:title": "Sensibilisation - SEG GUINÉE",
+    "og:description": "Sensibilisation Des gestes à éviter Le gaspillage d’eau aux points de lavage crée des pertes de revenus énormes à la SEG. Mesure de lutte Quand je puise, je surveille pour ne pas gaspiller de l’eau. Je participe ainsi à la gestion de l’eau potable. Répression Tout cas de fraude constaté sur les branchements de la",
+    "og:url": "https://segguinee.com/sensibilisation/",
+    "og:image": "https://segguinee.com/wp-content/uploads/2025/08/cropped-logo-seg-guinee-nimba.png",
+    "og:image:secure_url": "https://segguinee.com/wp-content/uploads/2025/08/cropped-logo-seg-guinee-nimba.png",
+    "article:published_time": "2021-03-11T18:03:16+00:00",
+    "article:modified_time": "2023-04-08T20:58:42+00:00",
+    "twitter:card": "summary_large_image",
+    "twitter:title": "Sensibilisation - SEG GUINÉE",
+    "twitter:description": "Sensibilisation Des gestes à éviter Le gaspillage d’eau aux points de lavage crée des pertes de revenus énormes à la SEG. Mesure de lutte Quand je puise, je surveille pour ne pas gaspiller de l’eau. Je participe ainsi à la gestion de l’eau potable. Répression Tout cas de fraude constaté sur les branchements de la",
+    "twitter:image": "https://segguinee.com/wp-content/uploads/2025/08/cropped-logo-seg-guinee-nimba.png"
+  },
+  "aioseo_meta_data": {
+    "post_id": "7306",
+    "title": null,
+    "description": null,
+    "keywords": null,
+    "keyphrases": null,
+    "primary_term": null,
+    "canonical_url": null,
+    "og_title": null,
+    "og_description": null,
+    "og_object_type": "default",
+    "og_image_type": "default",
+    "og_image_url": null,
+    "og_image_width": null,
+    "og_image_height": null,
+    "og_image_custom_url": null,
+    "og_image_custom_fields": null,
+    "og_video": null,
+    "og_custom_url": null,
+    "og_article_section": null,
+    "og_article_tags": null,
+    "twitter_use_og": false,
+    "twitter_card": "default",
+    "twitter_image_type": "default",
+    "twitter_image_url": null,
+    "twitter_image_custom_url": null,
+    "twitter_image_custom_fields": null,
+    "twitter_title": null,
+    "twitter_description": null,
+    "schema": {
+      "blockGraphs": [],
+      "customGraphs": [],
+      "default": {
+        "data": {
+          "Article": [],
+          "Course": [],
+          "Dataset": [],
+          "FAQPage": [],
+          "Movie": [],
+          "Person": [],
+          "Product": [],
+          "ProductReview": [],
+          "Car": [],
+          "Recipe": [],
+          "Service": [],
+          "SoftwareApplication": [],
+          "WebPage": []
+        },
+        "graphName": "",
+        "isEnabled": true
+      },
+      "graphs": []
+    },
+    "schema_type": "default",
+    "schema_type_options": null,
+    "pillar_content": false,
+    "robots_default": true,
+    "robots_noindex": false,
+    "robots_noarchive": false,
+    "robots_nosnippet": false,
+    "robots_nofollow": false,
+    "robots_noimageindex": false,
+    "robots_noodp": false,
+    "robots_notranslate": false,
+    "robots_max_snippet": null,
+    "robots_max_videopreview": null,
+    "robots_max_imagepreview": "large",
+    "priority": null,
+    "frequency": null,
+    "local_seo": null,
+    "breadcrumb_settings": null,
+    "limit_modified_date": false,
+    "ai": null,
+    "created": "2023-03-22 10:07:04",
+    "updated": "2023-04-08 21:52:32",
+    "seo_analyzer_scan_date": null
+  },
+  "aioseo_breadcrumb": "<div class=\"aioseo-breadcrumbs\"><span class=\"aioseo-breadcrumb\">\n\t\t\t<a href=\"https://segguinee.com\" title=\"Home\">Home</a>\n\t\t</span><span class=\"aioseo-breadcrumb-separator\">&raquo;</span><span class=\"aioseo-breadcrumb\">\n\t\t\tSensibilisation\n\t\t</span></div>",
+  "aioseo_breadcrumb_json": [
+    {
+      "label": "Home",
+      "link": "https://segguinee.com"
+    },
+    {
+      "label": "Sensibilisation",
+      "link": "https://segguinee.com/sensibilisation/"
+    }
+  ],
+  "_links": {
+    "self": [
+      {
+        "href": "https://segguinee.com/wp-json/wp/v2/pages/7306",
+        "targetHints": {
+          "allow": [
+            "GET"
+          ]
+        }
+      }
+    ],
+    "collection": [
+      {
+        "href": "https://segguinee.com/wp-json/wp/v2/pages"
+      }
+    ],
+    "about": [
+      {
+        "href": "https://segguinee.com/wp-json/wp/v2/types/page"
+      }
+    ],
+    "author": [
+      {
+        "embeddable": true,
+        "href": "https://segguinee.com/wp-json/wp/v2/users/1"
+      }
+    ],
+    "replies": [
+      {
+        "embeddable": true,
+        "href": "https://segguinee.com/wp-json/wp/v2/comments?post=7306"
+      }
+    ],
+    "version-history": [
+      {
+        "count": 0,
+        "href": "https://segguinee.com/wp-json/wp/v2/pages/7306/revisions"
+      }
+    ],
+    "wp:attachment": [
+      {
+        "href": "https://segguinee.com/wp-json/wp/v2/media?parent=7306"
+      }
+    ],
+    "curies": [
+      {
+        "name": "wp",
+        "href": "https://api.w.org/{rel}",
+        "templated": true
+      }
+    ]
+  },
+  "_embedded": {
+    "author": [
+      {
+        "id": 1,
+        "name": "admin",
+        "url": "https://dev.segguinee.com",
+        "description": "",
+        "link": "https://segguinee.com/author/admin_devseg/",
+        "slug": "admin_devseg",
+        "avatar_urls": {
+          "24": "https://secure.gravatar.com/avatar/16cc71b2ae20c7a127068e26782c83f62886b72b570b91f870394b796b5460c4?s=24&d=mm&r=g",
+          "48": "https://secure.gravatar.com/avatar/16cc71b2ae20c7a127068e26782c83f62886b72b570b91f870394b796b5460c4?s=48&d=mm&r=g",
+          "96": "https://secure.gravatar.com/avatar/16cc71b2ae20c7a127068e26782c83f62886b72b570b91f870394b796b5460c4?s=96&d=mm&r=g",
+          "128": "https://secure.gravatar.com/avatar/16cc71b2ae20c7a127068e26782c83f62886b72b570b91f870394b796b5460c4?s=128&d=mm&r=g"
+        },
+        "is_super_admin": true,
+        "woocommerce_meta": {
+          "variable_product_tour_shown": "",
+          "activity_panel_inbox_last_read": "",
+          "activity_panel_reviews_last_read": "",
+          "categories_report_columns": "",
+          "coupons_report_columns": "",
+          "customers_report_columns": "",
+          "orders_report_columns": "",
+          "products_report_columns": "",
+          "revenue_report_columns": "",
+          "taxes_report_columns": "",
+          "variations_report_columns": "",
+          "dashboard_sections": "",
+          "dashboard_chart_type": "",
+          "dashboard_chart_interval": "",
+          "dashboard_leaderboard_rows": "",
+          "order_attribution_install_banner_dismissed": "",
+          "scheduled_updates_promotion_notice_dismissed": "",
+          "homepage_layout": "",
+          "homepage_stats": "",
+          "task_list_tracked_started_tasks": "",
+          "android_app_banner_dismissed": "",
+          "launch_your_store_tour_hidden": "",
+          "coming_soon_banner_dismissed": ""
+        },
+        "_links": {
+          "self": [
+            {
+              "href": "https://segguinee.com/wp-json/wp/v2/users/1",
+              "targetHints": {
+                "allow": [
+                  "GET"
+                ]
+              }
+            }
+          ],
+          "collection": [
+            {
+              "href": "https://segguinee.com/wp-json/wp/v2/users"
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

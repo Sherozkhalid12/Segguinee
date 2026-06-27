@@ -1,0 +1,358 @@
+{
+  "id": 9011,
+  "date": "2023-02-02T21:04:47",
+  "date_gmt": "2023-02-02T21:04:47",
+  "guid": {
+    "rendered": "https://dev.segguinee.com/?page_id=9011"
+  },
+  "modified": "2023-06-16T12:47:01",
+  "modified_gmt": "2023-06-16T12:47:01",
+  "slug": "historique",
+  "status": "publish",
+  "type": "page",
+  "link": "https://segguinee.com/historique/",
+  "title": {
+    "rendered": "Historique"
+  },
+  "content": {
+    "rendered": "\t\t<div data-elementor-type=\"wp-page\" data-elementor-id=\"9011\" class=\"elementor elementor-9011\" data-elementor-post-type=\"page\">\n\t\t\t\t\t\t<section class=\"has_eae_slider elementor-section elementor-top-section elementor-element elementor-element-9c8ee94 elementor-section-content-space-between elementor-section-stretched elementor-section-boxed elementor-section-height-default elementor-section-height-default elementor-invisible\" data-eae-slider=\"43183\" data-id=\"9c8ee94\" data-element_type=\"section\" data-e-type=\"section\" data-settings=\"{&quot;animation&quot;:&quot;fadeInLeft&quot;,&quot;background_background&quot;:&quot;classic&quot;,&quot;stretch_section&quot;:&quot;section-stretched&quot;}\">\n\t\t\t\t\t\t<div class=\"elementor-container elementor-column-gap-no\">\n\t\t\t\t\t<div class=\"has_eae_slider elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-b973bd8\" data-eae-slider=\"90213\" data-id=\"b973bd8\" data-element_type=\"column\" data-e-type=\"column\" data-settings=\"{&quot;background_background&quot;:&quot;classic&quot;}\">\n\t\t\t<div class=\"elementor-widget-wrap elementor-element-populated\">\n\t\t\t\t\t\t<div class=\"elementor-element elementor-element-6688d7f elementor-widget elementor-widget-heading\" data-id=\"6688d7f\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"heading.default\">\n\t\t\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<h2 class=\"elementor-heading-title elementor-size-default\">Historique de la SEG</h2>\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t<section class=\"has_eae_slider elementor-section elementor-inner-section elementor-element elementor-element-8e45457 elementor-section-boxed elementor-section-height-default elementor-section-height-default\" data-eae-slider=\"86061\" data-id=\"8e45457\" data-element_type=\"section\" data-e-type=\"section\" data-settings=\"{&quot;background_background&quot;:&quot;classic&quot;}\">\n\t\t\t\t\t\t<div class=\"elementor-container elementor-column-gap-default\">\n\t\t\t\t\t<div class=\"has_eae_slider elementor-column elementor-col-100 elementor-inner-column elementor-element elementor-element-6a47afa\" data-eae-slider=\"68734\" data-id=\"6a47afa\" data-element_type=\"column\" data-e-type=\"column\">\n\t\t\t<div class=\"elementor-widget-wrap elementor-element-populated\">\n\t\t\t\t\t\t<div class=\"elementor-element elementor-element-03e48f4 elementor-widget elementor-widget-eael-adv-tabs\" data-id=\"03e48f4\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"eael-adv-tabs.default\">\n\t\t\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t        <div data-scroll-on-click=\"no\" data-scroll-speed=\"300\" id=\"eael-advance-tabs-03e48f4\" class=\"eael-advance-tabs eael-tabs-horizontal eael-tab-auto-active  active-caret-on\" data-tabid=\"03e48f4\">\n            <div class=\"eael-tabs-nav \">\n                <ul class=\"eael-tab-top-icon\" role=\"tablist\">\n                                            <li id=\"priode-coloniale\" class=\"inactive eael-tab-item-trigger eael-tab-nav-item\" aria-selected=\"true\" data-tab=\"1\" role=\"tab\" tabindex=\"0\" aria-controls=\"priode-coloniale-tab\" aria-expanded=\"false\">\n                            \n                                                                <svg xmlns=\"http://www.w3.org/2000/svg\" id=\"Layer_2\" height=\"512\" viewBox=\"0 0 32 32\" width=\"512\"><g><path d=\"m16 1c-8.27117 0-15 6.72883-15 15s6.72883 15 15 15 15-6.72883 15-15-6.72883-15-15-15zm0 27.09678c-6.67024 0-12.09677-5.42654-12.09677-12.09678s5.42653-12.09677 12.09677-12.09677 12.09678 5.42653 12.09678 12.09677-5.42654 12.09678-12.09678 12.09678z\"></path><path d=\"m16 9.70968h-2.89472c-.80188 0-1.45161.64973-1.45161 1.45161s.64973 1.45161 1.45161 1.45161h1.44311v8.22581c0 .80188.64973 1.45161 1.45161 1.45161s1.45161-.64973 1.45161-1.45161v-9.67742c0-.80188-.64973-1.45161-1.45161-1.45161z\"></path></g></svg>                                                            \n                            \n                                                            <span class=\"eael-tab-title title-after-icon\" >Période Coloniale</span>                                                    </li>\n                                            <li id=\"1er-projet-eau\" class=\"inactive eael-tab-item-trigger eael-tab-nav-item\" aria-selected=\"false\" data-tab=\"2\" role=\"tab\" tabindex=\"-1\" aria-controls=\"1er-projet-eau-tab\" aria-expanded=\"false\">\n                            \n                                                                <svg xmlns=\"http://www.w3.org/2000/svg\" id=\"Layer_2\" height=\"512\" viewBox=\"0 0 32 32\" width=\"512\"><g><path d=\"m16 1c-8.27117 0-15 6.72883-15 15s6.72883 15 15 15 15-6.72883 15-15-6.72883-15-15-15zm0 27.09678c-6.67024 0-12.09677-5.42654-12.09677-12.09678s5.42653-12.09677 12.09677-12.09677 12.09678 5.42653 12.09678 12.09677-5.42654 12.09678-12.09678 12.09678z\"></path><path d=\"m18.55828 19.3871h-2.02338l2.52048-3.28408c.97388-1.13738 1.20921-2.75721.59681-4.14362-.602-1.36372-1.88681-2.22514-3.42206-2.24972-2.33808 0-4.24001 1.90241-4.24001 4.24049 0 .80188.64973 1.45161 1.45161 1.45161s1.45161-.64973 1.45161-1.45161c0-.73715.59917-1.33679 1.359-1.33679h.00047c.45079.00709.65918.32794.74329.51884.13042.29533.1583.73715-.15452 1.09202-.02174.02457-.04253.05009-.06285.07655l-4.33925 5.6543c-.33644.43851-.39503 1.03012-.15026 1.5258.2443.49568.74896.80944 1.30182.80944h4.96724c.80188 0 1.45161-.64973 1.45161-1.45161s-.64973-1.45162-1.45161-1.45162z\"></path></g></svg>                                                            \n                            \n                                                            <span class=\"eael-tab-title title-after-icon\" >1er Projet Eau</span>                                                    </li>\n                                            <li id=\"programme-intermdiaire\" class=\"inactive eael-tab-item-trigger eael-tab-nav-item\" aria-selected=\"false\" data-tab=\"3\" role=\"tab\" tabindex=\"-1\" aria-controls=\"programme-intermdiaire-tab\" aria-expanded=\"false\">\n                            \n                                                                <svg xmlns=\"http://www.w3.org/2000/svg\" id=\"Layer_2\" height=\"512\" viewBox=\"0 0 32 32\" width=\"512\"><g><path d=\"m16 1c-8.27117 0-15 6.72883-15 15s6.72883 15 15 15 15-6.72883 15-15-6.72883-15-15-15zm0 27.09678c-6.67024 0-12.09677-5.42654-12.09677-12.09678s5.42653-12.09677 12.09677-12.09677 12.09678 5.42653 12.09678 12.09677-5.42654 12.09678-12.09678 12.09678z\"></path><path d=\"m12.21976 12.4145c-.5567 1.82722 2.14476 2.69939 2.76147.89485.33443-1.074 1.97896-.81724 1.96667.31104.02002.65062-.54926.93248-1.0792 1.10944-.33.18086-.58233.49037-.69108.85097-.17968.56391.03763 1.2131.50502 1.57364.54943.32439 1.27583.40756 1.2652 1.22527.01223 1.1261-1.63182 1.38688-1.96661.31081-.24713-.76261-1.06461-1.18032-1.82822-.93319-.76266.24713-1.18038 1.06556-.93325 1.82822.52404 1.61794 2.01959 2.70476 3.7207 2.70476 2.15663 0 3.91066-1.75451 3.91066-3.91066 0-.88487-.29817-1.71393-.80844-2.37966.51027-.66574.80844-1.49479.80844-2.37966-.03751-4.41685-6.24088-5.39954-7.63136-1.20583z\"></path></g></svg>                                                            \n                            \n                                                            <span class=\"eael-tab-title title-after-icon\" >Programme Intermédiaire</span>                                                    </li>\n                                            <li id=\"2me-projet-eau\" class=\"inactive eael-tab-item-trigger eael-tab-nav-item\" aria-selected=\"false\" data-tab=\"4\" role=\"tab\" tabindex=\"-1\" aria-controls=\"2me-projet-eau-tab\" aria-expanded=\"false\">\n                            \n                                                                <svg xmlns=\"http://www.w3.org/2000/svg\" id=\"Layer_2\" height=\"512\" viewBox=\"0 0 32 32\" width=\"512\"><g><path d=\"m16 1c-8.27117 0-15 6.72883-15 15s6.72883 15 15 15 15-6.72883 15-15-6.72883-15-15-15zm0 27.09678c-6.67024 0-12.09677-5.42654-12.09677-12.09678s5.42653-12.09677 12.09677-12.09677 12.09678 5.42653 12.09678 12.09677-5.42654 12.09678-12.09678 12.09678z\"></path><path d=\"m18.36738 9.70968c-.80141 0-1.45161.64973-1.45161 1.45161v3.3871h-2.3721l.86378-2.98356c.22209-.77022-.22114-1.57542-.99137-1.79798-.76833-.22067-1.57447.2202-1.79845.9909l-1.39963 4.83871c-.12664.43851-.03969.91104.23438 1.27583s.70407.57932 1.16053.57932h4.30286v3.3871c0 .80188.6502 1.45161 1.45161 1.45161s1.45161-.64973 1.45161-1.45161v-9.67742c0-.80188-.6502-1.45161-1.45161-1.45161z\"></path></g></svg>                                                            \n                            \n                                                            <span class=\"eael-tab-title title-after-icon\" >2ème Projet Eau</span>                                                    </li>\n                                            <li id=\"3me-projet-eau\" class=\"inactive eael-tab-item-trigger eael-tab-nav-item\" aria-selected=\"false\" data-tab=\"5\" role=\"tab\" tabindex=\"-1\" aria-controls=\"3me-projet-eau-tab\" aria-expanded=\"false\">\n                            \n                                                                <svg xmlns=\"http://www.w3.org/2000/svg\" id=\"Layer_2\" height=\"512\" viewBox=\"0 0 32 32\" width=\"512\"><g><path d=\"m16 31c-8.27117 0-15-6.72883-15-15s6.72883-15 15-15 15 6.72883 15 15-6.72883 15-15 15zm0-27.09677c-6.67024 0-12.09677 5.42653-12.09677 12.09677s5.42653 12.09678 12.09677 12.09678 12.09678-5.42654 12.09678-12.09678-5.42654-12.09677-12.09678-12.09677z\"></path></g><g><path d=\"m15.28769 22.50627c-.85244 0-1.68221-.23957-2.39951-.69273-.67855-.42811-.8808-1.3245-.45268-2.00258.43-.67855 1.32781-.87938 2.00258-.45174.25328.15972.54625.24383.84961.24383.8808 0 1.5981-.7173 1.5981-1.59857s-.7173-1.5981-1.5981-1.5981c-.29486 0-.58216.08033-.83071.23201-.48293.29439-1.09438.28163-1.56408-.03308-.47064-.31518-.71447-.87512-.62563-1.43413l.70974-4.45407c.11246-.70502.72014-1.22338 1.43366-1.22338h3.34362c.80141 0 1.45161.64973 1.45161 1.45161s-.6502 1.45161-1.45161 1.45161h-2.10465l-.17767 1.10997c2.39762.09687 4.31704 2.07724 4.31704 4.49754 0 2.48222-2.01959 4.50181-4.50132 4.50181z\"></path></g></svg>                                                            \n                            \n                                                            <span class=\"eael-tab-title title-after-icon\" >3ème Projet Eau</span>                                                    </li>\n                                            <li id=\"programme-intermdiaire\" class=\"inactive eael-tab-item-trigger eael-tab-nav-item\" aria-selected=\"false\" data-tab=\"6\" role=\"tab\" tabindex=\"-1\" aria-controls=\"programme-intermdiaire-tab\" aria-expanded=\"false\">\n                            \n                                                                <svg xmlns=\"http://www.w3.org/2000/svg\" id=\"Layer_2\" height=\"512\" viewBox=\"0 0 32 32\" width=\"512\"><g><path d=\"m16 1c-8.27118 0-15 6.72882-15 15s6.72882 15 15 15 15-6.72882 15-15-6.72882-15-15-15zm0 27.09674c-6.67023 0-12.0968-5.42651-12.0968-12.09674s5.42657-12.0968 12.0968-12.0968 12.0968 5.42657 12.0968 12.0968-5.42657 12.09674-12.0968 12.09674z\"></path><path d=\"m16.18494 14.13489c.4519-.60956 1.04736-1.22357 1.84503-1.78943.65399-.46405.80804-1.36987.34448-2.02386s-1.36987-.80804-2.02386-.34448c-2.28326 1.61969-3.92487 4.05023-4.34308 6.83795-.20569 1.37109-.09198 2.78186.78857 3.90802.76654.98041 1.96106 1.5672 3.2063 1.5672 2.25348 0 4.08691-1.83337 4.08691-4.08691 0-2.19099-1.73712-3.97059-3.90435-4.06849zm-.18256 5.25219c-.65259 0-1.18372-.53113-1.18372-1.18372 0-.65253.53113-1.18365 1.18372-1.18365.65253 0 1.18365.53113 1.18365 1.18365.00001.6526-.53112 1.18372-1.18365 1.18372z\"></path></g></svg>                                                            \n                            \n                                                            <span class=\"eael-tab-title title-after-icon\" >Programme Intermédiaire</span>                                                    </li>\n                    \n                                  </ul>\n            </div>\n            \n            <div class=\"eael-tabs-content\">\n\t\t        \n                    <div id=\"priode-coloniale-tab\" class=\"clearfix eael-tab-content-item inactive\" data-title-link=\"priode-coloniale-tab\">\n\t\t\t\t        <div style=\"color: #303030;font-weight: 600;text-decoration: underline;font-size: 18px;margin: auto auto 15px auto\">Période Coloniale</div>\n<ul>\n \t<li>Source de Production : Captages de Kakoulima</li>\n \t<li>Capacité de production : 6000 m3 / JOUR</li>\n \t<li>Conduite de transport d’eau traitée (Kakoulima/Kaloum): DN 300 en Fonte Grise</li>\n \t<li>Source de financement :</li>\n \t<li>Année de mise en service : 1903</li>\n</ul>                    </div>\n\t\t        \n                    <div id=\"1er-projet-eau-tab\" class=\"clearfix eael-tab-content-item inactive\" data-title-link=\"1er-projet-eau-tab\">\n\t\t\t\t        <div style=\"color: #303030;font-weight: 600;text-decoration: underline;font-size: 18px;margin: auto auto 15px auto\">1er Projet Eau : 1961 &#8211; 1964</div><ul><li>Source de Production: Grandes chutes</li><li>Conduite de transport d’eau brute (Grandes chutes / Yessoulou): DN 800 en Acier</li><li>Station de traitement : Yessoulou 1<ul><li style=\"list-style-type: circle\">Capacité de production: 49.000 m3/j</li></ul></li><li>Conduite de transport d’eau traitée (Yessoulou/Aviation): DN 700 en Acier</li><li>Réservoirs :<ul><li style=\"list-style-type: circle\">Aviation: 10.000 m3</li><li style=\"list-style-type: circle\">Belle-Vue: 2.500 m3</li><li style=\"list-style-type: circle\">Château d’eau Almamya : 1.500 m3</li></ul></li><li>Source de financement : KFW (Coopération Allemande)</li><li>Mode de financement : Don</li><li>Année de mise en service : 1964</li></ul>                    </div>\n\t\t        \n                    <div id=\"programme-intermdiaire-tab\" class=\"clearfix eael-tab-content-item inactive\" data-title-link=\"programme-intermdiaire-tab\">\n\t\t\t\t        <div style=\"color: #303030;font-weight: 600;text-decoration: underline;font-size: 18px;margin: auto auto 15px auto\">Programme Intermédiaire: 1976</div>\n<ul>\n \t<li>Forages de Kakimbo\n<ul>\n \t<li style=\"list-style-type: circle\">Nombre de forages : 7</li>\n \t<li style=\"list-style-type: circle\">Capacité Nominale : 10.000 m3/j</li>\n</ul>\n</li>\n \t<li>Forage de Bassia\n<ul>\n \t<li style=\"list-style-type: circle\">Nombre de forages : 1</li>\n \t<li style=\"list-style-type: circle\">Capacité Nominale : 1.000 m3/j</li>\n</ul>\n</li>\n \t<li>Source de financement : IDA, BAD et Gouvernement Guinéen</li>\n \t<li>Mode de financement : Prêt</li>\n \t<li>Année de mise en service : 1981 / 1983</li>\n</ul>                    </div>\n\t\t        \n                    <div id=\"2me-projet-eau-tab\" class=\"clearfix eael-tab-content-item inactive\" data-title-link=\"2me-projet-eau-tab\">\n\t\t\t\t        <div style=\"color: #303030;font-weight: 600;text-decoration: underline;font-size: 18px;margin: auto auto 15px auto\">2ème Projet Eau : 1991 &#8211; 1994</div>\n<ul>\n \t<li>Source de Production : Grandes chutes</li>\n \t<li>Conduite de transport d’eau brute (Grandes chutes / Yessoulou): DN 1000 en Fonte Ductile</li>\n \t<li>Station de traitement : Yessoulou 2\n<ul>\n \t<li style=\"list-style-type: circle\">Capacité de production : 37.000 m3/j</li>\n</ul>\n</li>\n \t<li>Conduite de transport d’eau traitée (Yessoulou/Enta): DN 1100 en Fonte Ductile</li>\n \t<li>Conduite de transport d’eau traitée (Enta / Sangoyah): DN 1100 en PRV (3,5 Km)</li>\n \t<li>Conduite de transport d’eau traitée (Sangoyah / Réservoir Simbaya) : DN 600</li>\n \t<li>Conduite de transport d’eau traitée (Sangoyah / Réservoir Koloma) : DN 800</li>\n</ul>\n<ul>\n \t<li>Réservoirs :\n<ul style=\"list-style-type: circle\">\n \t<li>Simbaya : 2.500 m3</li>\n \t<li>Koloma : 2.500 m3</li>\n \t<li>JICA 1: 250 m3</li>\n \t<li>JICA 2 : 5.000 m3</li>\n \t<li>JICA 3 : 5.000 m3</li>\n</ul>\n</li>\n \t<li>Conduite de transport d’eau traitée (Tombolia / Dabondy) : DN 400 (Réhabilitation)</li>\n \t<li>Source de financement : IDA, AFD, BEI, BAD et Etat Guinéen</li>\n \t<li>Mode de financement : Prêt</li>\n \t<li>Année de mise en service : 1994</li>\n</ul>                    </div>\n\t\t        \n                    <div id=\"3me-projet-eau-tab\" class=\"clearfix eael-tab-content-item inactive\" data-title-link=\"3me-projet-eau-tab\">\n\t\t\t\t        <div style=\"color: #303030;font-weight: 600;text-decoration: underline;font-size: 18px;margin: auto auto 15px auto\">3ème Projet Eau : 1991 &#8211; 1994</div>\n<ul>\n \t<li>Complément Conduite de transport d’eau brute (Grandes chutes / Yessoulou): DN 1000 en Fonte Ductile sur 8 Km</li>\n \t<li>Station de traitement : Yessoulou 3\n<ul>\n \t<li style=\"list-style-type: circle\">Capacité de production : 37.000 m3/j</li>\n</ul>\n</li>\n \t<li>Complément Conduite de transport d’eau traitée (Enta / Sangoyah): DN 1100 en Fibre de verre (PRV) sur 3,5 Km</li>\n \t<li>Réservoirs :\n<ul style=\"list-style-type: circle\">\n \t<li>Sonfonia : 3.000 m3</li>\n \t<li>Cimenterie 1 : 2.250 m3</li>\n \t<li>Cimenterie 2: 1.000 m3</li>\n</ul>\n</li>\n \t<li>Source de financement : JICA</li>\n \t<li>Mode de financement : Don</li>\n \t<li>Année de mise en service : 2009</li>\n</ul>                    </div>\n\t\t        \n                    <div id=\"programme-intermdiaire-tab\" class=\"clearfix eael-tab-content-item inactive\" data-title-link=\"programme-intermdiaire-tab\">\n\t\t\t\t        <div style=\"color: #303030;font-weight: 600;text-decoration: underline;font-size: 18px;margin: auto auto 15px auto\">Programme Intermédiaire</div>\n<ul>\n \t<li>Forages de Donka en 2008\n<ul>\n \t<li style=\"list-style-type: circle\">Nombre de forages : 2</li>\n</ul>\n</li>\n \t<li>Forage de Kaporo Démoudoula en 2010\n<ul style=\"list-style-type: circle\">\n \t<li>Nombre de forages : 5</li>\n \t<li>Capacité Nominale :1650 m3/j</li>\n</ul>\n</li>\n \t<li>Forage de Kakoulima en 2013\n<ul style=\"list-style-type: circle\">\n \t<li>Nombre de forages : 12</li>\n \t<li>Capacité Nominale : 6.000 m3/j</li>\n</ul>\n</li>\n \t<li>Station de traitement : Lac Sonfonia en 2009\n<ul>\n \t<li style=\"list-style-type: circle\">Capacité de production : 10.000 m3/j</li>\n</ul>\n</li>\n \t<li>Source de financement : Gouvernement Guinéen (BND)</li>\n</ul>                    </div>\n\t\t                    </div>\n        </div>\n\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t\t</div>\n\t\t</div>\n\t\t\t\t\t</div>\n\t\t</section>\n\t\t\t\t\t</div>\n\t\t</div>\n\t\t\t\t\t</div>\n\t\t</section>\n\t\t\t\t<section class=\"has_eae_slider elementor-section elementor-top-section elementor-element elementor-element-08b9be2 elementor-section-content-space-between elementor-section-stretched elementor-section-boxed elementor-section-height-default elementor-section-height-default elementor-invisible\" data-eae-slider=\"52556\" data-id=\"08b9be2\" data-element_type=\"section\" data-e-type=\"section\" data-settings=\"{&quot;animation&quot;:&quot;fadeInLeft&quot;,&quot;background_background&quot;:&quot;classic&quot;,&quot;stretch_section&quot;:&quot;section-stretched&quot;}\">\n\t\t\t\t\t\t<div class=\"elementor-container elementor-column-gap-no\">\n\t\t\t\t\t<div class=\"has_eae_slider elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-970cf60\" data-eae-slider=\"88419\" data-id=\"970cf60\" data-element_type=\"column\" data-e-type=\"column\" data-settings=\"{&quot;background_background&quot;:&quot;classic&quot;}\">\n\t\t\t<div class=\"elementor-widget-wrap elementor-element-populated\">\n\t\t\t\t\t\t<div class=\"elementor-element elementor-element-94798f5 elementor-widget elementor-widget-heading\" data-id=\"94798f5\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"heading.default\">\n\t\t\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<h2 class=\"elementor-heading-title elementor-size-default\">Évolution institutionnelle du secteur de l'eau en Guinée</h2>\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t<div class=\"elementor-element elementor-element-82ab5ec elementor-widget elementor-widget-eael-feature-list\" data-id=\"82ab5ec\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"eael-feature-list.default\">\n\t\t\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t<div class=\"-icon-position-left -tablet-icon-position-left -mobile-icon-position-left\">\n\t\t\t<ul id=\"eael-feature-list-82ab5ec\" class=\"eael-feature-list-items square stacked connector-type-classic eael-feature-list-vertical\" data-layout-tablet=\"vertical\" data-layout-mobile=\"vertical\">\n\t\t\t                <li class=\"eael-feature-list-item elementor-repeater-item-b8e2769\">\n                                            <span class=\"connector\" style=\"right: calc(100% - 43px); left: 0;\"></span>\n                        <span class=\"connector connector-tablet\" style=\"right: calc(100% - 43px); left: 0;\"></span>\n                        <span class=\"connector connector-mobile\" style=\"right: calc(100% - 43px); left: 0;\"></span>\n                    \n\t\t\t\t\t\t<div class=\"eael-feature-list-icon-box\">\n\t\t\t\t\t\t\t<div class=\"eael-feature-list-icon-inner\">\n\n\t\t\t\t\t\t\t\t<span class=\"eael-feature-list-icon fl-icon-0\">\n\n\t\t<i aria-hidden=\"true\" class=\"far fa-circle\"></i>\t\t\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t</div>\n\t\t\t\t\t\t<div class=\"eael-feature-list-content-box\">\n                            <h2 class=\"eael-feature-list-title\">Après l’indépendance</h2>\t\t\t\t\t\t<p class=\"eael-feature-list-content\">En 1961, <strong>l’Entreprise Nationale de Distribution d’Eau de Guinée (DEG)</strong> a assuré les services de fourniture d’eau potable aux populations urbaines.\n<br><br>\nLa DEG s’est heurtée à de nombreuses contraintes qui ont contribué à faire d’elle une Entreprise de moins en moins capable de faire face aux tâches qui lui avaient été assignées.\n<br><br>\nEn 1984, les performances du secteur pouvaient se résumer ainsi qui suit :<br><br>\n<ul style=\"list-style-type:disc!important;font-family: Montserrat, sans-serif\">\n<li>Sept (7) villes du pays (Conakry, Kankan, N’Zérékoré, Kindia, Mamou, Faranah et Gueckédou) étaient dotées de systèmes d’alimentation en Eau potable plus ou moins fonctionnels.\n\n<li>Moins de 40% de la population urbaine étaient desservis en Eau potable.</li>\n<li>\nEnviron 12.000 abonnés dont 9.000 à Conakry et 3.000 à l’intérieur.</li>\n<li>Moins de 50% des demandes de branchements étaient satisfaites.</li></ul><br>\n<span style=\"font-family: Montserrat, sans-serif\">Ces résultats ont démontré à suffisance la nécessité d’une profonde restructuration.</span></p>\n\t\t\t\t\t\t</div>\n\n\t\t\t\t\t</li>\n\t\t\t\t                <li class=\"eael-feature-list-item elementor-repeater-item-97fda59\">\n                                            <span class=\"connector\" style=\"right: calc(100% - 43px); left: 0;\"></span>\n                        <span class=\"connector connector-tablet\" style=\"right: calc(100% - 43px); left: 0;\"></span>\n                        <span class=\"connector connector-mobile\" style=\"right: calc(100% - 43px); left: 0;\"></span>\n                    \n\t\t\t\t\t\t<div class=\"eael-feature-list-icon-box\">\n\t\t\t\t\t\t\t<div class=\"eael-feature-list-icon-inner\">\n\n\t\t\t\t\t\t\t\t<span class=\"eael-feature-list-icon fl-icon-1\">\n\n\t\t<i aria-hidden=\"true\" class=\"fas fa-angle-down\"></i>\t\t\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t</div>\n\t\t\t\t\t\t<div class=\"eael-feature-list-content-box\">\n                            <h2 class=\"eael-feature-list-title\">Première réforme</h2>\t\t\t\t\t\t<p class=\"eael-feature-list-content\"><ul style=\"list-style-type:disc!important;font-family: Montserrat, sans-serif\"><li>La restructuration du secteur de l’eau potable a eu lieu en 1989 et a donné naissance à la SONEG (Société Nationale des Eaux de Guinée) société de patrimoine et à la <strong>SEEG</strong> (Société d’Exploitation des Eaux de Guinée) composée de partenaires privés et de l’État guinéen.</li>\n<li>Un contrat de type affermage liait la SONEG à la SEEG pour une durée de 10 ans.</li>\n<li>A l’issue de cette réforme, trois acteurs ont intervenu dans le secteur urbain de l’eau potable, avec rôles et obligations bien définis : L’ETAT, la SONEG, la SEEG.</li>\n<li>Elle a favorisé un développement certain du secteur urbain de l’eau potable en Guinée durant la période 1989 - 2000.</li></ul></p>\n\t\t\t\t\t\t</div>\n\n\t\t\t\t\t</li>\n\t\t\t\t                <li class=\"eael-feature-list-item elementor-repeater-item-42b1925\">\n                                            <span class=\"connector\" style=\"right: calc(100% - 43px); left: 0;\"></span>\n                        <span class=\"connector connector-tablet\" style=\"right: calc(100% - 43px); left: 0;\"></span>\n                        <span class=\"connector connector-mobile\" style=\"right: calc(100% - 43px); left: 0;\"></span>\n                    \n\t\t\t\t\t\t<div class=\"eael-feature-list-icon-box\">\n\t\t\t\t\t\t\t<div class=\"eael-feature-list-icon-inner\">\n\n\t\t\t\t\t\t\t\t<span class=\"eael-feature-list-icon fl-icon-2\">\n\n\t\t<i aria-hidden=\"true\" class=\"fas fa-bullseye\"></i>\t\t\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t</div>\n\t\t\t\t\t\t<div class=\"eael-feature-list-content-box\">\n                            <h2 class=\"eael-feature-list-title\">Après l’Affermage</h2>\t\t\t\t\t\t<p class=\"eael-feature-list-content\">Après le retrait brutal du partenaire à fin 2000, la société de patrimoine ayant repris les installations a mis en place en 2001 une Administration Déléguée, chargée de gérer le service désormais dénommé \"Service d’Exploitation des Eaux de Guinée\".\n<br><br>\nAinsi, pour éviter la rupture de la fourniture d’eau aux populations d’une part, et maintenir le niveau du service à la clientèle d’autre part, le Gouvernement Guinéen a créé le 18 décembre 2001, une Société Anonyme à Participation Publique dénommée <strong>Société des Eaux de Guinée</strong> (SEG).\n<br><br>\nCette nouvelle Société a pour objet la gestion du patrimoine et de tous les droits et obligations qui en découlent, l’exploitation, l’entretien, le renouvellement, la réhabilitation et le développement des installations de l’hydraulique urbaine en vue d’assurer la fourniture d’eau potable en Guinée.\n<br><br>\nLa SEG est administrée par un conseil d’administration et est liée à l’Etat par un contrat plan triennal.</p>\n\t\t\t\t\t\t</div>\n\n\t\t\t\t\t</li>\n\t\t\t\t\t\t\t</ul>\n\t\t</div>\n\t\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t<div class=\"elementor-element elementor-element-2c847b2 elementor-widget elementor-widget-spacer\" data-id=\"2c847b2\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"spacer.default\">\n\t\t\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t<div class=\"elementor-spacer\">\n\t\t\t<div class=\"elementor-spacer-inner\"></div>\n\t\t</div>\n\t\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t\t</div>\n\t\t</div>\n\t\t\t\t\t</div>\n\t\t</section>\n\t\t\t\t<section class=\"has_eae_slider elementor-section elementor-top-section elementor-element elementor-element-622336f elementor-section-boxed elementor-section-height-default elementor-section-height-default\" data-eae-slider=\"98701\" data-id=\"622336f\" data-element_type=\"section\" data-e-type=\"section\">\n\t\t\t\t\t\t<div class=\"elementor-container elementor-column-gap-default\">\n\t\t\t\t\t<div class=\"has_eae_slider elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-3b81614\" data-eae-slider=\"48085\" data-id=\"3b81614\" data-element_type=\"column\" data-e-type=\"column\">\n\t\t\t<div class=\"elementor-widget-wrap elementor-element-populated\">\n\t\t\t\t\t\t<div class=\"elementor-element elementor-element-cdcb92b elementor-widget elementor-widget-spacer\" data-id=\"cdcb92b\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"spacer.default\">\n\t\t\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t<div class=\"elementor-spacer\">\n\t\t\t<div class=\"elementor-spacer-inner\"></div>\n\t\t</div>\n\t\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t\t</div>\n\t\t</div>\n\t\t\t\t\t</div>\n\t\t</section>\n\t\t\t\t</div>\n\t\t",
+    "protected": false
+  },
+  "excerpt": {
+    "rendered": "<p>Historique de la SEG Période Coloniale 1er Projet Eau Programme Intermédiaire 2ème Projet Eau 3ème Projet Eau Programme Intermédiaire Période&#8230;</p>\n",
+    "protected": false
+  },
+  "author": 1,
+  "featured_media": 0,
+  "parent": 0,
+  "menu_order": 0,
+  "comment_status": "closed",
+  "ping_status": "closed",
+  "template": "elementor_header_footer",
+  "meta": {
+    "om_disable_all_campaigns": false,
+    "_monsterinsights_skip_tracking": false,
+    "_monsterinsights_sitenote_active": false,
+    "_monsterinsights_sitenote_note": "",
+    "_monsterinsights_sitenote_category": 0,
+    "footnotes": ""
+  },
+  "class_list": [
+    "post-9011",
+    "page",
+    "type-page",
+    "status-publish",
+    "hentry"
+  ],
+  "aioseo_notices": [],
+  "aioseo_head": "\n\t\t<!-- All in One SEO 4.9.8 - aioseo.com -->\n\t<meta name=\"description\" content=\"Historique de la SEG Période Coloniale 1er Projet Eau Programme Intermédiaire 2ème Projet Eau 3ème Projet Eau Programme Intermédiaire Période Coloniale Source de Production : Captages de Kakoulima Capacité de production : 6000 m3 / JOUR Conduite de transport d’eau traitée (Kakoulima/Kaloum): DN 300 en Fonte Grise Source de financement : Année de mise en service : 1903 1er Projet Eau\" />\n\t<meta name=\"robots\" content=\"max-image-preview:large\" />\n\t<link rel=\"canonical\" href=\"https://segguinee.com/historique/\" />\n\t<meta name=\"generator\" content=\"All in One SEO (AIOSEO) 4.9.8\" />\n\t\t<meta property=\"og:locale\" content=\"fr_CA\" />\n\t\t<meta property=\"og:site_name\" content=\"SEG GUINÉE - L&#039;Eau c&#039;est la VIE !\" />\n\t\t<meta property=\"og:type\" content=\"article\" />\n\t\t<meta property=\"og:title\" content=\"Historique - SEG GUINÉE\" />\n\t\t<meta property=\"og:description\" content=\"Historique de la SEG Période Coloniale 1er Projet Eau Programme Intermédiaire 2ème Projet Eau 3ème Projet Eau Programme Intermédiaire Période Coloniale Source de Production : Captages de Kakoulima Capacité de production : 6000 m3 / JOUR Conduite de transport d’eau traitée (Kakoulima/Kaloum): DN 300 en Fonte Grise Source de financement : Année de mise en service : 1903 1er Projet Eau\" />\n\t\t<meta property=\"og:url\" content=\"https://segguinee.com/historique/\" />\n\t\t<meta property=\"og:image\" content=\"https://segguinee.com/wp-content/uploads/2025/08/cropped-logo-seg-guinee-nimba.png\" />\n\t\t<meta property=\"og:image:secure_url\" content=\"https://segguinee.com/wp-content/uploads/2025/08/cropped-logo-seg-guinee-nimba.png\" />\n\t\t<meta property=\"article:published_time\" content=\"2023-02-02T21:04:47+00:00\" />\n\t\t<meta property=\"article:modified_time\" content=\"2023-06-16T12:47:01+00:00\" />\n\t\t<meta name=\"twitter:card\" content=\"summary_large_image\" />\n\t\t<meta name=\"twitter:title\" content=\"Historique - SEG GUINÉE\" />\n\t\t<meta name=\"twitter:description\" content=\"Historique de la SEG Période Coloniale 1er Projet Eau Programme Intermédiaire 2ème Projet Eau 3ème Projet Eau Programme Intermédiaire Période Coloniale Source de Production : Captages de Kakoulima Capacité de production : 6000 m3 / JOUR Conduite de transport d’eau traitée (Kakoulima/Kaloum): DN 300 en Fonte Grise Source de financement : Année de mise en service : 1903 1er Projet Eau\" />\n\t\t<meta name=\"twitter:image\" content=\"https://segguinee.com/wp-content/uploads/2025/08/cropped-logo-seg-guinee-nimba.png\" />\n\t\t<script type=\"application/ld+json\" class=\"aioseo-schema\">\n\t\t\t{\"@context\":\"https:\\/\\/schema.org\",\"@graph\":[{\"@type\":\"BreadcrumbList\",\"@id\":\"https:\\/\\/segguinee.com\\/historique\\/#breadcrumblist\",\"itemListElement\":[{\"@type\":\"ListItem\",\"@id\":\"https:\\/\\/segguinee.com#listItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https:\\/\\/segguinee.com\",\"nextItem\":{\"@type\":\"ListItem\",\"@id\":\"https:\\/\\/segguinee.com\\/historique\\/#listItem\",\"name\":\"Historique\"}},{\"@type\":\"ListItem\",\"@id\":\"https:\\/\\/segguinee.com\\/historique\\/#listItem\",\"position\":2,\"name\":\"Historique\",\"previousItem\":{\"@type\":\"ListItem\",\"@id\":\"https:\\/\\/segguinee.com#listItem\",\"name\":\"Home\"}}]},{\"@type\":\"Organization\",\"@id\":\"https:\\/\\/segguinee.com\\/#organization\",\"name\":\"SEG GUIN\\u00c9E\",\"description\":\"L'Eau c'est la VIE !\",\"url\":\"https:\\/\\/segguinee.com\\/\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https:\\/\\/segguinee.com\\/wp-content\\/uploads\\/2025\\/08\\/cropped-logo-seg-guinee-nimba.png\",\"@id\":\"https:\\/\\/segguinee.com\\/historique\\/#organizationLogo\",\"width\":1012,\"height\":999},\"image\":{\"@id\":\"https:\\/\\/segguinee.com\\/historique\\/#organizationLogo\"}},{\"@type\":\"WebPage\",\"@id\":\"https:\\/\\/segguinee.com\\/historique\\/#webpage\",\"url\":\"https:\\/\\/segguinee.com\\/historique\\/\",\"name\":\"Historique - SEG GUIN\\u00c9E\",\"description\":\"Historique de la SEG P\\u00e9riode Coloniale 1er Projet Eau Programme Interm\\u00e9diaire 2\\u00e8me Projet Eau 3\\u00e8me Projet Eau Programme Interm\\u00e9diaire P\\u00e9riode Coloniale Source de Production : Captages de Kakoulima Capacit\\u00e9 de production : 6000 m3 \\/ JOUR Conduite de transport d\\u2019eau trait\\u00e9e (Kakoulima\\/Kaloum): DN 300 en Fonte Grise Source de financement : Ann\\u00e9e de mise en service : 1903 1er Projet Eau\",\"inLanguage\":\"fr-CA\",\"isPartOf\":{\"@id\":\"https:\\/\\/segguinee.com\\/#website\"},\"breadcrumb\":{\"@id\":\"https:\\/\\/segguinee.com\\/historique\\/#breadcrumblist\"},\"datePublished\":\"2023-02-02T21:04:47+00:00\",\"dateModified\":\"2023-06-16T12:47:01+00:00\"},{\"@type\":\"WebSite\",\"@id\":\"https:\\/\\/segguinee.com\\/#website\",\"url\":\"https:\\/\\/segguinee.com\\/\",\"name\":\"SEG GUIN\\u00c9E\",\"description\":\"L'Eau c'est la VIE !\",\"inLanguage\":\"fr-CA\",\"publisher\":{\"@id\":\"https:\\/\\/segguinee.com\\/#organization\"}}]}\n\t\t</script>\n\t\t<!-- All in One SEO -->\n\n",
+  "aioseo_head_json": {
+    "title": "Historique - SEG GUINÉE",
+    "description": "Historique de la SEG Période Coloniale 1er Projet Eau Programme Intermédiaire 2ème Projet Eau 3ème Projet Eau Programme Intermédiaire Période Coloniale Source de Production : Captages de Kakoulima Capacité de production : 6000 m3 / JOUR Conduite de transport d’eau traitée (Kakoulima/Kaloum): DN 300 en Fonte Grise Source de financement : Année de mise en service : 1903 1er Projet Eau",
+    "canonical_url": "https://segguinee.com/historique/",
+    "robots": "max-image-preview:large",
+    "keywords": "",
+    "webmasterTools": {
+      "miscellaneous": ""
+    },
+    "schema": {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "BreadcrumbList",
+          "@id": "https://segguinee.com/historique/#breadcrumblist",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "@id": "https://segguinee.com#listItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://segguinee.com",
+              "nextItem": {
+                "@type": "ListItem",
+                "@id": "https://segguinee.com/historique/#listItem",
+                "name": "Historique"
+              }
+            },
+            {
+              "@type": "ListItem",
+              "@id": "https://segguinee.com/historique/#listItem",
+              "position": 2,
+              "name": "Historique",
+              "previousItem": {
+                "@type": "ListItem",
+                "@id": "https://segguinee.com#listItem",
+                "name": "Home"
+              }
+            }
+          ]
+        },
+        {
+          "@type": "Organization",
+          "@id": "https://segguinee.com/#organization",
+          "name": "SEG GUINÉE",
+          "description": "L'Eau c'est la VIE !",
+          "url": "https://segguinee.com/",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://segguinee.com/wp-content/uploads/2025/08/cropped-logo-seg-guinee-nimba.png",
+            "@id": "https://segguinee.com/historique/#organizationLogo",
+            "width": 1012,
+            "height": 999
+          },
+          "image": {
+            "@id": "https://segguinee.com/historique/#organizationLogo"
+          }
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://segguinee.com/historique/#webpage",
+          "url": "https://segguinee.com/historique/",
+          "name": "Historique - SEG GUINÉE",
+          "description": "Historique de la SEG Période Coloniale 1er Projet Eau Programme Intermédiaire 2ème Projet Eau 3ème Projet Eau Programme Intermédiaire Période Coloniale Source de Production : Captages de Kakoulima Capacité de production : 6000 m3 / JOUR Conduite de transport d’eau traitée (Kakoulima/Kaloum): DN 300 en Fonte Grise Source de financement : Année de mise en service : 1903 1er Projet Eau",
+          "inLanguage": "fr-CA",
+          "isPartOf": {
+            "@id": "https://segguinee.com/#website"
+          },
+          "breadcrumb": {
+            "@id": "https://segguinee.com/historique/#breadcrumblist"
+          },
+          "datePublished": "2023-02-02T21:04:47+00:00",
+          "dateModified": "2023-06-16T12:47:01+00:00"
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://segguinee.com/#website",
+          "url": "https://segguinee.com/",
+          "name": "SEG GUINÉE",
+          "description": "L'Eau c'est la VIE !",
+          "inLanguage": "fr-CA",
+          "publisher": {
+            "@id": "https://segguinee.com/#organization"
+          }
+        }
+      ]
+    },
+    "og:locale": "fr_CA",
+    "og:site_name": "SEG GUINÉE - L'Eau c'est la VIE !",
+    "og:type": "article",
+    "og:title": "Historique - SEG GUINÉE",
+    "og:description": "Historique de la SEG Période Coloniale 1er Projet Eau Programme Intermédiaire 2ème Projet Eau 3ème Projet Eau Programme Intermédiaire Période Coloniale Source de Production : Captages de Kakoulima Capacité de production : 6000 m3 / JOUR Conduite de transport d’eau traitée (Kakoulima/Kaloum): DN 300 en Fonte Grise Source de financement : Année de mise en service : 1903 1er Projet Eau",
+    "og:url": "https://segguinee.com/historique/",
+    "og:image": "https://segguinee.com/wp-content/uploads/2025/08/cropped-logo-seg-guinee-nimba.png",
+    "og:image:secure_url": "https://segguinee.com/wp-content/uploads/2025/08/cropped-logo-seg-guinee-nimba.png",
+    "article:published_time": "2023-02-02T21:04:47+00:00",
+    "article:modified_time": "2023-06-16T12:47:01+00:00",
+    "twitter:card": "summary_large_image",
+    "twitter:title": "Historique - SEG GUINÉE",
+    "twitter:description": "Historique de la SEG Période Coloniale 1er Projet Eau Programme Intermédiaire 2ème Projet Eau 3ème Projet Eau Programme Intermédiaire Période Coloniale Source de Production : Captages de Kakoulima Capacité de production : 6000 m3 / JOUR Conduite de transport d’eau traitée (Kakoulima/Kaloum): DN 300 en Fonte Grise Source de financement : Année de mise en service : 1903 1er Projet Eau",
+    "twitter:image": "https://segguinee.com/wp-content/uploads/2025/08/cropped-logo-seg-guinee-nimba.png"
+  },
+  "aioseo_meta_data": {
+    "post_id": "9011",
+    "title": null,
+    "description": null,
+    "keywords": null,
+    "keyphrases": null,
+    "primary_term": null,
+    "canonical_url": null,
+    "og_title": null,
+    "og_description": null,
+    "og_object_type": "default",
+    "og_image_type": "default",
+    "og_image_url": null,
+    "og_image_width": null,
+    "og_image_height": null,
+    "og_image_custom_url": null,
+    "og_image_custom_fields": null,
+    "og_video": null,
+    "og_custom_url": null,
+    "og_article_section": null,
+    "og_article_tags": null,
+    "twitter_use_og": false,
+    "twitter_card": "default",
+    "twitter_image_type": "default",
+    "twitter_image_url": null,
+    "twitter_image_custom_url": null,
+    "twitter_image_custom_fields": null,
+    "twitter_title": null,
+    "twitter_description": null,
+    "schema": {
+      "blockGraphs": [],
+      "customGraphs": [],
+      "default": {
+        "data": {
+          "Article": [],
+          "Course": [],
+          "Dataset": [],
+          "FAQPage": [],
+          "Movie": [],
+          "Person": [],
+          "Product": [],
+          "ProductReview": [],
+          "Car": [],
+          "Recipe": [],
+          "Service": [],
+          "SoftwareApplication": [],
+          "WebPage": []
+        },
+        "graphName": "",
+        "isEnabled": true
+      },
+      "graphs": []
+    },
+    "schema_type": "default",
+    "schema_type_options": null,
+    "pillar_content": false,
+    "robots_default": true,
+    "robots_noindex": false,
+    "robots_noarchive": false,
+    "robots_nosnippet": false,
+    "robots_nofollow": false,
+    "robots_noimageindex": false,
+    "robots_noodp": false,
+    "robots_notranslate": false,
+    "robots_max_snippet": null,
+    "robots_max_videopreview": null,
+    "robots_max_imagepreview": "large",
+    "priority": null,
+    "frequency": null,
+    "local_seo": null,
+    "breadcrumb_settings": null,
+    "limit_modified_date": false,
+    "ai": null,
+    "created": "2023-03-22 10:37:03",
+    "updated": "2023-06-16 13:01:31",
+    "seo_analyzer_scan_date": null
+  },
+  "aioseo_breadcrumb": "<div class=\"aioseo-breadcrumbs\"><span class=\"aioseo-breadcrumb\">\n\t\t\t<a href=\"https://segguinee.com\" title=\"Home\">Home</a>\n\t\t</span><span class=\"aioseo-breadcrumb-separator\">&raquo;</span><span class=\"aioseo-breadcrumb\">\n\t\t\tHistorique\n\t\t</span></div>",
+  "aioseo_breadcrumb_json": [
+    {
+      "label": "Home",
+      "link": "https://segguinee.com"
+    },
+    {
+      "label": "Historique",
+      "link": "https://segguinee.com/historique/"
+    }
+  ],
+  "_links": {
+    "self": [
+      {
+        "href": "https://segguinee.com/wp-json/wp/v2/pages/9011",
+        "targetHints": {
+          "allow": [
+            "GET"
+          ]
+        }
+      }
+    ],
+    "collection": [
+      {
+        "href": "https://segguinee.com/wp-json/wp/v2/pages"
+      }
+    ],
+    "about": [
+      {
+        "href": "https://segguinee.com/wp-json/wp/v2/types/page"
+      }
+    ],
+    "author": [
+      {
+        "embeddable": true,
+        "href": "https://segguinee.com/wp-json/wp/v2/users/1"
+      }
+    ],
+    "replies": [
+      {
+        "embeddable": true,
+        "href": "https://segguinee.com/wp-json/wp/v2/comments?post=9011"
+      }
+    ],
+    "version-history": [
+      {
+        "count": 3,
+        "href": "https://segguinee.com/wp-json/wp/v2/pages/9011/revisions"
+      }
+    ],
+    "predecessor-version": [
+      {
+        "id": 9853,
+        "href": "https://segguinee.com/wp-json/wp/v2/pages/9011/revisions/9853"
+      }
+    ],
+    "wp:attachment": [
+      {
+        "href": "https://segguinee.com/wp-json/wp/v2/media?parent=9011"
+      }
+    ],
+    "curies": [
+      {
+        "name": "wp",
+        "href": "https://api.w.org/{rel}",
+        "templated": true
+      }
+    ]
+  },
+  "_embedded": {
+    "author": [
+      {
+        "id": 1,
+        "name": "admin",
+        "url": "https://dev.segguinee.com",
+        "description": "",
+        "link": "https://segguinee.com/author/admin_devseg/",
+        "slug": "admin_devseg",
+        "avatar_urls": {
+          "24": "https://secure.gravatar.com/avatar/16cc71b2ae20c7a127068e26782c83f62886b72b570b91f870394b796b5460c4?s=24&d=mm&r=g",
+          "48": "https://secure.gravatar.com/avatar/16cc71b2ae20c7a127068e26782c83f62886b72b570b91f870394b796b5460c4?s=48&d=mm&r=g",
+          "96": "https://secure.gravatar.com/avatar/16cc71b2ae20c7a127068e26782c83f62886b72b570b91f870394b796b5460c4?s=96&d=mm&r=g",
+          "128": "https://secure.gravatar.com/avatar/16cc71b2ae20c7a127068e26782c83f62886b72b570b91f870394b796b5460c4?s=128&d=mm&r=g"
+        },
+        "is_super_admin": true,
+        "woocommerce_meta": {
+          "variable_product_tour_shown": "",
+          "activity_panel_inbox_last_read": "",
+          "activity_panel_reviews_last_read": "",
+          "categories_report_columns": "",
+          "coupons_report_columns": "",
+          "customers_report_columns": "",
+          "orders_report_columns": "",
+          "products_report_columns": "",
+          "revenue_report_columns": "",
+          "taxes_report_columns": "",
+          "variations_report_columns": "",
+          "dashboard_sections": "",
+          "dashboard_chart_type": "",
+          "dashboard_chart_interval": "",
+          "dashboard_leaderboard_rows": "",
+          "order_attribution_install_banner_dismissed": "",
+          "scheduled_updates_promotion_notice_dismissed": "",
+          "homepage_layout": "",
+          "homepage_stats": "",
+          "task_list_tracked_started_tasks": "",
+          "android_app_banner_dismissed": "",
+          "launch_your_store_tour_hidden": "",
+          "coming_soon_banner_dismissed": ""
+        },
+        "_links": {
+          "self": [
+            {
+              "href": "https://segguinee.com/wp-json/wp/v2/users/1",
+              "targetHints": {
+                "allow": [
+                  "GET"
+                ]
+              }
+            }
+          ],
+          "collection": [
+            {
+              "href": "https://segguinee.com/wp-json/wp/v2/users"
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

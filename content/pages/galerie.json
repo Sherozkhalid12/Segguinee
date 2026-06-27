@@ -1,0 +1,400 @@
+{
+  "id": 6741,
+  "date": "2021-02-19T17:27:36",
+  "date_gmt": "2021-02-19T17:27:36",
+  "guid": {
+    "rendered": "https://dev.segguinee.com/?page_id=6741"
+  },
+  "modified": "2023-03-03T21:56:36",
+  "modified_gmt": "2023-03-03T21:56:36",
+  "slug": "galerie",
+  "status": "publish",
+  "type": "page",
+  "link": "https://segguinee.com/galerie/",
+  "title": {
+    "rendered": "Médiathèque"
+  },
+  "content": {
+    "rendered": "\t\t<div data-elementor-type=\"wp-page\" data-elementor-id=\"6741\" class=\"elementor elementor-6741\" data-elementor-post-type=\"page\">\n\t\t\t\t\t\t<section class=\"has_eae_slider elementor-section elementor-top-section elementor-element elementor-element-59e4f8c elementor-section-boxed elementor-section-height-default elementor-section-height-default\" data-eae-slider=\"20447\" data-id=\"59e4f8c\" data-element_type=\"section\" data-e-type=\"section\">\n\t\t\t\t\t\t<div class=\"elementor-container elementor-column-gap-default\">\n\t\t\t\t\t<div class=\"has_eae_slider elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-38756e7\" data-eae-slider=\"55648\" data-id=\"38756e7\" data-element_type=\"column\" data-e-type=\"column\">\n\t\t\t<div class=\"elementor-widget-wrap elementor-element-populated\">\n\t\t\t\t\t\t<div class=\"elementor-element elementor-element-1494120 animated-slow elementor-invisible elementor-widget elementor-widget-heading\" data-id=\"1494120\" data-element_type=\"widget\" data-e-type=\"widget\" data-settings=\"{&quot;_animation&quot;:&quot;fadeIn&quot;,&quot;_animation_delay&quot;:500}\" data-widget_type=\"heading.default\">\n\t\t\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<h1 class=\"elementor-heading-title elementor-size-default\">Nos albums</h1>\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t<div class=\"elementor-element elementor-element-ec7c0e3 elementor-widget elementor-widget-bright_album\" data-id=\"ec7c0e3\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"bright_album.default\">\n\t\t\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\n            <div class=\"bright-album-list bright-album-list-shortcode bright-album-list-hover_overlay row\"> \t\t\t\t\n\t\t\t\n\t\t\t\t\t\t\t\t\t                        <div class=\"bright-album-item col-md-4 col-sm-6 col-xs-12 post-9492 bright_album type-bright_album status-publish has-post-thumbnail hentry\">\n                            <div class=\"bright-album-item-inner shadow\">\n\t\t\t\t\t\t\t\t<div class=\"bright-album-item-image\">\n\t\t\t\t\t\t\t\t\t<a class=\"bright-album-img-link\" href=\"https://segguinee.com/album/21eme-congres-de-laaea-a-abidjan/\">\n\t\t\t\t\t\t\t\t\t\t<img loading=\"lazy\" decoding=\"async\" width=\"480\" height=\"480\" src=\"https://segguinee.com/wp-content/uploads/2023/03/Group-9SEG-Album-480x480.png\" class=\"attachment-bright-course-thumb-post size-bright-course-thumb-post wp-post-image\" alt=\"\" srcset=\"https://segguinee.com/wp-content/uploads/2023/03/Group-9SEG-Album-480x480.png 480w, https://segguinee.com/wp-content/uploads/2023/03/Group-9SEG-Album-300x300.png 300w, https://segguinee.com/wp-content/uploads/2023/03/Group-9SEG-Album-1024x1024.png 1024w, https://segguinee.com/wp-content/uploads/2023/03/Group-9SEG-Album-150x150.png 150w, https://segguinee.com/wp-content/uploads/2023/03/Group-9SEG-Album-768x768.png 768w, https://segguinee.com/wp-content/uploads/2023/03/Group-9SEG-Album-1536x1536.png 1536w, https://segguinee.com/wp-content/uploads/2023/03/Group-9SEG-Album-600x600.png 600w, https://segguinee.com/wp-content/uploads/2023/03/Group-9SEG-Album-100x100.png 100w, https://segguinee.com/wp-content/uploads/2023/03/Group-9SEG-Album.png 1920w\" sizes=\"(max-width: 480px) 100vw, 480px\" />\t\t\t\t\t\t\t\t\t</a>\n\t\t\t\t\t\t\t\t</div>\n\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<div class=\"bright-album-item-description\">\n\t\t\t\t\t\t\t\t\t\t<a href=\"https://segguinee.com/album/21eme-congres-de-laaea-a-abidjan/\"><h3>21ème Congrès de l’AAEA à Abidjan</h3></a>\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\n                            </div>\n                        </div>\n                \t\t\t\t\t\t\t\t\t\t                        <div class=\"bright-album-item col-md-4 col-sm-6 col-xs-12 post-9497 bright_album type-bright_album status-publish has-post-thumbnail hentry\">\n                            <div class=\"bright-album-item-inner shadow\">\n\t\t\t\t\t\t\t\t<div class=\"bright-album-item-image\">\n\t\t\t\t\t\t\t\t\t<a class=\"bright-album-img-link\" href=\"https://segguinee.com/album/mission-devaluation-des-travaux-de-kankan-et-siguiri/\">\n\t\t\t\t\t\t\t\t\t\t<img loading=\"lazy\" decoding=\"async\" width=\"480\" height=\"480\" src=\"https://segguinee.com/wp-content/uploads/2023/03/Group-7SEG-Album-480x480.png\" class=\"attachment-bright-course-thumb-post size-bright-course-thumb-post wp-post-image\" alt=\"\" srcset=\"https://segguinee.com/wp-content/uploads/2023/03/Group-7SEG-Album-480x480.png 480w, https://segguinee.com/wp-content/uploads/2023/03/Group-7SEG-Album-300x300.png 300w, https://segguinee.com/wp-content/uploads/2023/03/Group-7SEG-Album-1024x1024.png 1024w, https://segguinee.com/wp-content/uploads/2023/03/Group-7SEG-Album-150x150.png 150w, https://segguinee.com/wp-content/uploads/2023/03/Group-7SEG-Album-768x768.png 768w, https://segguinee.com/wp-content/uploads/2023/03/Group-7SEG-Album-1536x1536.png 1536w, https://segguinee.com/wp-content/uploads/2023/03/Group-7SEG-Album-600x600.png 600w, https://segguinee.com/wp-content/uploads/2023/03/Group-7SEG-Album-100x100.png 100w, https://segguinee.com/wp-content/uploads/2023/03/Group-7SEG-Album.png 1920w\" sizes=\"(max-width: 480px) 100vw, 480px\" />\t\t\t\t\t\t\t\t\t</a>\n\t\t\t\t\t\t\t\t</div>\n\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<div class=\"bright-album-item-description\">\n\t\t\t\t\t\t\t\t\t\t<a href=\"https://segguinee.com/album/mission-devaluation-des-travaux-de-kankan-et-siguiri/\"><h3>Mission d’évaluation des Travaux de Kankan et Siguiri</h3></a>\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\n                            </div>\n                        </div>\n                \t\t\t\t\t\t\t\t\t\t                        <div class=\"bright-album-item col-md-4 col-sm-6 col-xs-12 post-9498 bright_album type-bright_album status-publish has-post-thumbnail hentry\">\n                            <div class=\"bright-album-item-inner shadow\">\n\t\t\t\t\t\t\t\t<div class=\"bright-album-item-image\">\n\t\t\t\t\t\t\t\t\t<a class=\"bright-album-img-link\" href=\"https://segguinee.com/album/projet-nema/\">\n\t\t\t\t\t\t\t\t\t\t<img loading=\"lazy\" decoding=\"async\" width=\"480\" height=\"480\" src=\"https://segguinee.com/wp-content/uploads/2023/03/Group-8SEG-Album-480x480.png\" class=\"attachment-bright-course-thumb-post size-bright-course-thumb-post wp-post-image\" alt=\"\" srcset=\"https://segguinee.com/wp-content/uploads/2023/03/Group-8SEG-Album-480x480.png 480w, https://segguinee.com/wp-content/uploads/2023/03/Group-8SEG-Album-300x300.png 300w, https://segguinee.com/wp-content/uploads/2023/03/Group-8SEG-Album-1024x1024.png 1024w, https://segguinee.com/wp-content/uploads/2023/03/Group-8SEG-Album-150x150.png 150w, https://segguinee.com/wp-content/uploads/2023/03/Group-8SEG-Album-768x768.png 768w, https://segguinee.com/wp-content/uploads/2023/03/Group-8SEG-Album-1536x1536.png 1536w, https://segguinee.com/wp-content/uploads/2023/03/Group-8SEG-Album-600x600.png 600w, https://segguinee.com/wp-content/uploads/2023/03/Group-8SEG-Album-100x100.png 100w, https://segguinee.com/wp-content/uploads/2023/03/Group-8SEG-Album.png 1920w\" sizes=\"(max-width: 480px) 100vw, 480px\" />\t\t\t\t\t\t\t\t\t</a>\n\t\t\t\t\t\t\t\t</div>\n\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<div class=\"bright-album-item-description\">\n\t\t\t\t\t\t\t\t\t\t<a href=\"https://segguinee.com/album/projet-nema/\"><h3>Projet Nema</h3></a>\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\n                            </div>\n                        </div>\n                \t\t\t\t\t\t\t\t\t\t                        <div class=\"bright-album-item col-md-4 col-sm-6 col-xs-12 post-9521 bright_album type-bright_album status-publish has-post-thumbnail hentry\">\n                            <div class=\"bright-album-item-inner shadow\">\n\t\t\t\t\t\t\t\t<div class=\"bright-album-item-image\">\n\t\t\t\t\t\t\t\t\t<a class=\"bright-album-img-link\" href=\"https://segguinee.com/album/photos-de-la-seg/\">\n\t\t\t\t\t\t\t\t\t\t<img loading=\"lazy\" decoding=\"async\" width=\"480\" height=\"480\" src=\"https://segguinee.com/wp-content/uploads/2023/03/Group-10SEG-Album-480x480.png\" class=\"attachment-bright-course-thumb-post size-bright-course-thumb-post wp-post-image\" alt=\"\" srcset=\"https://segguinee.com/wp-content/uploads/2023/03/Group-10SEG-Album-480x480.png 480w, https://segguinee.com/wp-content/uploads/2023/03/Group-10SEG-Album-300x300.png 300w, https://segguinee.com/wp-content/uploads/2023/03/Group-10SEG-Album-1024x1024.png 1024w, https://segguinee.com/wp-content/uploads/2023/03/Group-10SEG-Album-150x150.png 150w, https://segguinee.com/wp-content/uploads/2023/03/Group-10SEG-Album-768x768.png 768w, https://segguinee.com/wp-content/uploads/2023/03/Group-10SEG-Album-1536x1536.png 1536w, https://segguinee.com/wp-content/uploads/2023/03/Group-10SEG-Album-600x600.png 600w, https://segguinee.com/wp-content/uploads/2023/03/Group-10SEG-Album-100x100.png 100w, https://segguinee.com/wp-content/uploads/2023/03/Group-10SEG-Album.png 1920w\" sizes=\"(max-width: 480px) 100vw, 480px\" />\t\t\t\t\t\t\t\t\t</a>\n\t\t\t\t\t\t\t\t</div>\n\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<div class=\"bright-album-item-description\">\n\t\t\t\t\t\t\t\t\t\t<a href=\"https://segguinee.com/album/photos-de-la-seg/\"><h3>Photos de la SEG</h3></a>\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\n                            </div>\n                        </div>\n                \t\t\t\t\t\n        \t</div>\n\n\t\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t<div class=\"elementor-element elementor-element-b9365f7 elementor-widget elementor-widget-spacer\" data-id=\"b9365f7\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"spacer.default\">\n\t\t\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t<div class=\"elementor-spacer\">\n\t\t\t<div class=\"elementor-spacer-inner\"></div>\n\t\t</div>\n\t\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t\t</div>\n\t\t</div>\n\t\t\t\t\t</div>\n\t\t</section>\n\t\t\t\t<section class=\"has_eae_slider elementor-section elementor-top-section elementor-element elementor-element-f80db79 elementor-section-boxed elementor-section-height-default elementor-section-height-default\" data-eae-slider=\"13144\" data-id=\"f80db79\" data-element_type=\"section\" data-e-type=\"section\">\n\t\t\t\t\t\t<div class=\"elementor-container elementor-column-gap-default\">\n\t\t\t\t\t<div class=\"has_eae_slider elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-ad50572\" data-eae-slider=\"66768\" data-id=\"ad50572\" data-element_type=\"column\" data-e-type=\"column\">\n\t\t\t<div class=\"elementor-widget-wrap\">\n\t\t\t\t\t\t\t</div>\n\t\t</div>\n\t\t\t\t\t</div>\n\t\t</section>\n\t\t\t\t</div>\n\t\t",
+    "protected": false
+  },
+  "excerpt": {
+    "rendered": "<p>Nos albums 21ème Congrès de l’AAEA à Abidjan Mission d’évaluation des Travaux de Kankan et Siguiri Projet Nema</p>\n",
+    "protected": false
+  },
+  "author": 1,
+  "featured_media": 0,
+  "parent": 0,
+  "menu_order": 0,
+  "comment_status": "closed",
+  "ping_status": "closed",
+  "template": "",
+  "meta": {
+    "om_disable_all_campaigns": false,
+    "_monsterinsights_skip_tracking": false,
+    "_monsterinsights_sitenote_active": false,
+    "_monsterinsights_sitenote_note": "",
+    "_monsterinsights_sitenote_category": 0,
+    "footnotes": ""
+  },
+  "class_list": [
+    "post-6741",
+    "page",
+    "type-page",
+    "status-publish",
+    "hentry"
+  ],
+  "aioseo_notices": [],
+  "aioseo_head": "\n\t\t<!-- All in One SEO 4.9.8 - aioseo.com -->\n\t<meta name=\"robots\" content=\"max-image-preview:large\" />\n\t<link rel=\"canonical\" href=\"https://segguinee.com/album/photos-de-la-seg/\" />\n\t<meta name=\"generator\" content=\"All in One SEO (AIOSEO) 4.9.8\" />\n\t\t<meta property=\"og:locale\" content=\"fr_CA\" />\n\t\t<meta property=\"og:site_name\" content=\"SEG GUINÉE - L&#039;Eau c&#039;est la VIE !\" />\n\t\t<meta property=\"og:type\" content=\"article\" />\n\t\t<meta property=\"og:title\" content=\"Photos de la SEG - SEG GUINÉE\" />\n\t\t<meta property=\"og:url\" content=\"https://segguinee.com/album/photos-de-la-seg/\" />\n\t\t<meta property=\"og:image\" content=\"https://segguinee.com/wp-content/uploads/2025/08/cropped-logo-seg-guinee-nimba.png\" />\n\t\t<meta property=\"og:image:secure_url\" content=\"https://segguinee.com/wp-content/uploads/2025/08/cropped-logo-seg-guinee-nimba.png\" />\n\t\t<meta property=\"article:published_time\" content=\"2023-03-03T21:56:53+00:00\" />\n\t\t<meta property=\"article:modified_time\" content=\"2023-03-03T21:56:53+00:00\" />\n\t\t<meta name=\"twitter:card\" content=\"summary_large_image\" />\n\t\t<meta name=\"twitter:title\" content=\"Photos de la SEG - SEG GUINÉE\" />\n\t\t<meta name=\"twitter:image\" content=\"https://segguinee.com/wp-content/uploads/2025/08/cropped-logo-seg-guinee-nimba.png\" />\n\t\t<script type=\"application/ld+json\" class=\"aioseo-schema\">\n\t\t\t{\"@context\":\"https:\\/\\/schema.org\",\"@graph\":[{\"@type\":\"BlogPosting\",\"@id\":\"https:\\/\\/segguinee.com\\/album\\/photos-de-la-seg\\/#blogposting\",\"name\":\"Photos de la SEG - SEG GUIN\\u00c9E\",\"headline\":\"Photos de la SEG\",\"author\":{\"@id\":\"https:\\/\\/segguinee.com\\/author\\/admin_devseg\\/#author\"},\"publisher\":{\"@id\":\"https:\\/\\/segguinee.com\\/#organization\"},\"image\":{\"@type\":\"ImageObject\",\"url\":\"https:\\/\\/segguinee.com\\/wp-content\\/uploads\\/2023\\/03\\/Group-10SEG-Album.png\",\"width\":1920,\"height\":1920},\"datePublished\":\"2023-03-03T21:56:53+00:00\",\"dateModified\":\"2023-03-03T21:56:53+00:00\",\"inLanguage\":\"fr-CA\",\"mainEntityOfPage\":{\"@id\":\"https:\\/\\/segguinee.com\\/album\\/photos-de-la-seg\\/#webpage\"},\"isPartOf\":{\"@id\":\"https:\\/\\/segguinee.com\\/album\\/photos-de-la-seg\\/#webpage\"}},{\"@type\":\"BreadcrumbList\",\"@id\":\"https:\\/\\/segguinee.com\\/album\\/photos-de-la-seg\\/#breadcrumblist\",\"itemListElement\":[{\"@type\":\"ListItem\",\"@id\":\"https:\\/\\/segguinee.com#listItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https:\\/\\/segguinee.com\",\"nextItem\":{\"@type\":\"ListItem\",\"@id\":\"https:\\/\\/segguinee.com\\/galerie\\/#listItem\",\"name\":\"M\\u00e9diath\\u00e8que\"}},{\"@type\":\"ListItem\",\"@id\":\"https:\\/\\/segguinee.com\\/galerie\\/#listItem\",\"position\":2,\"name\":\"M\\u00e9diath\\u00e8que\",\"previousItem\":{\"@type\":\"ListItem\",\"@id\":\"https:\\/\\/segguinee.com#listItem\",\"name\":\"Home\"}}]},{\"@type\":\"Organization\",\"@id\":\"https:\\/\\/segguinee.com\\/#organization\",\"name\":\"SEG GUIN\\u00c9E\",\"description\":\"L'Eau c'est la VIE !\",\"url\":\"https:\\/\\/segguinee.com\\/\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https:\\/\\/segguinee.com\\/wp-content\\/uploads\\/2025\\/08\\/cropped-logo-seg-guinee-nimba.png\",\"@id\":\"https:\\/\\/segguinee.com\\/album\\/photos-de-la-seg\\/#organizationLogo\",\"width\":1012,\"height\":999},\"image\":{\"@id\":\"https:\\/\\/segguinee.com\\/album\\/photos-de-la-seg\\/#organizationLogo\"}},{\"@type\":\"Person\",\"@id\":\"https:\\/\\/segguinee.com\\/author\\/admin_devseg\\/#author\",\"url\":\"https:\\/\\/segguinee.com\\/author\\/admin_devseg\\/\",\"name\":\"admin\",\"image\":{\"@type\":\"ImageObject\",\"@id\":\"https:\\/\\/segguinee.com\\/album\\/photos-de-la-seg\\/#authorImage\",\"url\":\"https:\\/\\/secure.gravatar.com\\/avatar\\/16cc71b2ae20c7a127068e26782c83f62886b72b570b91f870394b796b5460c4?s=96&d=mm&r=g\",\"width\":96,\"height\":96,\"caption\":\"admin\"}},{\"@type\":\"WebPage\",\"@id\":\"https:\\/\\/segguinee.com\\/album\\/photos-de-la-seg\\/#webpage\",\"url\":\"https:\\/\\/segguinee.com\\/album\\/photos-de-la-seg\\/\",\"name\":\"Photos de la SEG - SEG GUIN\\u00c9E\",\"inLanguage\":\"fr-CA\",\"isPartOf\":{\"@id\":\"https:\\/\\/segguinee.com\\/#website\"},\"breadcrumb\":{\"@id\":\"https:\\/\\/segguinee.com\\/album\\/photos-de-la-seg\\/#breadcrumblist\"},\"image\":{\"@type\":\"ImageObject\",\"url\":\"https:\\/\\/segguinee.com\\/wp-content\\/uploads\\/2023\\/03\\/Group-10SEG-Album.png\",\"@id\":\"https:\\/\\/segguinee.com\\/album\\/photos-de-la-seg\\/#mainImage\",\"width\":1920,\"height\":1920},\"primaryImageOfPage\":{\"@id\":\"https:\\/\\/segguinee.com\\/album\\/photos-de-la-seg\\/#mainImage\"},\"datePublished\":\"2023-03-03T21:56:53+00:00\",\"dateModified\":\"2023-03-03T21:56:53+00:00\"},{\"@type\":\"WebSite\",\"@id\":\"https:\\/\\/segguinee.com\\/#website\",\"url\":\"https:\\/\\/segguinee.com\\/\",\"name\":\"SEG GUIN\\u00c9E\",\"description\":\"L'Eau c'est la VIE !\",\"inLanguage\":\"fr-CA\",\"publisher\":{\"@id\":\"https:\\/\\/segguinee.com\\/#organization\"}}]}\n\t\t</script>\n\t\t<!-- All in One SEO -->\n\n",
+  "aioseo_head_json": {
+    "title": "Photos de la SEG - SEG GUINÉE",
+    "description": "",
+    "canonical_url": "https://segguinee.com/album/photos-de-la-seg/",
+    "robots": "max-image-preview:large",
+    "keywords": "",
+    "webmasterTools": {
+      "miscellaneous": ""
+    },
+    "schema": {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "BlogPosting",
+          "@id": "https://segguinee.com/album/photos-de-la-seg/#blogposting",
+          "name": "Photos de la SEG - SEG GUINÉE",
+          "headline": "Photos de la SEG",
+          "author": {
+            "@id": "https://segguinee.com/author/admin_devseg/#author"
+          },
+          "publisher": {
+            "@id": "https://segguinee.com/#organization"
+          },
+          "image": {
+            "@type": "ImageObject",
+            "url": "https://segguinee.com/wp-content/uploads/2023/03/Group-10SEG-Album.png",
+            "width": 1920,
+            "height": 1920
+          },
+          "datePublished": "2023-03-03T21:56:53+00:00",
+          "dateModified": "2023-03-03T21:56:53+00:00",
+          "inLanguage": "fr-CA",
+          "mainEntityOfPage": {
+            "@id": "https://segguinee.com/album/photos-de-la-seg/#webpage"
+          },
+          "isPartOf": {
+            "@id": "https://segguinee.com/album/photos-de-la-seg/#webpage"
+          }
+        },
+        {
+          "@type": "BreadcrumbList",
+          "@id": "https://segguinee.com/album/photos-de-la-seg/#breadcrumblist",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "@id": "https://segguinee.com#listItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://segguinee.com",
+              "nextItem": {
+                "@type": "ListItem",
+                "@id": "https://segguinee.com/galerie/#listItem",
+                "name": "Médiathèque"
+              }
+            },
+            {
+              "@type": "ListItem",
+              "@id": "https://segguinee.com/galerie/#listItem",
+              "position": 2,
+              "name": "Médiathèque",
+              "previousItem": {
+                "@type": "ListItem",
+                "@id": "https://segguinee.com#listItem",
+                "name": "Home"
+              }
+            }
+          ]
+        },
+        {
+          "@type": "Organization",
+          "@id": "https://segguinee.com/#organization",
+          "name": "SEG GUINÉE",
+          "description": "L'Eau c'est la VIE !",
+          "url": "https://segguinee.com/",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://segguinee.com/wp-content/uploads/2025/08/cropped-logo-seg-guinee-nimba.png",
+            "@id": "https://segguinee.com/album/photos-de-la-seg/#organizationLogo",
+            "width": 1012,
+            "height": 999
+          },
+          "image": {
+            "@id": "https://segguinee.com/album/photos-de-la-seg/#organizationLogo"
+          }
+        },
+        {
+          "@type": "Person",
+          "@id": "https://segguinee.com/author/admin_devseg/#author",
+          "url": "https://segguinee.com/author/admin_devseg/",
+          "name": "admin",
+          "image": {
+            "@type": "ImageObject",
+            "@id": "https://segguinee.com/album/photos-de-la-seg/#authorImage",
+            "url": "https://secure.gravatar.com/avatar/16cc71b2ae20c7a127068e26782c83f62886b72b570b91f870394b796b5460c4?s=96&d=mm&r=g",
+            "width": 96,
+            "height": 96,
+            "caption": "admin"
+          }
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://segguinee.com/album/photos-de-la-seg/#webpage",
+          "url": "https://segguinee.com/album/photos-de-la-seg/",
+          "name": "Photos de la SEG - SEG GUINÉE",
+          "inLanguage": "fr-CA",
+          "isPartOf": {
+            "@id": "https://segguinee.com/#website"
+          },
+          "breadcrumb": {
+            "@id": "https://segguinee.com/album/photos-de-la-seg/#breadcrumblist"
+          },
+          "image": {
+            "@type": "ImageObject",
+            "url": "https://segguinee.com/wp-content/uploads/2023/03/Group-10SEG-Album.png",
+            "@id": "https://segguinee.com/album/photos-de-la-seg/#mainImage",
+            "width": 1920,
+            "height": 1920
+          },
+          "primaryImageOfPage": {
+            "@id": "https://segguinee.com/album/photos-de-la-seg/#mainImage"
+          },
+          "datePublished": "2023-03-03T21:56:53+00:00",
+          "dateModified": "2023-03-03T21:56:53+00:00"
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://segguinee.com/#website",
+          "url": "https://segguinee.com/",
+          "name": "SEG GUINÉE",
+          "description": "L'Eau c'est la VIE !",
+          "inLanguage": "fr-CA",
+          "publisher": {
+            "@id": "https://segguinee.com/#organization"
+          }
+        }
+      ]
+    },
+    "og:locale": "fr_CA",
+    "og:site_name": "SEG GUINÉE - L'Eau c'est la VIE !",
+    "og:type": "article",
+    "og:title": "Photos de la SEG - SEG GUINÉE",
+    "og:url": "https://segguinee.com/album/photos-de-la-seg/",
+    "og:image": "https://segguinee.com/wp-content/uploads/2025/08/cropped-logo-seg-guinee-nimba.png",
+    "og:image:secure_url": "https://segguinee.com/wp-content/uploads/2025/08/cropped-logo-seg-guinee-nimba.png",
+    "article:published_time": "2023-03-03T21:56:53+00:00",
+    "article:modified_time": "2023-03-03T21:56:53+00:00",
+    "twitter:card": "summary_large_image",
+    "twitter:title": "Photos de la SEG - SEG GUINÉE",
+    "twitter:image": "https://segguinee.com/wp-content/uploads/2025/08/cropped-logo-seg-guinee-nimba.png"
+  },
+  "aioseo_meta_data": {
+    "post_id": "6741",
+    "title": null,
+    "description": null,
+    "keywords": null,
+    "keyphrases": null,
+    "primary_term": null,
+    "canonical_url": null,
+    "og_title": null,
+    "og_description": null,
+    "og_object_type": "default",
+    "og_image_type": "default",
+    "og_image_url": null,
+    "og_image_width": null,
+    "og_image_height": null,
+    "og_image_custom_url": null,
+    "og_image_custom_fields": null,
+    "og_video": null,
+    "og_custom_url": null,
+    "og_article_section": null,
+    "og_article_tags": null,
+    "twitter_use_og": false,
+    "twitter_card": "default",
+    "twitter_image_type": "default",
+    "twitter_image_url": null,
+    "twitter_image_custom_url": null,
+    "twitter_image_custom_fields": null,
+    "twitter_title": null,
+    "twitter_description": null,
+    "schema": {
+      "blockGraphs": [],
+      "customGraphs": [],
+      "default": {
+        "data": {
+          "Article": [],
+          "Course": [],
+          "Dataset": [],
+          "FAQPage": [],
+          "Movie": [],
+          "Person": [],
+          "Product": [],
+          "ProductReview": [],
+          "Car": [],
+          "Recipe": [],
+          "Service": [],
+          "SoftwareApplication": [],
+          "WebPage": []
+        },
+        "graphName": "",
+        "isEnabled": true
+      },
+      "graphs": []
+    },
+    "schema_type": "default",
+    "schema_type_options": null,
+    "pillar_content": false,
+    "robots_default": true,
+    "robots_noindex": false,
+    "robots_noarchive": false,
+    "robots_nosnippet": false,
+    "robots_nofollow": false,
+    "robots_noimageindex": false,
+    "robots_noodp": false,
+    "robots_notranslate": false,
+    "robots_max_snippet": null,
+    "robots_max_videopreview": null,
+    "robots_max_imagepreview": "large",
+    "priority": null,
+    "frequency": null,
+    "local_seo": null,
+    "breadcrumb_settings": null,
+    "limit_modified_date": false,
+    "ai": null,
+    "created": "2023-03-22 09:37:05",
+    "updated": "2023-03-22 09:37:05",
+    "seo_analyzer_scan_date": null
+  },
+  "aioseo_breadcrumb": "<div class=\"aioseo-breadcrumbs\"><span class=\"aioseo-breadcrumb\">\n\t\t\t<a href=\"https://segguinee.com\" title=\"Home\">Home</a>\n\t\t</span><span class=\"aioseo-breadcrumb-separator\">&raquo;</span><span class=\"aioseo-breadcrumb\">\n\t\t\tMédiathèque\n\t\t</span></div>",
+  "aioseo_breadcrumb_json": [
+    {
+      "label": "Home",
+      "link": "https://segguinee.com"
+    },
+    {
+      "label": "Médiathèque",
+      "link": "https://segguinee.com/galerie/"
+    }
+  ],
+  "_links": {
+    "self": [
+      {
+        "href": "https://segguinee.com/wp-json/wp/v2/pages/6741",
+        "targetHints": {
+          "allow": [
+            "GET"
+          ]
+        }
+      }
+    ],
+    "collection": [
+      {
+        "href": "https://segguinee.com/wp-json/wp/v2/pages"
+      }
+    ],
+    "about": [
+      {
+        "href": "https://segguinee.com/wp-json/wp/v2/types/page"
+      }
+    ],
+    "author": [
+      {
+        "embeddable": true,
+        "href": "https://segguinee.com/wp-json/wp/v2/users/1"
+      }
+    ],
+    "replies": [
+      {
+        "embeddable": true,
+        "href": "https://segguinee.com/wp-json/wp/v2/comments?post=6741"
+      }
+    ],
+    "version-history": [
+      {
+        "count": 0,
+        "href": "https://segguinee.com/wp-json/wp/v2/pages/6741/revisions"
+      }
+    ],
+    "wp:attachment": [
+      {
+        "href": "https://segguinee.com/wp-json/wp/v2/media?parent=6741"
+      }
+    ],
+    "curies": [
+      {
+        "name": "wp",
+        "href": "https://api.w.org/{rel}",
+        "templated": true
+      }
+    ]
+  },
+  "_embedded": {
+    "author": [
+      {
+        "id": 1,
+        "name": "admin",
+        "url": "https://dev.segguinee.com",
+        "description": "",
+        "link": "https://segguinee.com/author/admin_devseg/",
+        "slug": "admin_devseg",
+        "avatar_urls": {
+          "24": "https://secure.gravatar.com/avatar/16cc71b2ae20c7a127068e26782c83f62886b72b570b91f870394b796b5460c4?s=24&d=mm&r=g",
+          "48": "https://secure.gravatar.com/avatar/16cc71b2ae20c7a127068e26782c83f62886b72b570b91f870394b796b5460c4?s=48&d=mm&r=g",
+          "96": "https://secure.gravatar.com/avatar/16cc71b2ae20c7a127068e26782c83f62886b72b570b91f870394b796b5460c4?s=96&d=mm&r=g",
+          "128": "https://secure.gravatar.com/avatar/16cc71b2ae20c7a127068e26782c83f62886b72b570b91f870394b796b5460c4?s=128&d=mm&r=g"
+        },
+        "is_super_admin": true,
+        "woocommerce_meta": {
+          "variable_product_tour_shown": "",
+          "activity_panel_inbox_last_read": "",
+          "activity_panel_reviews_last_read": "",
+          "categories_report_columns": "",
+          "coupons_report_columns": "",
+          "customers_report_columns": "",
+          "orders_report_columns": "",
+          "products_report_columns": "",
+          "revenue_report_columns": "",
+          "taxes_report_columns": "",
+          "variations_report_columns": "",
+          "dashboard_sections": "",
+          "dashboard_chart_type": "",
+          "dashboard_chart_interval": "",
+          "dashboard_leaderboard_rows": "",
+          "order_attribution_install_banner_dismissed": "",
+          "scheduled_updates_promotion_notice_dismissed": "",
+          "homepage_layout": "",
+          "homepage_stats": "",
+          "task_list_tracked_started_tasks": "",
+          "android_app_banner_dismissed": "",
+          "launch_your_store_tour_hidden": "",
+          "coming_soon_banner_dismissed": ""
+        },
+        "_links": {
+          "self": [
+            {
+              "href": "https://segguinee.com/wp-json/wp/v2/users/1",
+              "targetHints": {
+                "allow": [
+                  "GET"
+                ]
+              }
+            }
+          ],
+          "collection": [
+            {
+              "href": "https://segguinee.com/wp-json/wp/v2/users"
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

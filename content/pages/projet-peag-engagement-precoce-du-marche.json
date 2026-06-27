@@ -1,0 +1,383 @@
+{
+  "id": 10063,
+  "date": "2025-08-16T21:14:42",
+  "date_gmt": "2025-08-16T21:14:42",
+  "guid": {
+    "rendered": "https://segguinee.com/?page_id=10063"
+  },
+  "modified": "2025-08-21T18:21:35",
+  "modified_gmt": "2025-08-21T18:21:35",
+  "slug": "projet-peag-engagement-precoce-du-marche",
+  "status": "publish",
+  "type": "page",
+  "link": "https://segguinee.com/projet-peag-engagement-precoce-du-marche/",
+  "title": {
+    "rendered": "Projet PEAG: Engagement précoce du marché"
+  },
+  "content": {
+    "rendered": "\t\t<div data-elementor-type=\"wp-page\" data-elementor-id=\"10063\" class=\"elementor elementor-10063\" data-elementor-post-type=\"page\">\n\t\t\t\t\t\t<section class=\"has_eae_slider elementor-section elementor-top-section elementor-element elementor-element-8a509a2 elementor-section-full_width elementor-section-content-middle elementor-section-height-default elementor-section-height-default\" data-eae-slider=\"10177\" data-id=\"8a509a2\" data-element_type=\"section\" data-e-type=\"section\" id=\"custom_container_section_header_logo_peag\">\n\t\t\t\t\t\t<div class=\"elementor-container elementor-column-gap-default\">\n\t\t\t\t\t<div class=\"has_eae_slider elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-3115791\" data-eae-slider=\"81997\" data-id=\"3115791\" data-element_type=\"column\" data-e-type=\"column\" id=\"peage_css_form_page_image_centered\">\n\t\t\t<div class=\"elementor-widget-wrap elementor-element-populated\">\n\t\t\t\t\t\t<div class=\"elementor-element elementor-element-63fb4db elementor-widget__width-initial elementor-widget-tablet__width-initial elementor-widget-mobile__width-initial elementor-widget elementor-widget-image\" data-id=\"63fb4db\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"image.default\">\n\t\t\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<img fetchpriority=\"high\" decoding=\"async\" width=\"640\" height=\"631\" src=\"https://segguinee.com/wp-content/uploads/2025/08/logo-seg-guinee-nimba.png\" class=\"attachment-large size-large wp-image-10101\" alt=\"\" srcset=\"https://segguinee.com/wp-content/uploads/2025/08/logo-seg-guinee-nimba.png 1013w, https://segguinee.com/wp-content/uploads/2025/08/logo-seg-guinee-nimba-300x296.png 300w, https://segguinee.com/wp-content/uploads/2025/08/logo-seg-guinee-nimba-768x757.png 768w, https://segguinee.com/wp-content/uploads/2025/08/logo-seg-guinee-nimba-600x592.png 600w, https://segguinee.com/wp-content/uploads/2025/08/logo-seg-guinee-nimba-100x100.png 100w\" sizes=\"(max-width: 640px) 100vw, 640px\" />\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t\t</div>\n\t\t</div>\n\t\t\t\t\t</div>\n\t\t</section>\n\t\t\t\t<section class=\"has_eae_slider elementor-section elementor-top-section elementor-element elementor-element-625fc2e elementor-section-boxed elementor-section-height-default elementor-section-height-default\" data-eae-slider=\"82097\" data-id=\"625fc2e\" data-element_type=\"section\" data-e-type=\"section\">\n\t\t\t\t\t\t<div class=\"elementor-container elementor-column-gap-default\">\n\t\t\t\t\t<div class=\"has_eae_slider elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-4738110\" data-eae-slider=\"27925\" data-id=\"4738110\" data-element_type=\"column\" data-e-type=\"column\">\n\t\t\t<div class=\"elementor-widget-wrap elementor-element-populated\">\n\t\t\t\t\t\t<div class=\"elementor-element elementor-element-ea07e01 elementor-widget elementor-widget-text-editor\" data-id=\"ea07e01\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"text-editor.default\">\n\t\t\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t<p class=\"p1\" style=\"text-align: center;\"><strong>Veuillez remplir les informations suivantes pour participer à notre réunion.</strong></p>\t\t\t\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t<div class=\"elementor-element elementor-element-af3edef elementor-widget elementor-widget-wpforms\" data-id=\"af3edef\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"wpforms.default\">\n\t\t\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<div class=\"wpforms-container wpforms-container-full\" id=\"wpforms-10053\"><form id=\"wpforms-form-10053\" class=\"wpforms-validate wpforms-form wpforms-ajax-form\" data-formid=\"10053\" method=\"post\" enctype=\"multipart/form-data\" action=\"/wp-json/wp/v2/pages?per_page=100&#038;page=1&#038;_embed\" data-token=\"2d4cb7e76b0fd4839e77194cd094041b\" data-token-time=\"1782597914\"><noscript class=\"wpforms-error-noscript\">Please enable JavaScript in your browser to complete this form.</noscript><div class=\"wpforms-field-container\">\t\t<div id=\"wpforms-10053-field_1-container\"\n\t\t\tclass=\"wpforms-field wpforms-field-text\"\n\t\t\tdata-field-type=\"text\"\n\t\t\tdata-field-id=\"1\"\n\t\t\t>\n\t\t\t<label class=\"wpforms-field-label\" for=\"wpforms-10053-field_1\" >(optionnel) conditions structure</label>\n\t\t\t<input type=\"text\" id=\"wpforms-10053-field_1\" class=\"wpforms-field-medium\" name=\"wpforms[fields][1]\" >\n\t\t</div>\n\t\t<div id=\"wpforms-10053-field_5-container\" class=\"wpforms-field wpforms-field-name\" data-field-id=\"5\"><label class=\"wpforms-field-label\" for=\"wpforms-10053-field_5\">Nom <span class=\"wpforms-required-label\">*</span></label><input type=\"text\" id=\"wpforms-10053-field_5\" class=\"wpforms-field-medium wpforms-field-required\" name=\"wpforms[fields][5]\" placeholder=\"Nom*\" required></div><div id=\"wpforms-10053-field_6-container\" class=\"wpforms-field wpforms-field-name\" data-field-id=\"6\"><label class=\"wpforms-field-label\" for=\"wpforms-10053-field_6\">Prénom <span class=\"wpforms-required-label\">*</span></label><input type=\"text\" id=\"wpforms-10053-field_6\" class=\"wpforms-field-medium wpforms-field-required\" name=\"wpforms[fields][6]\" placeholder=\"Prénom*\" required></div><div id=\"wpforms-10053-field_4-container\" class=\"wpforms-field wpforms-field-email\" data-field-id=\"4\"><label class=\"wpforms-field-label\" for=\"wpforms-10053-field_4\">Adresse mail <span class=\"wpforms-required-label\">*</span></label><input type=\"email\" id=\"wpforms-10053-field_4\" class=\"wpforms-field-medium wpforms-field-required\" name=\"wpforms[fields][4]\" placeholder=\"Adresse mail*\" spellcheck=\"false\" required></div><div id=\"wpforms-10053-field_15-container\" class=\"wpforms-field wpforms-field-name\" data-field-id=\"15\"><label class=\"wpforms-field-label\" for=\"wpforms-10053-field_15\">Pays (optionnel)</label><input type=\"text\" id=\"wpforms-10053-field_15\" class=\"wpforms-field-large\" name=\"wpforms[fields][15]\" placeholder=\"Pays\" ></div><div id=\"wpforms-10053-field_8-container\" class=\"wpforms-field wpforms-field-text\" data-field-id=\"8\"><label class=\"wpforms-field-label\" for=\"wpforms-10053-field_8\">Numéro de téléphone (optionnel)</label><input type=\"text\" id=\"wpforms-10053-field_8\" class=\"wpforms-field-medium\" name=\"wpforms[fields][8]\" placeholder=\"Numéro de téléphone (optionnel)\" ></div><div id=\"wpforms-10053-field_9-container\" class=\"wpforms-field wpforms-field-text\" data-field-id=\"9\"><label class=\"wpforms-field-label\" for=\"wpforms-10053-field_9\">Nom de votre structure <span class=\"wpforms-required-label\">*</span></label><input type=\"text\" id=\"wpforms-10053-field_9\" class=\"wpforms-field-medium wpforms-field-required\" name=\"wpforms[fields][9]\" placeholder=\"Nom de votre structure*\" required></div><div id=\"wpforms-10053-field_10-container\" class=\"wpforms-field wpforms-field-text\" data-field-id=\"10\"><label class=\"wpforms-field-label\" for=\"wpforms-10053-field_10\">Adresse de votre structure <span class=\"wpforms-required-label\">*</span></label><input type=\"text\" id=\"wpforms-10053-field_10\" class=\"wpforms-field-medium wpforms-field-required\" name=\"wpforms[fields][10]\" placeholder=\"Adresse de votre structure*\" required></div><div id=\"wpforms-10053-field_12-container\" class=\"wpforms-field wpforms-field-checkbox\" data-field-id=\"12\"><label class=\"wpforms-field-label\">Quel(s) profil(s) correspond(ent) à votre situation (Cochez toutes les cases pertinentes) <span class=\"wpforms-required-label\">*</span></label><ul id=\"wpforms-10053-field_12\" class=\"wpforms-field-required\"><li class=\"choice-1 depth-1\"><input type=\"checkbox\" id=\"wpforms-10053-field_12_1\" name=\"wpforms[fields][12][]\" value=\"Entreprise de BTP\" required ><label class=\"wpforms-field-label-inline\" for=\"wpforms-10053-field_12_1\">Entreprise de BTP</label></li><li class=\"choice-2 depth-1\"><input type=\"checkbox\" id=\"wpforms-10053-field_12_2\" name=\"wpforms[fields][12][]\" value=\"Délégataire privé de gestion d’une station de traitement d’eau\" required ><label class=\"wpforms-field-label-inline\" for=\"wpforms-10053-field_12_2\">Délégataire privé de gestion d’une station de traitement d’eau</label></li><li class=\"choice-3 depth-1\"><input type=\"checkbox\" id=\"wpforms-10053-field_12_3\" name=\"wpforms[fields][12][]\" value=\"Concepteur et Constructeur de station de traitement d’eau\" required ><label class=\"wpforms-field-label-inline\" for=\"wpforms-10053-field_12_3\">Concepteur et Constructeur de station de traitement d’eau</label></li><li class=\"choice-4 depth-1\"><input type=\"checkbox\" id=\"wpforms-10053-field_12_4\" name=\"wpforms[fields][12][]\" value=\"Exploitant de station de traitement d’eau\" required ><label class=\"wpforms-field-label-inline\" for=\"wpforms-10053-field_12_4\">Exploitant de station de traitement d’eau</label></li><li class=\"choice-5 depth-1\"><input type=\"checkbox\" id=\"wpforms-10053-field_12_5\" name=\"wpforms[fields][12][]\" value=\"Fermier délégataire de gestion de service public d’eau en milieu urbain.\" required ><label class=\"wpforms-field-label-inline\" for=\"wpforms-10053-field_12_5\">Fermier délégataire de gestion de service public d’eau en milieu urbain.</label></li></ul></div><div id=\"wpforms-10053-field_13-container\" class=\"wpforms-field wpforms-field-radio\" data-field-id=\"13\"><label class=\"wpforms-field-label\">Accepter les conditions <span class=\"wpforms-required-label\">*</span></label><ul id=\"wpforms-10053-field_13\" class=\"wpforms-field-required\"><li class=\"choice-1 depth-1\"><input type=\"radio\" id=\"wpforms-10053-field_13_1\" name=\"wpforms[fields][13]\" value=\"J&#039;accepte de recevoir le lien de la réunion et les informations associées à l&#039;adresse e-mail indiquée.\" required ><label class=\"wpforms-field-label-inline\" for=\"wpforms-10053-field_13_1\">J'accepte de recevoir le lien de la réunion et les informations associées à l'adresse e-mail indiquée.</label></li></ul></div><script>\n\t\t\t\t( function() {\n\t\t\t\t\tconst style = document.createElement( 'style' );\n\t\t\t\t\tstyle.appendChild( document.createTextNode( '#wpforms-10053-field_1-container { position: absolute !important; overflow: hidden !important; display: inline !important; height: 1px !important; width: 1px !important; z-index: -1000 !important; padding: 0 !important; } #wpforms-10053-field_1-container input { visibility: hidden; } #wpforms-conversational-form-page #wpforms-10053-field_1-container label { counter-increment: none; }' ) );\n\t\t\t\t\tdocument.head.appendChild( style );\n\t\t\t\t\tdocument.currentScript?.remove();\n\t\t\t\t} )();\n\t\t\t</script></div><!-- .wpforms-field-container --><div class=\"wpforms-submit-container\" ><input type=\"hidden\" name=\"wpforms[id]\" value=\"10053\"><input type=\"hidden\" name=\"page_title\" value=\"\"><input type=\"hidden\" name=\"page_url\" value=\"https://segguinee.com/wp-json/wp/v2/pages?per_page=100&#038;page=1&#038;_embed\"><input type=\"hidden\" name=\"url_referer\" value=\"\"><button type=\"submit\" name=\"wpforms[submit]\" id=\"wpforms-submit-10053\" class=\"wpforms-submit\" data-alt-text=\"Envoi en cours...\" data-submit-text=\"SOUMETTRE\" aria-live=\"assertive\" value=\"wpforms-submit\">SOUMETTRE</button><img decoding=\"async\" src=\"https://segguinee.com/wp-content/plugins/wpforms-lite/assets/images/submit-spin.svg\" class=\"wpforms-submit-spinner\" style=\"display: none;\" width=\"26\" height=\"26\" alt=\"Loading\"></div></form></div>  <!-- .wpforms-container -->\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t\t</div>\n\t\t</div>\n\t\t\t\t\t</div>\n\t\t</section>\n\t\t\t\t</div>\n\t\t",
+    "protected": false
+  },
+  "excerpt": {
+    "rendered": "<p>Veuillez remplir les informations suivantes pour participer à notre réunion. Please enable JavaScript in your browser to complete this form.Nom&#8230;</p>\n",
+    "protected": false
+  },
+  "author": 1,
+  "featured_media": 0,
+  "parent": 0,
+  "menu_order": 0,
+  "comment_status": "closed",
+  "ping_status": "closed",
+  "template": "",
+  "meta": {
+    "om_disable_all_campaigns": false,
+    "_monsterinsights_skip_tracking": false,
+    "_monsterinsights_sitenote_active": false,
+    "_monsterinsights_sitenote_note": "",
+    "_monsterinsights_sitenote_category": 0,
+    "footnotes": ""
+  },
+  "class_list": [
+    "post-10063",
+    "page",
+    "type-page",
+    "status-publish",
+    "hentry"
+  ],
+  "aioseo_notices": [],
+  "aioseo_head": "\n\t\t<!-- All in One SEO 4.9.8 - aioseo.com -->\n\t<meta name=\"description\" content=\"Veuillez remplir les informations suivantes pour participer à notre réunion. Please enable JavaScript in your browser to complete this form.Nom *Prénom *Adresse mail *Pays (optionnel)Numéro de téléphone (optionnel)Nom de votre structure *Adresse de votre structure *Quel(s) profil(s) correspond(ent) à votre situation (Cochez toutes les cases pertinentes) *Entreprise de BTPDélégataire privé de gestion d’une station de\" />\n\t<meta name=\"robots\" content=\"max-image-preview:large\" />\n\t<link rel=\"canonical\" href=\"https://segguinee.com/projet-peag-engagement-precoce-du-marche/\" />\n\t<meta name=\"generator\" content=\"All in One SEO (AIOSEO) 4.9.8\" />\n\t\t<meta property=\"og:locale\" content=\"fr_CA\" />\n\t\t<meta property=\"og:site_name\" content=\"SEG GUINÉE - L&#039;Eau c&#039;est la VIE !\" />\n\t\t<meta property=\"og:type\" content=\"article\" />\n\t\t<meta property=\"og:title\" content=\"Projet PEAG: Engagement précoce du marché - SEG GUINÉE\" />\n\t\t<meta property=\"og:description\" content=\"Veuillez remplir les informations suivantes pour participer à notre réunion. Please enable JavaScript in your browser to complete this form.Nom *Prénom *Adresse mail *Pays (optionnel)Numéro de téléphone (optionnel)Nom de votre structure *Adresse de votre structure *Quel(s) profil(s) correspond(ent) à votre situation (Cochez toutes les cases pertinentes) *Entreprise de BTPDélégataire privé de gestion d’une station de\" />\n\t\t<meta property=\"og:url\" content=\"https://segguinee.com/projet-peag-engagement-precoce-du-marche/\" />\n\t\t<meta property=\"og:image\" content=\"https://segguinee.com/wp-content/uploads/2025/08/cropped-logo-seg-guinee-nimba.png\" />\n\t\t<meta property=\"og:image:secure_url\" content=\"https://segguinee.com/wp-content/uploads/2025/08/cropped-logo-seg-guinee-nimba.png\" />\n\t\t<meta property=\"article:published_time\" content=\"2025-08-16T21:14:42+00:00\" />\n\t\t<meta property=\"article:modified_time\" content=\"2025-08-21T18:21:35+00:00\" />\n\t\t<meta name=\"twitter:card\" content=\"summary_large_image\" />\n\t\t<meta name=\"twitter:title\" content=\"Projet PEAG: Engagement précoce du marché - SEG GUINÉE\" />\n\t\t<meta name=\"twitter:description\" content=\"Veuillez remplir les informations suivantes pour participer à notre réunion. Please enable JavaScript in your browser to complete this form.Nom *Prénom *Adresse mail *Pays (optionnel)Numéro de téléphone (optionnel)Nom de votre structure *Adresse de votre structure *Quel(s) profil(s) correspond(ent) à votre situation (Cochez toutes les cases pertinentes) *Entreprise de BTPDélégataire privé de gestion d’une station de\" />\n\t\t<meta name=\"twitter:image\" content=\"https://segguinee.com/wp-content/uploads/2025/08/cropped-logo-seg-guinee-nimba.png\" />\n\t\t<script type=\"application/ld+json\" class=\"aioseo-schema\">\n\t\t\t{\"@context\":\"https:\\/\\/schema.org\",\"@graph\":[{\"@type\":\"BreadcrumbList\",\"@id\":\"https:\\/\\/segguinee.com\\/projet-peag-engagement-precoce-du-marche\\/#breadcrumblist\",\"itemListElement\":[{\"@type\":\"ListItem\",\"@id\":\"https:\\/\\/segguinee.com#listItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https:\\/\\/segguinee.com\",\"nextItem\":{\"@type\":\"ListItem\",\"@id\":\"https:\\/\\/segguinee.com\\/projet-peag-engagement-precoce-du-marche\\/#listItem\",\"name\":\"Projet PEAG: Engagement pr\\u00e9coce du march\\u00e9\"}},{\"@type\":\"ListItem\",\"@id\":\"https:\\/\\/segguinee.com\\/projet-peag-engagement-precoce-du-marche\\/#listItem\",\"position\":2,\"name\":\"Projet PEAG: Engagement pr\\u00e9coce du march\\u00e9\",\"previousItem\":{\"@type\":\"ListItem\",\"@id\":\"https:\\/\\/segguinee.com#listItem\",\"name\":\"Home\"}}]},{\"@type\":\"Organization\",\"@id\":\"https:\\/\\/segguinee.com\\/#organization\",\"name\":\"SEG GUIN\\u00c9E\",\"description\":\"L'Eau c'est la VIE !\",\"url\":\"https:\\/\\/segguinee.com\\/\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https:\\/\\/segguinee.com\\/wp-content\\/uploads\\/2025\\/08\\/cropped-logo-seg-guinee-nimba.png\",\"@id\":\"https:\\/\\/segguinee.com\\/projet-peag-engagement-precoce-du-marche\\/#organizationLogo\",\"width\":1012,\"height\":999},\"image\":{\"@id\":\"https:\\/\\/segguinee.com\\/projet-peag-engagement-precoce-du-marche\\/#organizationLogo\"}},{\"@type\":\"WebPage\",\"@id\":\"https:\\/\\/segguinee.com\\/projet-peag-engagement-precoce-du-marche\\/#webpage\",\"url\":\"https:\\/\\/segguinee.com\\/projet-peag-engagement-precoce-du-marche\\/\",\"name\":\"Projet PEAG: Engagement pr\\u00e9coce du march\\u00e9 - SEG GUIN\\u00c9E\",\"description\":\"Veuillez remplir les informations suivantes pour participer \\u00e0 notre r\\u00e9union. Please enable JavaScript in your browser to complete this form.Nom *Pr\\u00e9nom *Adresse mail *Pays (optionnel)Num\\u00e9ro de t\\u00e9l\\u00e9phone (optionnel)Nom de votre structure *Adresse de votre structure *Quel(s) profil(s) correspond(ent) \\u00e0 votre situation (Cochez toutes les cases pertinentes) *Entreprise de BTPD\\u00e9l\\u00e9gataire priv\\u00e9 de gestion d\\u2019une station de\",\"inLanguage\":\"fr-CA\",\"isPartOf\":{\"@id\":\"https:\\/\\/segguinee.com\\/#website\"},\"breadcrumb\":{\"@id\":\"https:\\/\\/segguinee.com\\/projet-peag-engagement-precoce-du-marche\\/#breadcrumblist\"},\"datePublished\":\"2025-08-16T21:14:42+00:00\",\"dateModified\":\"2025-08-21T18:21:35+00:00\"},{\"@type\":\"WebSite\",\"@id\":\"https:\\/\\/segguinee.com\\/#website\",\"url\":\"https:\\/\\/segguinee.com\\/\",\"name\":\"SEG GUIN\\u00c9E\",\"description\":\"L'Eau c'est la VIE !\",\"inLanguage\":\"fr-CA\",\"publisher\":{\"@id\":\"https:\\/\\/segguinee.com\\/#organization\"}}]}\n\t\t</script>\n\t\t<!-- All in One SEO -->\n\n",
+  "aioseo_head_json": {
+    "title": "Projet PEAG: Engagement précoce du marché - SEG GUINÉE",
+    "description": "Veuillez remplir les informations suivantes pour participer à notre réunion. Please enable JavaScript in your browser to complete this form.Nom *Prénom *Adresse mail *Pays (optionnel)Numéro de téléphone (optionnel)Nom de votre structure *Adresse de votre structure *Quel(s) profil(s) correspond(ent) à votre situation (Cochez toutes les cases pertinentes) *Entreprise de BTPDélégataire privé de gestion d’une station de",
+    "canonical_url": "https://segguinee.com/projet-peag-engagement-precoce-du-marche/",
+    "robots": "max-image-preview:large",
+    "keywords": "",
+    "webmasterTools": {
+      "miscellaneous": ""
+    },
+    "schema": {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "BreadcrumbList",
+          "@id": "https://segguinee.com/projet-peag-engagement-precoce-du-marche/#breadcrumblist",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "@id": "https://segguinee.com#listItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://segguinee.com",
+              "nextItem": {
+                "@type": "ListItem",
+                "@id": "https://segguinee.com/projet-peag-engagement-precoce-du-marche/#listItem",
+                "name": "Projet PEAG: Engagement précoce du marché"
+              }
+            },
+            {
+              "@type": "ListItem",
+              "@id": "https://segguinee.com/projet-peag-engagement-precoce-du-marche/#listItem",
+              "position": 2,
+              "name": "Projet PEAG: Engagement précoce du marché",
+              "previousItem": {
+                "@type": "ListItem",
+                "@id": "https://segguinee.com#listItem",
+                "name": "Home"
+              }
+            }
+          ]
+        },
+        {
+          "@type": "Organization",
+          "@id": "https://segguinee.com/#organization",
+          "name": "SEG GUINÉE",
+          "description": "L'Eau c'est la VIE !",
+          "url": "https://segguinee.com/",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://segguinee.com/wp-content/uploads/2025/08/cropped-logo-seg-guinee-nimba.png",
+            "@id": "https://segguinee.com/projet-peag-engagement-precoce-du-marche/#organizationLogo",
+            "width": 1012,
+            "height": 999
+          },
+          "image": {
+            "@id": "https://segguinee.com/projet-peag-engagement-precoce-du-marche/#organizationLogo"
+          }
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://segguinee.com/projet-peag-engagement-precoce-du-marche/#webpage",
+          "url": "https://segguinee.com/projet-peag-engagement-precoce-du-marche/",
+          "name": "Projet PEAG: Engagement précoce du marché - SEG GUINÉE",
+          "description": "Veuillez remplir les informations suivantes pour participer à notre réunion. Please enable JavaScript in your browser to complete this form.Nom *Prénom *Adresse mail *Pays (optionnel)Numéro de téléphone (optionnel)Nom de votre structure *Adresse de votre structure *Quel(s) profil(s) correspond(ent) à votre situation (Cochez toutes les cases pertinentes) *Entreprise de BTPDélégataire privé de gestion d’une station de",
+          "inLanguage": "fr-CA",
+          "isPartOf": {
+            "@id": "https://segguinee.com/#website"
+          },
+          "breadcrumb": {
+            "@id": "https://segguinee.com/projet-peag-engagement-precoce-du-marche/#breadcrumblist"
+          },
+          "datePublished": "2025-08-16T21:14:42+00:00",
+          "dateModified": "2025-08-21T18:21:35+00:00"
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://segguinee.com/#website",
+          "url": "https://segguinee.com/",
+          "name": "SEG GUINÉE",
+          "description": "L'Eau c'est la VIE !",
+          "inLanguage": "fr-CA",
+          "publisher": {
+            "@id": "https://segguinee.com/#organization"
+          }
+        }
+      ]
+    },
+    "og:locale": "fr_CA",
+    "og:site_name": "SEG GUINÉE - L'Eau c'est la VIE !",
+    "og:type": "article",
+    "og:title": "Projet PEAG: Engagement précoce du marché - SEG GUINÉE",
+    "og:description": "Veuillez remplir les informations suivantes pour participer à notre réunion. Please enable JavaScript in your browser to complete this form.Nom *Prénom *Adresse mail *Pays (optionnel)Numéro de téléphone (optionnel)Nom de votre structure *Adresse de votre structure *Quel(s) profil(s) correspond(ent) à votre situation (Cochez toutes les cases pertinentes) *Entreprise de BTPDélégataire privé de gestion d’une station de",
+    "og:url": "https://segguinee.com/projet-peag-engagement-precoce-du-marche/",
+    "og:image": "https://segguinee.com/wp-content/uploads/2025/08/cropped-logo-seg-guinee-nimba.png",
+    "og:image:secure_url": "https://segguinee.com/wp-content/uploads/2025/08/cropped-logo-seg-guinee-nimba.png",
+    "article:published_time": "2025-08-16T21:14:42+00:00",
+    "article:modified_time": "2025-08-21T18:21:35+00:00",
+    "twitter:card": "summary_large_image",
+    "twitter:title": "Projet PEAG: Engagement précoce du marché - SEG GUINÉE",
+    "twitter:description": "Veuillez remplir les informations suivantes pour participer à notre réunion. Please enable JavaScript in your browser to complete this form.Nom *Prénom *Adresse mail *Pays (optionnel)Numéro de téléphone (optionnel)Nom de votre structure *Adresse de votre structure *Quel(s) profil(s) correspond(ent) à votre situation (Cochez toutes les cases pertinentes) *Entreprise de BTPDélégataire privé de gestion d’une station de",
+    "twitter:image": "https://segguinee.com/wp-content/uploads/2025/08/cropped-logo-seg-guinee-nimba.png"
+  },
+  "aioseo_meta_data": {
+    "post_id": "10063",
+    "title": "#post_title #separator_sa #site_title",
+    "description": "#post_content",
+    "keywords": null,
+    "keyphrases": {
+      "focus": {
+        "keyphrase": "",
+        "score": 0,
+        "analysis": {
+          "keyphraseInTitle": {
+            "score": 0,
+            "maxScore": 9,
+            "error": 1
+          }
+        }
+      },
+      "additional": []
+    },
+    "primary_term": null,
+    "canonical_url": null,
+    "og_title": null,
+    "og_description": null,
+    "og_object_type": "default",
+    "og_image_type": "default",
+    "og_image_url": null,
+    "og_image_width": null,
+    "og_image_height": null,
+    "og_image_custom_url": null,
+    "og_image_custom_fields": null,
+    "og_video": "",
+    "og_custom_url": null,
+    "og_article_section": null,
+    "og_article_tags": null,
+    "twitter_use_og": false,
+    "twitter_card": "default",
+    "twitter_image_type": "default",
+    "twitter_image_url": null,
+    "twitter_image_custom_url": null,
+    "twitter_image_custom_fields": null,
+    "twitter_title": null,
+    "twitter_description": null,
+    "schema": {
+      "blockGraphs": [],
+      "customGraphs": [],
+      "default": {
+        "data": {
+          "Article": [],
+          "Course": [],
+          "Dataset": [],
+          "FAQPage": [],
+          "Movie": [],
+          "Person": [],
+          "Product": [],
+          "ProductReview": [],
+          "Car": [],
+          "Recipe": [],
+          "Service": [],
+          "SoftwareApplication": [],
+          "WebPage": []
+        },
+        "graphName": "WebPage",
+        "isEnabled": true
+      },
+      "graphs": []
+    },
+    "schema_type": "default",
+    "schema_type_options": null,
+    "pillar_content": false,
+    "robots_default": true,
+    "robots_noindex": false,
+    "robots_noarchive": false,
+    "robots_nosnippet": false,
+    "robots_nofollow": false,
+    "robots_noimageindex": false,
+    "robots_noodp": false,
+    "robots_notranslate": false,
+    "robots_max_snippet": "-1",
+    "robots_max_videopreview": "-1",
+    "robots_max_imagepreview": "large",
+    "priority": null,
+    "frequency": "default",
+    "local_seo": null,
+    "breadcrumb_settings": null,
+    "limit_modified_date": false,
+    "ai": {
+      "faqs": [],
+      "keyPoints": [],
+      "titles": [],
+      "descriptions": [],
+      "socialPosts": {
+        "email": [],
+        "linkedin": [],
+        "twitter": [],
+        "facebook": [],
+        "instagram": []
+      }
+    },
+    "created": "2025-08-16 21:07:00",
+    "updated": "2025-08-17 08:44:32",
+    "seo_analyzer_scan_date": null
+  },
+  "aioseo_breadcrumb": "<div class=\"aioseo-breadcrumbs\"><span class=\"aioseo-breadcrumb\">\n\t\t\t<a href=\"https://segguinee.com\" title=\"Home\">Home</a>\n\t\t</span><span class=\"aioseo-breadcrumb-separator\">&raquo;</span><span class=\"aioseo-breadcrumb\">\n\t\t\tProjet PEAG: Engagement précoce du marché\n\t\t</span></div>",
+  "aioseo_breadcrumb_json": [
+    {
+      "label": "Home",
+      "link": "https://segguinee.com"
+    },
+    {
+      "label": "Projet PEAG: Engagement précoce du marché",
+      "link": "https://segguinee.com/projet-peag-engagement-precoce-du-marche/"
+    }
+  ],
+  "_links": {
+    "self": [
+      {
+        "href": "https://segguinee.com/wp-json/wp/v2/pages/10063",
+        "targetHints": {
+          "allow": [
+            "GET"
+          ]
+        }
+      }
+    ],
+    "collection": [
+      {
+        "href": "https://segguinee.com/wp-json/wp/v2/pages"
+      }
+    ],
+    "about": [
+      {
+        "href": "https://segguinee.com/wp-json/wp/v2/types/page"
+      }
+    ],
+    "author": [
+      {
+        "embeddable": true,
+        "href": "https://segguinee.com/wp-json/wp/v2/users/1"
+      }
+    ],
+    "replies": [
+      {
+        "embeddable": true,
+        "href": "https://segguinee.com/wp-json/wp/v2/comments?post=10063"
+      }
+    ],
+    "version-history": [
+      {
+        "count": 17,
+        "href": "https://segguinee.com/wp-json/wp/v2/pages/10063/revisions"
+      }
+    ],
+    "predecessor-version": [
+      {
+        "id": 10114,
+        "href": "https://segguinee.com/wp-json/wp/v2/pages/10063/revisions/10114"
+      }
+    ],
+    "wp:attachment": [
+      {
+        "href": "https://segguinee.com/wp-json/wp/v2/media?parent=10063"
+      }
+    ],
+    "curies": [
+      {
+        "name": "wp",
+        "href": "https://api.w.org/{rel}",
+        "templated": true
+      }
+    ]
+  },
+  "_embedded": {
+    "author": [
+      {
+        "id": 1,
+        "name": "admin",
+        "url": "https://dev.segguinee.com",
+        "description": "",
+        "link": "https://segguinee.com/author/admin_devseg/",
+        "slug": "admin_devseg",
+        "avatar_urls": {
+          "24": "https://secure.gravatar.com/avatar/16cc71b2ae20c7a127068e26782c83f62886b72b570b91f870394b796b5460c4?s=24&d=mm&r=g",
+          "48": "https://secure.gravatar.com/avatar/16cc71b2ae20c7a127068e26782c83f62886b72b570b91f870394b796b5460c4?s=48&d=mm&r=g",
+          "96": "https://secure.gravatar.com/avatar/16cc71b2ae20c7a127068e26782c83f62886b72b570b91f870394b796b5460c4?s=96&d=mm&r=g",
+          "128": "https://secure.gravatar.com/avatar/16cc71b2ae20c7a127068e26782c83f62886b72b570b91f870394b796b5460c4?s=128&d=mm&r=g"
+        },
+        "is_super_admin": true,
+        "woocommerce_meta": {
+          "variable_product_tour_shown": "",
+          "activity_panel_inbox_last_read": "",
+          "activity_panel_reviews_last_read": "",
+          "categories_report_columns": "",
+          "coupons_report_columns": "",
+          "customers_report_columns": "",
+          "orders_report_columns": "",
+          "products_report_columns": "",
+          "revenue_report_columns": "",
+          "taxes_report_columns": "",
+          "variations_report_columns": "",
+          "dashboard_sections": "",
+          "dashboard_chart_type": "",
+          "dashboard_chart_interval": "",
+          "dashboard_leaderboard_rows": "",
+          "order_attribution_install_banner_dismissed": "",
+          "scheduled_updates_promotion_notice_dismissed": "",
+          "homepage_layout": "",
+          "homepage_stats": "",
+          "task_list_tracked_started_tasks": "",
+          "android_app_banner_dismissed": "",
+          "launch_your_store_tour_hidden": "",
+          "coming_soon_banner_dismissed": ""
+        },
+        "_links": {
+          "self": [
+            {
+              "href": "https://segguinee.com/wp-json/wp/v2/users/1",
+              "targetHints": {
+                "allow": [
+                  "GET"
+                ]
+              }
+            }
+          ],
+          "collection": [
+            {
+              "href": "https://segguinee.com/wp-json/wp/v2/users"
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

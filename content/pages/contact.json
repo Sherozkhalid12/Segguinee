@@ -1,0 +1,400 @@
+{
+  "id": 6541,
+  "date": "2020-05-28T01:46:03",
+  "date_gmt": "2020-05-28T01:46:03",
+  "guid": {
+    "rendered": "https://bright.xoothemes.com/?page_id=6382"
+  },
+  "modified": "2023-06-27T19:33:26",
+  "modified_gmt": "2023-06-27T19:33:26",
+  "slug": "contact",
+  "status": "publish",
+  "type": "page",
+  "link": "https://segguinee.com/contact/",
+  "title": {
+    "rendered": "Contact"
+  },
+  "content": {
+    "rendered": "\t\t<div data-elementor-type=\"wp-page\" data-elementor-id=\"6541\" class=\"elementor elementor-6541\" data-elementor-post-type=\"page\">\n\t\t\t\t\t\t<section class=\"has_eae_slider elementor-section elementor-top-section elementor-element elementor-element-7fd39e3 elementor-section-full_width elementor-section-height-default elementor-section-height-default\" data-eae-slider=\"51301\" data-id=\"7fd39e3\" data-element_type=\"section\" data-e-type=\"section\">\n\t\t\t\t\t\t<div class=\"elementor-container elementor-column-gap-extended\">\n\t\t\t\t\t<div class=\"has_eae_slider elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-5926645\" data-eae-slider=\"43842\" data-id=\"5926645\" data-element_type=\"column\" data-e-type=\"column\">\n\t\t\t<div class=\"elementor-widget-wrap elementor-element-populated\">\n\t\t\t\t\t\t<div class=\"elementor-element elementor-element-c47dfd7 elementor-widget elementor-widget-bright_title\" data-id=\"c47dfd7\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"bright_title.default\">\n\t\t\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<h2 class=\"bright-section-title bright-elementor-section-title\">Directions Régionales\n</h2>\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t<div class=\"elementor-element elementor-element-c213923 elementor-widget elementor-widget-text-editor\" data-id=\"c213923\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"text-editor.default\">\n\t\t\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t<p style=\"font-weight: 400;\">La SEG comporte 6 directions régionales dont 4 à l’intérieur du pays conformément aux régions naturelles de la guinée et deux à Conakry.</p>\t\t\t\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t<div class=\"elementor-element elementor-element-8cb1dba elementor-widget elementor-widget-bright_title\" data-id=\"8cb1dba\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"bright_title.default\">\n\t\t\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<h2 class=\"bright-section-title bright-elementor-section-title\">Pour Conakry :\n</h2>\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t<div class=\"elementor-element elementor-element-dbaeab5 elementor-widget elementor-widget-eael-adv-accordion\" data-id=\"dbaeab5\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"eael-adv-accordion.default\">\n\t\t\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t            <div class=\"eael-adv-accordion\" id=\"eael-adv-accordion-dbaeab5\" data-scroll-on-click=\"no\" data-scroll-speed=\"300\" data-accordion-id=\"dbaeab5\" data-accordion-type=\"accordion\" data-toogle-speed=\"300\">\n            <div class=\"eael-accordion-list\">\n\t\t\t\t\t<div id=\"la-direction-regionale-nord\" class=\"elementor-tab-title eael-accordion-header\" tabindex=\"0\" data-tab=\"1\" aria-controls=\"elementor-tab-content-2301\"><span class=\"eael-accordion-tab-title\">La DIRECTION REGIONALE NORD</span><i aria-hidden=\"true\" class=\"fa-toggle fas fa-angle-right\"></i></div><div id=\"elementor-tab-content-2301\" class=\"eael-accordion-content clearfix\" data-tab=\"1\" aria-labelledby=\"la-direction-regionale-nord\"><ul style=\"list-style-type: disc!important\">\n \t<li>L’agence de Dixinn</li>\n \t<li>L’agence de Ratoma</li>\n \t<li>L’agence de wanindara</li>\n \t<li>L’agence de cimenterie</li>\n \t<li>Le centre de dubreka</li>\n</ul></div>\n\t\t\t\t\t</div><div class=\"eael-accordion-list\">\n\t\t\t\t\t<div id=\"la-direction-regionale-sud\" class=\"elementor-tab-title eael-accordion-header\" tabindex=\"0\" data-tab=\"2\" aria-controls=\"elementor-tab-content-2302\"><span class=\"eael-accordion-tab-title\">La DIRECTION REGIONALE SUD</span><i aria-hidden=\"true\" class=\"fa-toggle fas fa-angle-right\"></i></div><div id=\"elementor-tab-content-2302\" class=\"eael-accordion-content clearfix\" data-tab=\"2\" aria-labelledby=\"la-direction-regionale-sud\"><ul style=\"list-style-type: disc!important\">\n \t<li>L’agence de kaloum</li>\n \t<li>L’agence de Matam</li>\n \t<li>L’agence de yimbaya</li>\n \t<li>L’agence de Matoto</li>\n \t<li>L’agence de Kountia</li>\n \t<li>Le centre de coyah</li>\n</ul></div>\n\t\t\t\t\t</div></div>\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t<div class=\"elementor-element elementor-element-d74c791 elementor-widget elementor-widget-bright_title\" data-id=\"d74c791\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"bright_title.default\">\n\t\t\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<h2 class=\"bright-section-title bright-elementor-section-title\">Pour l'intérieur du pays :\n</h2>\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t<div class=\"elementor-element elementor-element-420147e elementor-widget elementor-widget-eael-adv-accordion\" data-id=\"420147e\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"eael-adv-accordion.default\">\n\t\t\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t            <div class=\"eael-adv-accordion\" id=\"eael-adv-accordion-420147e\" data-scroll-on-click=\"no\" data-scroll-speed=\"300\" data-accordion-id=\"420147e\" data-accordion-type=\"accordion\" data-toogle-speed=\"300\">\n            <div class=\"eael-accordion-list\">\n\t\t\t\t\t<div id=\"la-drbg-direction-rgionale-basse-guine-\" class=\"elementor-tab-title eael-accordion-header\" tabindex=\"0\" data-tab=\"1\" aria-controls=\"elementor-tab-content-6921\"><span class=\"eael-accordion-tab-title\">La DRBG (direction régionale Basse Guinée) </span><i aria-hidden=\"true\" class=\"fa-toggle fas fa-angle-right\"></i></div><div id=\"elementor-tab-content-6921\" class=\"eael-accordion-content clearfix\" data-tab=\"1\" aria-labelledby=\"la-drbg-direction-rgionale-basse-guine-\"><ul style=\"list-style-type: disc!important\">\n \t<li>Centre de Kindia</li>\n \t<li>Centre de Forécariah</li>\n \t<li>Centre de Boffa</li>\n \t<li>Centre de Boké</li>\n \t<li>Centre de telemele</li>\n</ul></div>\n\t\t\t\t\t</div><div class=\"eael-accordion-list\">\n\t\t\t\t\t<div id=\"la-drmg-direction-rgionale-moyenne-guine\" class=\"elementor-tab-title eael-accordion-header\" tabindex=\"0\" data-tab=\"2\" aria-controls=\"elementor-tab-content-6922\"><span class=\"eael-accordion-tab-title\">La DRMG (direction régionale Moyenne Guinée)</span><i aria-hidden=\"true\" class=\"fa-toggle fas fa-angle-right\"></i></div><div id=\"elementor-tab-content-6922\" class=\"eael-accordion-content clearfix\" data-tab=\"2\" aria-labelledby=\"la-drmg-direction-rgionale-moyenne-guine\"><ul style=\"list-style-type: disc!important\">\n \t<li>Centre de Labé</li>\n \t<li>Centre de pita</li>\n \t<li>Centre de Lelouma</li>\n \t<li>Centre de Gaoual</li>\n \t<li>Centre de Mamou</li>\n \t<li>Centre de Koundara</li>\n \t<li>Centre de Dalaba</li>\n \t<li>Centre de Mali yimberin</li>\n \t<li>Centre de Tougué</li>\n</ul></div>\n\t\t\t\t\t</div><div class=\"eael-accordion-list\">\n\t\t\t\t\t<div id=\"la-drhg-direction-rgionale-haute-guine\" class=\"elementor-tab-title eael-accordion-header\" tabindex=\"0\" data-tab=\"3\" aria-controls=\"elementor-tab-content-6923\"><span class=\"eael-accordion-tab-title\">La DRHG (direction régionale Haute Guinée)</span><i aria-hidden=\"true\" class=\"fa-toggle fas fa-angle-right\"></i></div><div id=\"elementor-tab-content-6923\" class=\"eael-accordion-content clearfix\" data-tab=\"3\" aria-labelledby=\"la-drhg-direction-rgionale-haute-guine\"><ul style=\"list-style-type: disc!important\">\n \t<li>Centre de Kankan</li>\n \t<li>Centre de Siguiri</li>\n \t<li>Centre de Kouroussa</li>\n \t<li>Centre de Dabola</li>\n \t<li>Centre de Mandiana</li>\n \t<li>Centre de Kérouané</li>\n</ul></div>\n\t\t\t\t\t</div><div class=\"eael-accordion-list\">\n\t\t\t\t\t<div id=\"la-drgf-direction-rgionale-guine-forestire-\" class=\"elementor-tab-title eael-accordion-header\" tabindex=\"0\" data-tab=\"4\" aria-controls=\"elementor-tab-content-6924\"><span class=\"eael-accordion-tab-title\">La DRGF (direction régionale Guinée Forestière) </span><i aria-hidden=\"true\" class=\"fa-toggle fas fa-angle-right\"></i></div><div id=\"elementor-tab-content-6924\" class=\"eael-accordion-content clearfix\" data-tab=\"4\" aria-labelledby=\"la-drgf-direction-rgionale-guine-forestire-\"><ul style=\"list-style-type: disc!important\">\n \t<li>Centre de Faranah</li>\n \t<li>Centre de Kissidougou</li>\n \t<li>Centre de Guéckedou</li>\n \t<li>Centre de N’Nzérékoré</li>\n \t<li>Centre de Macenta</li>\n \t<li>Centre de Yomou</li>\n \t<li>Centre de Lola</li>\n</ul></div>\n\t\t\t\t\t</div></div>\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t\t</div>\n\t\t</div>\n\t\t\t\t\t</div>\n\t\t</section>\n\t\t\t\t<section class=\"has_eae_slider elementor-section elementor-top-section elementor-element elementor-element-2f9619b elementor-section-full_width elementor-section-height-default elementor-section-height-default\" data-eae-slider=\"96578\" data-id=\"2f9619b\" data-element_type=\"section\" data-e-type=\"section\">\n\t\t\t\t\t\t<div class=\"elementor-container elementor-column-gap-extended\">\n\t\t\t\t\t<div class=\"has_eae_slider elementor-column elementor-col-50 elementor-top-column elementor-element elementor-element-b8d7883\" data-eae-slider=\"99092\" data-id=\"b8d7883\" data-element_type=\"column\" data-e-type=\"column\">\n\t\t\t<div class=\"elementor-widget-wrap elementor-element-populated\">\n\t\t\t\t\t\t<div class=\"elementor-element elementor-element-a97e575 elementor-widget elementor-widget-bright_title\" data-id=\"a97e575\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"bright_title.default\">\n\t\t\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<h2 class=\"bright-section-title bright-elementor-section-title\">Contact\n</h2>\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t<div class=\"elementor-element elementor-element-50de1e6 elementor-widget elementor-widget-bright_contact_info\" data-id=\"50de1e6\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"bright_contact_info.default\">\n\t\t\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t            <div class=\"contact-datails\">\n                <p><i aria-hidden=\"true\" class=\"fas fa-phone-alt\"></i> <span>NUMERO VERT 119</span></p><p><i aria-hidden=\"true\" class=\"fas fa-envelope\"></i> <span>info@segguinee.com</span></p>            </div>\n        \t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t\t</div>\n\t\t</div>\n\t\t\t\t<div class=\"has_eae_slider elementor-column elementor-col-50 elementor-top-column elementor-element elementor-element-381025b\" data-eae-slider=\"32599\" data-id=\"381025b\" data-element_type=\"column\" data-e-type=\"column\">\n\t\t\t<div class=\"elementor-widget-wrap elementor-element-populated\">\n\t\t\t\t\t\t<div class=\"elementor-element elementor-element-d26f4eb elementor-widget elementor-widget-bright_title\" data-id=\"d26f4eb\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"bright_title.default\">\n\t\t\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<h2 class=\"bright-section-title bright-elementor-section-title\">UNE QUESTION ?\n</h2>\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t<div class=\"elementor-element elementor-element-561931a elementor-widget elementor-widget-text-editor\" data-id=\"561931a\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"text-editor.default\">\n\t\t\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t<p>Nos experts seront ravis de prendre contact avec vous<br />et de répondre à toutes vos questions!</p>\t\t\t\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t<div class=\"elementor-element elementor-element-3eff3ac elementor-button-align-stretch elementor-widget elementor-widget-form\" data-id=\"3eff3ac\" data-element_type=\"widget\" data-e-type=\"widget\" data-settings=\"{&quot;step_next_label&quot;:&quot;Suivant&quot;,&quot;step_previous_label&quot;:&quot;Pr\\u00e9c\\u00e9dent&quot;,&quot;button_width&quot;:&quot;100&quot;,&quot;step_type&quot;:&quot;number_text&quot;,&quot;step_icon_shape&quot;:&quot;circle&quot;}\" data-widget_type=\"form.default\">\n\t\t\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t<form class=\"elementor-form\" method=\"post\" name=\"Formulaire\" aria-label=\"Formulaire\">\n\t\t\t<input type=\"hidden\" name=\"post_id\" value=\"6541\"/>\n\t\t\t<input type=\"hidden\" name=\"form_id\" value=\"3eff3ac\"/>\n\t\t\t<input type=\"hidden\" name=\"referer_title\" value=\"Contact - SEG GUINÉE\" />\n\n\t\t\t\t\t\t\t<input type=\"hidden\" name=\"queried_id\" value=\"6541\"/>\n\t\t\t\n\t\t\t<div class=\"elementor-form-fields-wrapper elementor-labels-\">\n\t\t\t\t\t\t\t\t<div class=\"elementor-field-type-text elementor-field-group elementor-column elementor-field-group-name4534 elementor-col-50 elementor-field-required\">\n\t\t\t\t\t\t\t\t\t\t\t\t<label for=\"form-field-name4534\" class=\"elementor-field-label elementor-screen-only\">\n\t\t\t\t\t\t\t\tNom\t\t\t\t\t\t\t</label>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t<input size=\"1\" type=\"text\" name=\"form_fields[name4534]\" id=\"form-field-name4534\" class=\"elementor-field elementor-size-sm  elementor-field-textual\" placeholder=\"Nom\" required=\"required\">\n\t\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t<div class=\"elementor-field-type-text elementor-field-group elementor-column elementor-field-group-Prenom4234234 elementor-col-50 elementor-field-required\">\n\t\t\t\t\t\t\t\t\t\t\t\t<label for=\"form-field-Prenom4234234\" class=\"elementor-field-label elementor-screen-only\">\n\t\t\t\t\t\t\t\tPrénom\t\t\t\t\t\t\t</label>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t<input size=\"1\" type=\"text\" name=\"form_fields[Prenom4234234]\" id=\"form-field-Prenom4234234\" class=\"elementor-field elementor-size-sm  elementor-field-textual\" placeholder=\"Prénom\" required=\"required\">\n\t\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t<div class=\"elementor-field-type-email elementor-field-group elementor-column elementor-field-group-email324234 elementor-col-100 elementor-field-required\">\n\t\t\t\t\t\t\t\t\t\t\t\t<label for=\"form-field-email324234\" class=\"elementor-field-label elementor-screen-only\">\n\t\t\t\t\t\t\t\tE-mail\t\t\t\t\t\t\t</label>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t<input size=\"1\" type=\"email\" name=\"form_fields[email324234]\" id=\"form-field-email324234\" class=\"elementor-field elementor-size-sm  elementor-field-textual\" placeholder=\"E-mail\" required=\"required\">\n\t\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t<div class=\"elementor-field-type-textarea elementor-field-group elementor-column elementor-field-group-message324234 elementor-col-100\">\n\t\t\t\t\t\t\t\t\t\t\t\t<label for=\"form-field-message324234\" class=\"elementor-field-label elementor-screen-only\">\n\t\t\t\t\t\t\t\tMessage\t\t\t\t\t\t\t</label>\n\t\t\t\t\t\t<textarea class=\"elementor-field-textual elementor-field  elementor-size-sm\" name=\"form_fields[message324234]\" id=\"form-field-message324234\" rows=\"4\" placeholder=\"Message\"></textarea>\t\t\t\t</div>\n\t\t\t\t\t\t\t\t<div class=\"elementor-field-type-recaptcha elementor-field-group elementor-column elementor-field-group-field_235034d84 elementor-col-100\">\n\t\t\t\t\t<div class=\"elementor-field\" id=\"form-field-field_235034d84\"><div class=\"elementor-g-recaptcha\" data-sitekey=\"6Lc7u9YmAAAAADNwkaHbIV_iEj7dlWJK3E0oxd76\" data-type=\"v2_checkbox\" data-theme=\"light\" data-size=\"normal\"></div></div>\t\t\t\t</div>\n\t\t\t\t\t\t\t\t<div class=\"elementor-field-group elementor-column elementor-field-type-submit elementor-col-100 e-form__buttons\">\n\t\t\t\t\t<button class=\"elementor-button elementor-size-sm\" type=\"submit\">\n\t\t\t\t\t\t<span class=\"elementor-button-content-wrapper\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-button-text\">Envoyer</span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t</span>\n\t\t\t\t\t</button>\n\t\t\t\t</div>\n\t\t\t</div>\n\t\t</form>\n\t\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t\t</div>\n\t\t</div>\n\t\t\t\t\t</div>\n\t\t</section>\n\t\t\t\t<section class=\"has_eae_slider elementor-section elementor-top-section elementor-element elementor-element-abfd08b elementor-section-full_width elementor-section-height-default elementor-section-height-default\" data-eae-slider=\"68890\" data-id=\"abfd08b\" data-element_type=\"section\" data-e-type=\"section\">\n\t\t\t\t\t\t<div class=\"elementor-container elementor-column-gap-no\">\n\t\t\t\t\t<div class=\"has_eae_slider elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-bd14272\" data-eae-slider=\"14351\" data-id=\"bd14272\" data-element_type=\"column\" data-e-type=\"column\">\n\t\t\t<div class=\"elementor-widget-wrap\">\n\t\t\t\t\t\t\t</div>\n\t\t</div>\n\t\t\t\t\t</div>\n\t\t</section>\n\t\t\t\t</div>\n\t\t",
+    "protected": false
+  },
+  "excerpt": {
+    "rendered": "<p>Directions Régionales La SEG comporte 6 directions régionales dont 4 à l’intérieur du pays conformément aux régions naturelles de la&#8230;</p>\n",
+    "protected": false
+  },
+  "author": 1,
+  "featured_media": 0,
+  "parent": 0,
+  "menu_order": 0,
+  "comment_status": "closed",
+  "ping_status": "closed",
+  "template": "",
+  "meta": {
+    "om_disable_all_campaigns": false,
+    "_monsterinsights_skip_tracking": false,
+    "_monsterinsights_sitenote_active": false,
+    "_monsterinsights_sitenote_note": "",
+    "_monsterinsights_sitenote_category": 0,
+    "footnotes": ""
+  },
+  "class_list": [
+    "post-6541",
+    "page",
+    "type-page",
+    "status-publish",
+    "hentry"
+  ],
+  "aioseo_notices": [],
+  "aioseo_head": "\n\t\t<!-- All in One SEO 4.9.8 - aioseo.com -->\n\t<meta name=\"description\" content=\"Directions Régionales La SEG comporte 6 directions régionales dont 4 à l’intérieur du pays conformément aux régions naturelles de la guinée et deux à Conakry. Pour Conakry : La DIRECTION REGIONALE NORD L’agence de Dixinn L’agence de Ratoma L’agence de wanindara L’agence de cimenterie Le centre de dubreka La DIRECTION REGIONALE SUD L’agence de kaloum\" />\n\t<meta name=\"robots\" content=\"max-image-preview:large\" />\n\t<link rel=\"canonical\" href=\"https://segguinee.com/contact/\" />\n\t<meta name=\"generator\" content=\"All in One SEO (AIOSEO) 4.9.8\" />\n\t\t<meta property=\"og:locale\" content=\"fr_CA\" />\n\t\t<meta property=\"og:site_name\" content=\"SEG GUINÉE - L&#039;Eau c&#039;est la VIE !\" />\n\t\t<meta property=\"og:type\" content=\"article\" />\n\t\t<meta property=\"og:title\" content=\"Contact - SEG GUINÉE\" />\n\t\t<meta property=\"og:description\" content=\"Directions Régionales La SEG comporte 6 directions régionales dont 4 à l’intérieur du pays conformément aux régions naturelles de la guinée et deux à Conakry. Pour Conakry : La DIRECTION REGIONALE NORD L’agence de Dixinn L’agence de Ratoma L’agence de wanindara L’agence de cimenterie Le centre de dubreka La DIRECTION REGIONALE SUD L’agence de kaloum\" />\n\t\t<meta property=\"og:url\" content=\"https://segguinee.com/contact/\" />\n\t\t<meta property=\"og:image\" content=\"https://segguinee.com/wp-content/uploads/2025/08/cropped-logo-seg-guinee-nimba.png\" />\n\t\t<meta property=\"og:image:secure_url\" content=\"https://segguinee.com/wp-content/uploads/2025/08/cropped-logo-seg-guinee-nimba.png\" />\n\t\t<meta property=\"article:published_time\" content=\"2020-05-28T01:46:03+00:00\" />\n\t\t<meta property=\"article:modified_time\" content=\"2023-06-27T19:33:26+00:00\" />\n\t\t<meta name=\"twitter:card\" content=\"summary_large_image\" />\n\t\t<meta name=\"twitter:title\" content=\"Contact - SEG GUINÉE\" />\n\t\t<meta name=\"twitter:description\" content=\"Directions Régionales La SEG comporte 6 directions régionales dont 4 à l’intérieur du pays conformément aux régions naturelles de la guinée et deux à Conakry. Pour Conakry : La DIRECTION REGIONALE NORD L’agence de Dixinn L’agence de Ratoma L’agence de wanindara L’agence de cimenterie Le centre de dubreka La DIRECTION REGIONALE SUD L’agence de kaloum\" />\n\t\t<meta name=\"twitter:image\" content=\"https://segguinee.com/wp-content/uploads/2025/08/cropped-logo-seg-guinee-nimba.png\" />\n\t\t<script type=\"application/ld+json\" class=\"aioseo-schema\">\n\t\t\t{\"@context\":\"https:\\/\\/schema.org\",\"@graph\":[{\"@type\":\"BlogPosting\",\"@id\":\"https:\\/\\/segguinee.com\\/contact\\/#blogposting\",\"name\":\"Contact - SEG GUIN\\u00c9E\",\"headline\":\"Contact\",\"author\":{\"@id\":\"https:\\/\\/segguinee.com\\/author\\/admin_devseg\\/#author\"},\"publisher\":{\"@id\":\"https:\\/\\/segguinee.com\\/#organization\"},\"image\":{\"@type\":\"ImageObject\",\"url\":\"https:\\/\\/segguinee.com\\/wp-content\\/uploads\\/2025\\/08\\/cropped-logo-seg-guinee-nimba.png\",\"@id\":\"https:\\/\\/segguinee.com\\/#articleImage\",\"width\":1012,\"height\":999},\"datePublished\":\"2020-05-28T01:46:03+00:00\",\"dateModified\":\"2023-06-27T19:33:26+00:00\",\"inLanguage\":\"fr-CA\",\"mainEntityOfPage\":{\"@id\":\"https:\\/\\/segguinee.com\\/contact\\/#webpage\"},\"isPartOf\":{\"@id\":\"https:\\/\\/segguinee.com\\/contact\\/#webpage\"}},{\"@type\":\"BreadcrumbList\",\"@id\":\"https:\\/\\/segguinee.com\\/contact\\/#breadcrumblist\",\"itemListElement\":[{\"@type\":\"ListItem\",\"@id\":\"https:\\/\\/segguinee.com#listItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https:\\/\\/segguinee.com\",\"nextItem\":{\"@type\":\"ListItem\",\"@id\":\"https:\\/\\/segguinee.com\\/contact\\/#listItem\",\"name\":\"Contact\"}},{\"@type\":\"ListItem\",\"@id\":\"https:\\/\\/segguinee.com\\/contact\\/#listItem\",\"position\":2,\"name\":\"Contact\",\"previousItem\":{\"@type\":\"ListItem\",\"@id\":\"https:\\/\\/segguinee.com#listItem\",\"name\":\"Home\"}}]},{\"@type\":\"Organization\",\"@id\":\"https:\\/\\/segguinee.com\\/#organization\",\"name\":\"SEG GUIN\\u00c9E\",\"description\":\"L'Eau c'est la VIE !\",\"url\":\"https:\\/\\/segguinee.com\\/\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https:\\/\\/segguinee.com\\/wp-content\\/uploads\\/2025\\/08\\/cropped-logo-seg-guinee-nimba.png\",\"@id\":\"https:\\/\\/segguinee.com\\/contact\\/#organizationLogo\",\"width\":1012,\"height\":999},\"image\":{\"@id\":\"https:\\/\\/segguinee.com\\/contact\\/#organizationLogo\"}},{\"@type\":\"Person\",\"@id\":\"https:\\/\\/segguinee.com\\/author\\/admin_devseg\\/#author\",\"url\":\"https:\\/\\/segguinee.com\\/author\\/admin_devseg\\/\",\"name\":\"admin\",\"image\":{\"@type\":\"ImageObject\",\"@id\":\"https:\\/\\/segguinee.com\\/contact\\/#authorImage\",\"url\":\"https:\\/\\/secure.gravatar.com\\/avatar\\/16cc71b2ae20c7a127068e26782c83f62886b72b570b91f870394b796b5460c4?s=96&d=mm&r=g\",\"width\":96,\"height\":96,\"caption\":\"admin\"}},{\"@type\":\"WebPage\",\"@id\":\"https:\\/\\/segguinee.com\\/contact\\/#webpage\",\"url\":\"https:\\/\\/segguinee.com\\/contact\\/\",\"name\":\"Contact - SEG GUIN\\u00c9E\",\"description\":\"Directions R\\u00e9gionales La SEG comporte 6 directions r\\u00e9gionales dont 4 \\u00e0 l\\u2019int\\u00e9rieur du pays conform\\u00e9ment aux r\\u00e9gions naturelles de la guin\\u00e9e et deux \\u00e0 Conakry. Pour Conakry : La DIRECTION REGIONALE NORD L\\u2019agence de Dixinn L\\u2019agence de Ratoma L\\u2019agence de wanindara L\\u2019agence de cimenterie Le centre de dubreka La DIRECTION REGIONALE SUD L\\u2019agence de kaloum\",\"inLanguage\":\"fr-CA\",\"isPartOf\":{\"@id\":\"https:\\/\\/segguinee.com\\/#website\"},\"breadcrumb\":{\"@id\":\"https:\\/\\/segguinee.com\\/contact\\/#breadcrumblist\"},\"datePublished\":\"2020-05-28T01:46:03+00:00\",\"dateModified\":\"2023-06-27T19:33:26+00:00\"},{\"@type\":\"WebSite\",\"@id\":\"https:\\/\\/segguinee.com\\/#website\",\"url\":\"https:\\/\\/segguinee.com\\/\",\"name\":\"SEG GUIN\\u00c9E\",\"description\":\"L'Eau c'est la VIE !\",\"inLanguage\":\"fr-CA\",\"publisher\":{\"@id\":\"https:\\/\\/segguinee.com\\/#organization\"}}]}\n\t\t</script>\n\t\t<!-- All in One SEO -->\n\n",
+  "aioseo_head_json": {
+    "title": "Contact - SEG GUINÉE",
+    "description": "Directions Régionales La SEG comporte 6 directions régionales dont 4 à l’intérieur du pays conformément aux régions naturelles de la guinée et deux à Conakry. Pour Conakry : La DIRECTION REGIONALE NORD L’agence de Dixinn L’agence de Ratoma L’agence de wanindara L’agence de cimenterie Le centre de dubreka La DIRECTION REGIONALE SUD L’agence de kaloum",
+    "canonical_url": "https://segguinee.com/contact/",
+    "robots": "max-image-preview:large",
+    "keywords": "",
+    "webmasterTools": {
+      "miscellaneous": ""
+    },
+    "schema": {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "BlogPosting",
+          "@id": "https://segguinee.com/contact/#blogposting",
+          "name": "Contact - SEG GUINÉE",
+          "headline": "Contact",
+          "author": {
+            "@id": "https://segguinee.com/author/admin_devseg/#author"
+          },
+          "publisher": {
+            "@id": "https://segguinee.com/#organization"
+          },
+          "image": {
+            "@type": "ImageObject",
+            "url": "https://segguinee.com/wp-content/uploads/2025/08/cropped-logo-seg-guinee-nimba.png",
+            "@id": "https://segguinee.com/#articleImage",
+            "width": 1012,
+            "height": 999
+          },
+          "datePublished": "2020-05-28T01:46:03+00:00",
+          "dateModified": "2023-06-27T19:33:26+00:00",
+          "inLanguage": "fr-CA",
+          "mainEntityOfPage": {
+            "@id": "https://segguinee.com/contact/#webpage"
+          },
+          "isPartOf": {
+            "@id": "https://segguinee.com/contact/#webpage"
+          }
+        },
+        {
+          "@type": "BreadcrumbList",
+          "@id": "https://segguinee.com/contact/#breadcrumblist",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "@id": "https://segguinee.com#listItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://segguinee.com",
+              "nextItem": {
+                "@type": "ListItem",
+                "@id": "https://segguinee.com/contact/#listItem",
+                "name": "Contact"
+              }
+            },
+            {
+              "@type": "ListItem",
+              "@id": "https://segguinee.com/contact/#listItem",
+              "position": 2,
+              "name": "Contact",
+              "previousItem": {
+                "@type": "ListItem",
+                "@id": "https://segguinee.com#listItem",
+                "name": "Home"
+              }
+            }
+          ]
+        },
+        {
+          "@type": "Organization",
+          "@id": "https://segguinee.com/#organization",
+          "name": "SEG GUINÉE",
+          "description": "L'Eau c'est la VIE !",
+          "url": "https://segguinee.com/",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://segguinee.com/wp-content/uploads/2025/08/cropped-logo-seg-guinee-nimba.png",
+            "@id": "https://segguinee.com/contact/#organizationLogo",
+            "width": 1012,
+            "height": 999
+          },
+          "image": {
+            "@id": "https://segguinee.com/contact/#organizationLogo"
+          }
+        },
+        {
+          "@type": "Person",
+          "@id": "https://segguinee.com/author/admin_devseg/#author",
+          "url": "https://segguinee.com/author/admin_devseg/",
+          "name": "admin",
+          "image": {
+            "@type": "ImageObject",
+            "@id": "https://segguinee.com/contact/#authorImage",
+            "url": "https://secure.gravatar.com/avatar/16cc71b2ae20c7a127068e26782c83f62886b72b570b91f870394b796b5460c4?s=96&d=mm&r=g",
+            "width": 96,
+            "height": 96,
+            "caption": "admin"
+          }
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://segguinee.com/contact/#webpage",
+          "url": "https://segguinee.com/contact/",
+          "name": "Contact - SEG GUINÉE",
+          "description": "Directions Régionales La SEG comporte 6 directions régionales dont 4 à l’intérieur du pays conformément aux régions naturelles de la guinée et deux à Conakry. Pour Conakry : La DIRECTION REGIONALE NORD L’agence de Dixinn L’agence de Ratoma L’agence de wanindara L’agence de cimenterie Le centre de dubreka La DIRECTION REGIONALE SUD L’agence de kaloum",
+          "inLanguage": "fr-CA",
+          "isPartOf": {
+            "@id": "https://segguinee.com/#website"
+          },
+          "breadcrumb": {
+            "@id": "https://segguinee.com/contact/#breadcrumblist"
+          },
+          "datePublished": "2020-05-28T01:46:03+00:00",
+          "dateModified": "2023-06-27T19:33:26+00:00"
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://segguinee.com/#website",
+          "url": "https://segguinee.com/",
+          "name": "SEG GUINÉE",
+          "description": "L'Eau c'est la VIE !",
+          "inLanguage": "fr-CA",
+          "publisher": {
+            "@id": "https://segguinee.com/#organization"
+          }
+        }
+      ]
+    },
+    "og:locale": "fr_CA",
+    "og:site_name": "SEG GUINÉE - L'Eau c'est la VIE !",
+    "og:type": "article",
+    "og:title": "Contact - SEG GUINÉE",
+    "og:description": "Directions Régionales La SEG comporte 6 directions régionales dont 4 à l’intérieur du pays conformément aux régions naturelles de la guinée et deux à Conakry. Pour Conakry : La DIRECTION REGIONALE NORD L’agence de Dixinn L’agence de Ratoma L’agence de wanindara L’agence de cimenterie Le centre de dubreka La DIRECTION REGIONALE SUD L’agence de kaloum",
+    "og:url": "https://segguinee.com/contact/",
+    "og:image": "https://segguinee.com/wp-content/uploads/2025/08/cropped-logo-seg-guinee-nimba.png",
+    "og:image:secure_url": "https://segguinee.com/wp-content/uploads/2025/08/cropped-logo-seg-guinee-nimba.png",
+    "article:published_time": "2020-05-28T01:46:03+00:00",
+    "article:modified_time": "2023-06-27T19:33:26+00:00",
+    "twitter:card": "summary_large_image",
+    "twitter:title": "Contact - SEG GUINÉE",
+    "twitter:description": "Directions Régionales La SEG comporte 6 directions régionales dont 4 à l’intérieur du pays conformément aux régions naturelles de la guinée et deux à Conakry. Pour Conakry : La DIRECTION REGIONALE NORD L’agence de Dixinn L’agence de Ratoma L’agence de wanindara L’agence de cimenterie Le centre de dubreka La DIRECTION REGIONALE SUD L’agence de kaloum",
+    "twitter:image": "https://segguinee.com/wp-content/uploads/2025/08/cropped-logo-seg-guinee-nimba.png"
+  },
+  "aioseo_meta_data": {
+    "post_id": "6541",
+    "title": null,
+    "description": null,
+    "keywords": null,
+    "keyphrases": null,
+    "primary_term": null,
+    "canonical_url": null,
+    "og_title": null,
+    "og_description": null,
+    "og_object_type": "default",
+    "og_image_type": "default",
+    "og_image_url": null,
+    "og_image_width": null,
+    "og_image_height": null,
+    "og_image_custom_url": null,
+    "og_image_custom_fields": null,
+    "og_video": null,
+    "og_custom_url": null,
+    "og_article_section": null,
+    "og_article_tags": null,
+    "twitter_use_og": false,
+    "twitter_card": "default",
+    "twitter_image_type": "default",
+    "twitter_image_url": null,
+    "twitter_image_custom_url": null,
+    "twitter_image_custom_fields": null,
+    "twitter_title": null,
+    "twitter_description": null,
+    "schema": {
+      "blockGraphs": [],
+      "customGraphs": [],
+      "default": {
+        "data": {
+          "Article": [],
+          "Course": [],
+          "Dataset": [],
+          "FAQPage": [],
+          "Movie": [],
+          "Person": [],
+          "Product": [],
+          "ProductReview": [],
+          "Car": [],
+          "Recipe": [],
+          "Service": [],
+          "SoftwareApplication": [],
+          "WebPage": []
+        },
+        "graphName": "",
+        "isEnabled": true
+      },
+      "graphs": []
+    },
+    "schema_type": "default",
+    "schema_type_options": null,
+    "pillar_content": false,
+    "robots_default": true,
+    "robots_noindex": false,
+    "robots_noarchive": false,
+    "robots_nosnippet": false,
+    "robots_nofollow": false,
+    "robots_noimageindex": false,
+    "robots_noodp": false,
+    "robots_notranslate": false,
+    "robots_max_snippet": null,
+    "robots_max_videopreview": null,
+    "robots_max_imagepreview": "large",
+    "priority": null,
+    "frequency": null,
+    "local_seo": null,
+    "breadcrumb_settings": null,
+    "limit_modified_date": false,
+    "ai": null,
+    "created": "2023-03-22 09:37:04",
+    "updated": "2023-06-27 21:32:21",
+    "seo_analyzer_scan_date": null
+  },
+  "aioseo_breadcrumb": "<div class=\"aioseo-breadcrumbs\"><span class=\"aioseo-breadcrumb\">\n\t\t\t<a href=\"https://segguinee.com\" title=\"Home\">Home</a>\n\t\t</span><span class=\"aioseo-breadcrumb-separator\">&raquo;</span><span class=\"aioseo-breadcrumb\">\n\t\t\tContact\n\t\t</span></div>",
+  "aioseo_breadcrumb_json": [
+    {
+      "label": "Home",
+      "link": "https://segguinee.com"
+    },
+    {
+      "label": "Contact",
+      "link": "https://segguinee.com/contact/"
+    }
+  ],
+  "_links": {
+    "self": [
+      {
+        "href": "https://segguinee.com/wp-json/wp/v2/pages/6541",
+        "targetHints": {
+          "allow": [
+            "GET"
+          ]
+        }
+      }
+    ],
+    "collection": [
+      {
+        "href": "https://segguinee.com/wp-json/wp/v2/pages"
+      }
+    ],
+    "about": [
+      {
+        "href": "https://segguinee.com/wp-json/wp/v2/types/page"
+      }
+    ],
+    "author": [
+      {
+        "embeddable": true,
+        "href": "https://segguinee.com/wp-json/wp/v2/users/1"
+      }
+    ],
+    "replies": [
+      {
+        "embeddable": true,
+        "href": "https://segguinee.com/wp-json/wp/v2/comments?post=6541"
+      }
+    ],
+    "version-history": [
+      {
+        "count": 54,
+        "href": "https://segguinee.com/wp-json/wp/v2/pages/6541/revisions"
+      }
+    ],
+    "predecessor-version": [
+      {
+        "id": 9941,
+        "href": "https://segguinee.com/wp-json/wp/v2/pages/6541/revisions/9941"
+      }
+    ],
+    "wp:attachment": [
+      {
+        "href": "https://segguinee.com/wp-json/wp/v2/media?parent=6541"
+      }
+    ],
+    "curies": [
+      {
+        "name": "wp",
+        "href": "https://api.w.org/{rel}",
+        "templated": true
+      }
+    ]
+  },
+  "_embedded": {
+    "author": [
+      {
+        "id": 1,
+        "name": "admin",
+        "url": "https://dev.segguinee.com",
+        "description": "",
+        "link": "https://segguinee.com/author/admin_devseg/",
+        "slug": "admin_devseg",
+        "avatar_urls": {
+          "24": "https://secure.gravatar.com/avatar/16cc71b2ae20c7a127068e26782c83f62886b72b570b91f870394b796b5460c4?s=24&d=mm&r=g",
+          "48": "https://secure.gravatar.com/avatar/16cc71b2ae20c7a127068e26782c83f62886b72b570b91f870394b796b5460c4?s=48&d=mm&r=g",
+          "96": "https://secure.gravatar.com/avatar/16cc71b2ae20c7a127068e26782c83f62886b72b570b91f870394b796b5460c4?s=96&d=mm&r=g",
+          "128": "https://secure.gravatar.com/avatar/16cc71b2ae20c7a127068e26782c83f62886b72b570b91f870394b796b5460c4?s=128&d=mm&r=g"
+        },
+        "is_super_admin": true,
+        "woocommerce_meta": {
+          "variable_product_tour_shown": "",
+          "activity_panel_inbox_last_read": "",
+          "activity_panel_reviews_last_read": "",
+          "categories_report_columns": "",
+          "coupons_report_columns": "",
+          "customers_report_columns": "",
+          "orders_report_columns": "",
+          "products_report_columns": "",
+          "revenue_report_columns": "",
+          "taxes_report_columns": "",
+          "variations_report_columns": "",
+          "dashboard_sections": "",
+          "dashboard_chart_type": "",
+          "dashboard_chart_interval": "",
+          "dashboard_leaderboard_rows": "",
+          "order_attribution_install_banner_dismissed": "",
+          "scheduled_updates_promotion_notice_dismissed": "",
+          "homepage_layout": "",
+          "homepage_stats": "",
+          "task_list_tracked_started_tasks": "",
+          "android_app_banner_dismissed": "",
+          "launch_your_store_tour_hidden": "",
+          "coming_soon_banner_dismissed": ""
+        },
+        "_links": {
+          "self": [
+            {
+              "href": "https://segguinee.com/wp-json/wp/v2/users/1",
+              "targetHints": {
+                "allow": [
+                  "GET"
+                ]
+              }
+            }
+          ],
+          "collection": [
+            {
+              "href": "https://segguinee.com/wp-json/wp/v2/users"
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

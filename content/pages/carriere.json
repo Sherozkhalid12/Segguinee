@@ -1,0 +1,394 @@
+{
+  "id": 6744,
+  "date": "2021-02-19T17:28:38",
+  "date_gmt": "2021-02-19T17:28:38",
+  "guid": {
+    "rendered": "https://dev.segguinee.com/?page_id=6744"
+  },
+  "modified": "2021-04-19T16:26:48",
+  "modified_gmt": "2021-04-19T16:26:48",
+  "slug": "carriere",
+  "status": "publish",
+  "type": "page",
+  "link": "https://segguinee.com/carriere/",
+  "title": {
+    "rendered": "Carrière"
+  },
+  "content": {
+    "rendered": "\t\t<div data-elementor-type=\"wp-page\" data-elementor-id=\"6744\" class=\"elementor elementor-6744\" data-elementor-post-type=\"page\">\n\t\t\t\t\t\t<section class=\"has_eae_slider elementor-section elementor-top-section elementor-element elementor-element-d0bccf6 elementor-section-boxed elementor-section-height-default elementor-section-height-default\" data-eae-slider=\"93825\" data-id=\"d0bccf6\" data-element_type=\"section\" data-e-type=\"section\">\n\t\t\t\t\t\t<div class=\"elementor-container elementor-column-gap-default\">\n\t\t\t\t\t<div class=\"has_eae_slider elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-8530254\" data-eae-slider=\"89284\" data-id=\"8530254\" data-element_type=\"column\" data-e-type=\"column\">\n\t\t\t<div class=\"elementor-widget-wrap elementor-element-populated\">\n\t\t\t\t\t\t<div class=\"elementor-element elementor-element-9204a18 elementor-widget elementor-widget-eael-fancy-text\" data-id=\"9204a18\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"eael-fancy-text.default\">\n\t\t\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\n\t<div  class=\"eael-fancy-text-container style-1\" data-fancy-text-id=\"9204a18\" data-fancy-text=\"|une carrière|une opportunité à vous prouver|à supporter le développement de la Guinée\" data-fancy-text-transition-type=\"typing\" data-fancy-text-speed=\"50\" data-fancy-text-delay=\"2500\" data-fancy-text-cursor=\"yes\" data-fancy-text-loop=\"yes\" data-fancy-text-action=\"page_load\" >\n\t\t\t\t\t<span class=\"eael-fancy-text-prefix\">Vous cherchez </span>\n\t\t\n\t\t\n\t\t\t\t\t<span id=\"eael-fancy-text-9204a18\" class=\"eael-fancy-text-strings solid-color\">\n\t\t\t\t<noscript>\n\t\t\t\t\tune carrière, une opportunité à vous prouver, à supporter le développement de la Guinée\t\t\t\t</noscript>\n\t\t\t</span>\n\t\t\n\t\t\t\t\t<span class=\"eael-fancy-text-suffix\"> ?</span>\n\t\t\t</div><!-- close .eael-fancy-text-container -->\n\n\t<div class=\"clearfix\"></div>\n\n\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t\t</div>\n\t\t</div>\n\t\t\t\t\t</div>\n\t\t</section>\n\t\t\t\t<section class=\"has_eae_slider elementor-section elementor-top-section elementor-element elementor-element-bc26620 elementor-section-boxed elementor-section-height-default elementor-section-height-default\" data-eae-slider=\"11011\" data-id=\"bc26620\" data-element_type=\"section\" data-e-type=\"section\">\n\t\t\t\t\t\t<div class=\"elementor-container elementor-column-gap-default\">\n\t\t\t\t\t<div class=\"has_eae_slider elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-26b9d14\" data-eae-slider=\"76869\" data-id=\"26b9d14\" data-element_type=\"column\" data-e-type=\"column\">\n\t\t\t<div class=\"elementor-widget-wrap elementor-element-populated\">\n\t\t\t\t\t\t<div class=\"elementor-element elementor-element-3e14f93 elementor-widget elementor-widget-bright_title\" data-id=\"3e14f93\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"bright_title.default\">\n\t\t\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<h2 class=\"bright-section-title bright-elementor-section-title\">Postulez ici\n</h2>\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t\t</div>\n\t\t</div>\n\t\t\t\t\t</div>\n\t\t</section>\n\t\t\t\t</div>\n\t\t",
+    "protected": false
+  },
+  "excerpt": {
+    "rendered": "<p>Vous cherchez une carrière, une opportunité à vous prouver, à supporter le développement de la Guinée ? Postulez ici Prénom&#8230;</p>\n",
+    "protected": false
+  },
+  "author": 1,
+  "featured_media": 0,
+  "parent": 0,
+  "menu_order": 0,
+  "comment_status": "closed",
+  "ping_status": "closed",
+  "template": "",
+  "meta": {
+    "om_disable_all_campaigns": false,
+    "_monsterinsights_skip_tracking": false,
+    "_monsterinsights_sitenote_active": false,
+    "_monsterinsights_sitenote_note": "",
+    "_monsterinsights_sitenote_category": 0,
+    "footnotes": ""
+  },
+  "class_list": [
+    "post-6744",
+    "page",
+    "type-page",
+    "status-publish",
+    "hentry"
+  ],
+  "aioseo_notices": [],
+  "aioseo_head": "\n\t\t<!-- All in One SEO 4.9.8 - aioseo.com -->\n\t<meta name=\"description\" content=\"Vous cherchez une carrière, une opportunité à vous prouver, à supporter le développement de la Guinée ? Postulez ici\" />\n\t<meta name=\"robots\" content=\"max-image-preview:large\" />\n\t<link rel=\"canonical\" href=\"https://segguinee.com/carriere/\" />\n\t<meta name=\"generator\" content=\"All in One SEO (AIOSEO) 4.9.8\" />\n\t\t<meta property=\"og:locale\" content=\"fr_CA\" />\n\t\t<meta property=\"og:site_name\" content=\"SEG GUINÉE - L&#039;Eau c&#039;est la VIE !\" />\n\t\t<meta property=\"og:type\" content=\"article\" />\n\t\t<meta property=\"og:title\" content=\"Carrière - SEG GUINÉE\" />\n\t\t<meta property=\"og:description\" content=\"Vous cherchez une carrière, une opportunité à vous prouver, à supporter le développement de la Guinée ? Postulez ici\" />\n\t\t<meta property=\"og:url\" content=\"https://segguinee.com/carriere/\" />\n\t\t<meta property=\"og:image\" content=\"https://segguinee.com/wp-content/uploads/2025/08/cropped-logo-seg-guinee-nimba.png\" />\n\t\t<meta property=\"og:image:secure_url\" content=\"https://segguinee.com/wp-content/uploads/2025/08/cropped-logo-seg-guinee-nimba.png\" />\n\t\t<meta property=\"article:published_time\" content=\"2021-02-19T17:28:38+00:00\" />\n\t\t<meta property=\"article:modified_time\" content=\"2021-04-19T16:26:48+00:00\" />\n\t\t<meta name=\"twitter:card\" content=\"summary_large_image\" />\n\t\t<meta name=\"twitter:title\" content=\"Carrière - SEG GUINÉE\" />\n\t\t<meta name=\"twitter:description\" content=\"Vous cherchez une carrière, une opportunité à vous prouver, à supporter le développement de la Guinée ? Postulez ici\" />\n\t\t<meta name=\"twitter:image\" content=\"https://segguinee.com/wp-content/uploads/2025/08/cropped-logo-seg-guinee-nimba.png\" />\n\t\t<script type=\"application/ld+json\" class=\"aioseo-schema\">\n\t\t\t{\"@context\":\"https:\\/\\/schema.org\",\"@graph\":[{\"@type\":\"BlogPosting\",\"@id\":\"https:\\/\\/segguinee.com\\/carriere\\/#blogposting\",\"name\":\"Carri\\u00e8re - SEG GUIN\\u00c9E\",\"headline\":\"Carri\\u00e8re\",\"author\":{\"@id\":\"https:\\/\\/segguinee.com\\/author\\/admin_devseg\\/#author\"},\"publisher\":{\"@id\":\"https:\\/\\/segguinee.com\\/#organization\"},\"image\":{\"@type\":\"ImageObject\",\"url\":\"https:\\/\\/segguinee.com\\/wp-content\\/uploads\\/2025\\/08\\/cropped-logo-seg-guinee-nimba.png\",\"@id\":\"https:\\/\\/segguinee.com\\/#articleImage\",\"width\":1012,\"height\":999},\"datePublished\":\"2021-02-19T17:28:38+00:00\",\"dateModified\":\"2021-04-19T16:26:48+00:00\",\"inLanguage\":\"fr-CA\",\"mainEntityOfPage\":{\"@id\":\"https:\\/\\/segguinee.com\\/carriere\\/#webpage\"},\"isPartOf\":{\"@id\":\"https:\\/\\/segguinee.com\\/carriere\\/#webpage\"}},{\"@type\":\"BreadcrumbList\",\"@id\":\"https:\\/\\/segguinee.com\\/carriere\\/#breadcrumblist\",\"itemListElement\":[{\"@type\":\"ListItem\",\"@id\":\"https:\\/\\/segguinee.com#listItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https:\\/\\/segguinee.com\",\"nextItem\":{\"@type\":\"ListItem\",\"@id\":\"https:\\/\\/segguinee.com\\/carriere\\/#listItem\",\"name\":\"Carri\\u00e8re\"}},{\"@type\":\"ListItem\",\"@id\":\"https:\\/\\/segguinee.com\\/carriere\\/#listItem\",\"position\":2,\"name\":\"Carri\\u00e8re\",\"previousItem\":{\"@type\":\"ListItem\",\"@id\":\"https:\\/\\/segguinee.com#listItem\",\"name\":\"Home\"}}]},{\"@type\":\"Organization\",\"@id\":\"https:\\/\\/segguinee.com\\/#organization\",\"name\":\"SEG GUIN\\u00c9E\",\"description\":\"L'Eau c'est la VIE !\",\"url\":\"https:\\/\\/segguinee.com\\/\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https:\\/\\/segguinee.com\\/wp-content\\/uploads\\/2025\\/08\\/cropped-logo-seg-guinee-nimba.png\",\"@id\":\"https:\\/\\/segguinee.com\\/carriere\\/#organizationLogo\",\"width\":1012,\"height\":999},\"image\":{\"@id\":\"https:\\/\\/segguinee.com\\/carriere\\/#organizationLogo\"}},{\"@type\":\"Person\",\"@id\":\"https:\\/\\/segguinee.com\\/author\\/admin_devseg\\/#author\",\"url\":\"https:\\/\\/segguinee.com\\/author\\/admin_devseg\\/\",\"name\":\"admin\",\"image\":{\"@type\":\"ImageObject\",\"@id\":\"https:\\/\\/segguinee.com\\/carriere\\/#authorImage\",\"url\":\"https:\\/\\/secure.gravatar.com\\/avatar\\/16cc71b2ae20c7a127068e26782c83f62886b72b570b91f870394b796b5460c4?s=96&d=mm&r=g\",\"width\":96,\"height\":96,\"caption\":\"admin\"}},{\"@type\":\"WebPage\",\"@id\":\"https:\\/\\/segguinee.com\\/carriere\\/#webpage\",\"url\":\"https:\\/\\/segguinee.com\\/carriere\\/\",\"name\":\"Carri\\u00e8re - SEG GUIN\\u00c9E\",\"description\":\"Vous cherchez une carri\\u00e8re, une opportunit\\u00e9 \\u00e0 vous prouver, \\u00e0 supporter le d\\u00e9veloppement de la Guin\\u00e9e ? Postulez ici\",\"inLanguage\":\"fr-CA\",\"isPartOf\":{\"@id\":\"https:\\/\\/segguinee.com\\/#website\"},\"breadcrumb\":{\"@id\":\"https:\\/\\/segguinee.com\\/carriere\\/#breadcrumblist\"},\"datePublished\":\"2021-02-19T17:28:38+00:00\",\"dateModified\":\"2021-04-19T16:26:48+00:00\"},{\"@type\":\"WebSite\",\"@id\":\"https:\\/\\/segguinee.com\\/#website\",\"url\":\"https:\\/\\/segguinee.com\\/\",\"name\":\"SEG GUIN\\u00c9E\",\"description\":\"L'Eau c'est la VIE !\",\"inLanguage\":\"fr-CA\",\"publisher\":{\"@id\":\"https:\\/\\/segguinee.com\\/#organization\"}}]}\n\t\t</script>\n\t\t<!-- All in One SEO -->\n\n",
+  "aioseo_head_json": {
+    "title": "Carrière - SEG GUINÉE",
+    "description": "Vous cherchez une carrière, une opportunité à vous prouver, à supporter le développement de la Guinée ? Postulez ici",
+    "canonical_url": "https://segguinee.com/carriere/",
+    "robots": "max-image-preview:large",
+    "keywords": "",
+    "webmasterTools": {
+      "miscellaneous": ""
+    },
+    "schema": {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "BlogPosting",
+          "@id": "https://segguinee.com/carriere/#blogposting",
+          "name": "Carrière - SEG GUINÉE",
+          "headline": "Carrière",
+          "author": {
+            "@id": "https://segguinee.com/author/admin_devseg/#author"
+          },
+          "publisher": {
+            "@id": "https://segguinee.com/#organization"
+          },
+          "image": {
+            "@type": "ImageObject",
+            "url": "https://segguinee.com/wp-content/uploads/2025/08/cropped-logo-seg-guinee-nimba.png",
+            "@id": "https://segguinee.com/#articleImage",
+            "width": 1012,
+            "height": 999
+          },
+          "datePublished": "2021-02-19T17:28:38+00:00",
+          "dateModified": "2021-04-19T16:26:48+00:00",
+          "inLanguage": "fr-CA",
+          "mainEntityOfPage": {
+            "@id": "https://segguinee.com/carriere/#webpage"
+          },
+          "isPartOf": {
+            "@id": "https://segguinee.com/carriere/#webpage"
+          }
+        },
+        {
+          "@type": "BreadcrumbList",
+          "@id": "https://segguinee.com/carriere/#breadcrumblist",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "@id": "https://segguinee.com#listItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://segguinee.com",
+              "nextItem": {
+                "@type": "ListItem",
+                "@id": "https://segguinee.com/carriere/#listItem",
+                "name": "Carrière"
+              }
+            },
+            {
+              "@type": "ListItem",
+              "@id": "https://segguinee.com/carriere/#listItem",
+              "position": 2,
+              "name": "Carrière",
+              "previousItem": {
+                "@type": "ListItem",
+                "@id": "https://segguinee.com#listItem",
+                "name": "Home"
+              }
+            }
+          ]
+        },
+        {
+          "@type": "Organization",
+          "@id": "https://segguinee.com/#organization",
+          "name": "SEG GUINÉE",
+          "description": "L'Eau c'est la VIE !",
+          "url": "https://segguinee.com/",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://segguinee.com/wp-content/uploads/2025/08/cropped-logo-seg-guinee-nimba.png",
+            "@id": "https://segguinee.com/carriere/#organizationLogo",
+            "width": 1012,
+            "height": 999
+          },
+          "image": {
+            "@id": "https://segguinee.com/carriere/#organizationLogo"
+          }
+        },
+        {
+          "@type": "Person",
+          "@id": "https://segguinee.com/author/admin_devseg/#author",
+          "url": "https://segguinee.com/author/admin_devseg/",
+          "name": "admin",
+          "image": {
+            "@type": "ImageObject",
+            "@id": "https://segguinee.com/carriere/#authorImage",
+            "url": "https://secure.gravatar.com/avatar/16cc71b2ae20c7a127068e26782c83f62886b72b570b91f870394b796b5460c4?s=96&d=mm&r=g",
+            "width": 96,
+            "height": 96,
+            "caption": "admin"
+          }
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://segguinee.com/carriere/#webpage",
+          "url": "https://segguinee.com/carriere/",
+          "name": "Carrière - SEG GUINÉE",
+          "description": "Vous cherchez une carrière, une opportunité à vous prouver, à supporter le développement de la Guinée ? Postulez ici",
+          "inLanguage": "fr-CA",
+          "isPartOf": {
+            "@id": "https://segguinee.com/#website"
+          },
+          "breadcrumb": {
+            "@id": "https://segguinee.com/carriere/#breadcrumblist"
+          },
+          "datePublished": "2021-02-19T17:28:38+00:00",
+          "dateModified": "2021-04-19T16:26:48+00:00"
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://segguinee.com/#website",
+          "url": "https://segguinee.com/",
+          "name": "SEG GUINÉE",
+          "description": "L'Eau c'est la VIE !",
+          "inLanguage": "fr-CA",
+          "publisher": {
+            "@id": "https://segguinee.com/#organization"
+          }
+        }
+      ]
+    },
+    "og:locale": "fr_CA",
+    "og:site_name": "SEG GUINÉE - L'Eau c'est la VIE !",
+    "og:type": "article",
+    "og:title": "Carrière - SEG GUINÉE",
+    "og:description": "Vous cherchez une carrière, une opportunité à vous prouver, à supporter le développement de la Guinée ? Postulez ici",
+    "og:url": "https://segguinee.com/carriere/",
+    "og:image": "https://segguinee.com/wp-content/uploads/2025/08/cropped-logo-seg-guinee-nimba.png",
+    "og:image:secure_url": "https://segguinee.com/wp-content/uploads/2025/08/cropped-logo-seg-guinee-nimba.png",
+    "article:published_time": "2021-02-19T17:28:38+00:00",
+    "article:modified_time": "2021-04-19T16:26:48+00:00",
+    "twitter:card": "summary_large_image",
+    "twitter:title": "Carrière - SEG GUINÉE",
+    "twitter:description": "Vous cherchez une carrière, une opportunité à vous prouver, à supporter le développement de la Guinée ? Postulez ici",
+    "twitter:image": "https://segguinee.com/wp-content/uploads/2025/08/cropped-logo-seg-guinee-nimba.png"
+  },
+  "aioseo_meta_data": {
+    "post_id": "6744",
+    "title": null,
+    "description": null,
+    "keywords": null,
+    "keyphrases": null,
+    "primary_term": null,
+    "canonical_url": null,
+    "og_title": null,
+    "og_description": null,
+    "og_object_type": "default",
+    "og_image_type": "default",
+    "og_image_url": null,
+    "og_image_width": null,
+    "og_image_height": null,
+    "og_image_custom_url": null,
+    "og_image_custom_fields": null,
+    "og_video": null,
+    "og_custom_url": null,
+    "og_article_section": null,
+    "og_article_tags": null,
+    "twitter_use_og": false,
+    "twitter_card": "default",
+    "twitter_image_type": "default",
+    "twitter_image_url": null,
+    "twitter_image_custom_url": null,
+    "twitter_image_custom_fields": null,
+    "twitter_title": null,
+    "twitter_description": null,
+    "schema": {
+      "blockGraphs": [],
+      "customGraphs": [],
+      "default": {
+        "data": {
+          "Article": [],
+          "Course": [],
+          "Dataset": [],
+          "FAQPage": [],
+          "Movie": [],
+          "Person": [],
+          "Product": [],
+          "ProductReview": [],
+          "Car": [],
+          "Recipe": [],
+          "Service": [],
+          "SoftwareApplication": [],
+          "WebPage": []
+        },
+        "graphName": "",
+        "isEnabled": true
+      },
+      "graphs": []
+    },
+    "schema_type": "default",
+    "schema_type_options": null,
+    "pillar_content": false,
+    "robots_default": true,
+    "robots_noindex": false,
+    "robots_noarchive": false,
+    "robots_nosnippet": false,
+    "robots_nofollow": false,
+    "robots_noimageindex": false,
+    "robots_noodp": false,
+    "robots_notranslate": false,
+    "robots_max_snippet": null,
+    "robots_max_videopreview": null,
+    "robots_max_imagepreview": "large",
+    "priority": null,
+    "frequency": null,
+    "local_seo": null,
+    "breadcrumb_settings": null,
+    "limit_modified_date": false,
+    "ai": null,
+    "created": "2023-03-22 09:37:05",
+    "updated": "2023-03-22 09:37:05",
+    "seo_analyzer_scan_date": null
+  },
+  "aioseo_breadcrumb": "<div class=\"aioseo-breadcrumbs\"><span class=\"aioseo-breadcrumb\">\n\t\t\t<a href=\"https://segguinee.com\" title=\"Home\">Home</a>\n\t\t</span><span class=\"aioseo-breadcrumb-separator\">&raquo;</span><span class=\"aioseo-breadcrumb\">\n\t\t\tCarrière\n\t\t</span></div>",
+  "aioseo_breadcrumb_json": [
+    {
+      "label": "Home",
+      "link": "https://segguinee.com"
+    },
+    {
+      "label": "Carrière",
+      "link": "https://segguinee.com/carriere/"
+    }
+  ],
+  "_links": {
+    "self": [
+      {
+        "href": "https://segguinee.com/wp-json/wp/v2/pages/6744",
+        "targetHints": {
+          "allow": [
+            "GET"
+          ]
+        }
+      }
+    ],
+    "collection": [
+      {
+        "href": "https://segguinee.com/wp-json/wp/v2/pages"
+      }
+    ],
+    "about": [
+      {
+        "href": "https://segguinee.com/wp-json/wp/v2/types/page"
+      }
+    ],
+    "author": [
+      {
+        "embeddable": true,
+        "href": "https://segguinee.com/wp-json/wp/v2/users/1"
+      }
+    ],
+    "replies": [
+      {
+        "embeddable": true,
+        "href": "https://segguinee.com/wp-json/wp/v2/comments?post=6744"
+      }
+    ],
+    "version-history": [
+      {
+        "count": 0,
+        "href": "https://segguinee.com/wp-json/wp/v2/pages/6744/revisions"
+      }
+    ],
+    "wp:attachment": [
+      {
+        "href": "https://segguinee.com/wp-json/wp/v2/media?parent=6744"
+      }
+    ],
+    "curies": [
+      {
+        "name": "wp",
+        "href": "https://api.w.org/{rel}",
+        "templated": true
+      }
+    ]
+  },
+  "_embedded": {
+    "author": [
+      {
+        "id": 1,
+        "name": "admin",
+        "url": "https://dev.segguinee.com",
+        "description": "",
+        "link": "https://segguinee.com/author/admin_devseg/",
+        "slug": "admin_devseg",
+        "avatar_urls": {
+          "24": "https://secure.gravatar.com/avatar/16cc71b2ae20c7a127068e26782c83f62886b72b570b91f870394b796b5460c4?s=24&d=mm&r=g",
+          "48": "https://secure.gravatar.com/avatar/16cc71b2ae20c7a127068e26782c83f62886b72b570b91f870394b796b5460c4?s=48&d=mm&r=g",
+          "96": "https://secure.gravatar.com/avatar/16cc71b2ae20c7a127068e26782c83f62886b72b570b91f870394b796b5460c4?s=96&d=mm&r=g",
+          "128": "https://secure.gravatar.com/avatar/16cc71b2ae20c7a127068e26782c83f62886b72b570b91f870394b796b5460c4?s=128&d=mm&r=g"
+        },
+        "is_super_admin": true,
+        "woocommerce_meta": {
+          "variable_product_tour_shown": "",
+          "activity_panel_inbox_last_read": "",
+          "activity_panel_reviews_last_read": "",
+          "categories_report_columns": "",
+          "coupons_report_columns": "",
+          "customers_report_columns": "",
+          "orders_report_columns": "",
+          "products_report_columns": "",
+          "revenue_report_columns": "",
+          "taxes_report_columns": "",
+          "variations_report_columns": "",
+          "dashboard_sections": "",
+          "dashboard_chart_type": "",
+          "dashboard_chart_interval": "",
+          "dashboard_leaderboard_rows": "",
+          "order_attribution_install_banner_dismissed": "",
+          "scheduled_updates_promotion_notice_dismissed": "",
+          "homepage_layout": "",
+          "homepage_stats": "",
+          "task_list_tracked_started_tasks": "",
+          "android_app_banner_dismissed": "",
+          "launch_your_store_tour_hidden": "",
+          "coming_soon_banner_dismissed": ""
+        },
+        "_links": {
+          "self": [
+            {
+              "href": "https://segguinee.com/wp-json/wp/v2/users/1",
+              "targetHints": {
+                "allow": [
+                  "GET"
+                ]
+              }
+            }
+          ],
+          "collection": [
+            {
+              "href": "https://segguinee.com/wp-json/wp/v2/users"
+            }
+          ]
+        }
+      }
+    ]
+  }
+}
